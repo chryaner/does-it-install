@@ -1,0 +1,45 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 9211,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 1,
+        "toolNames": [
+          "compress_video"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 3800,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 1,
+        "toolNames": [
+          "compress_video"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 12594,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 1,
+        "toolNames": [
+          "compress_video"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.YKLovePython/halfsize",
+  "slug": "io.github.yklovepython__halfsize"
+}

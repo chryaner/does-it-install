@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND skills-sh.run.mcp.com.ai",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "connect_failed"
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND skills-sh.run.mcp.com.ai",
         "method": "remote-http",
@@ -172,6 +179,13 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND skills-sh.run.mcp.com.ai",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "connect_failed"
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND skills-sh.run.mcp.com.ai",
         "method": "remote-http",
@@ -341,6 +355,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND skills-sh.run.mcp.com.ai",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "connect_failed"
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND skills-sh.run.mcp.com.ai",

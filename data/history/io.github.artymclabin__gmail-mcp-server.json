@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: OAuth keys file not found. Please place gcp-oauth.keys.json in current directory or /Users/runner/.gmail-mcp",
+        "installMs": 8526,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T15:42:00.997Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: OAuth keys file not found. Please place gcp-oauth.keys.json in current directory or /Users/runner/.gmail-mcp",
         "installMs": 5712,
@@ -20,6 +28,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: OAuth keys file not found. Please place gcp-oauth.keys.json in current directory or /home/runner/.gmail-mcp",
+        "installMs": 5248,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T15:41:56.759Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: OAuth keys file not found. Please place gcp-oauth.keys.json in current directory or /home/runner/.gmail-mcp",
         "installMs": 5524,
@@ -37,6 +53,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: OAuth keys file not found. Please place gcp-oauth.keys.json in current directory or C:\\Users\\runneradmin\\.gmail-mcp",
+        "installMs": 71936,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-08-16T15:42:18.905Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: OAuth keys file not found. Please place gcp-oauth.keys.json in current directory or C:\\Users\\runneradmin\\.gmail-mcp",

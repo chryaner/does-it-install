@@ -2,6 +2,27 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 40797,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "add_document",
+          "delete_document",
+          "search_documents",
+          "get_document",
+          "list_documents",
+          "search_all_documents",
+          "get_context_window",
+          "get_ui_url",
+          "get_uploads_path",
+          "process_uploads",
+          "list_uploads_files"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "installMs": 19600,
         "method": "npm",
@@ -109,6 +130,27 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 14087,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "add_document",
+          "delete_document",
+          "search_documents",
+          "get_document",
+          "list_documents",
+          "search_all_documents",
+          "get_context_window",
+          "get_ui_url",
+          "get_uploads_path",
+          "process_uploads",
+          "list_uploads_files"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "installMs": 16358,
         "method": "npm",
@@ -215,6 +257,27 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 524951,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "add_document",
+          "delete_document",
+          "search_documents",
+          "get_document",
+          "list_documents",
+          "search_all_documents",
+          "get_context_window",
+          "get_ui_url",
+          "get_uploads_path",
+          "process_uploads",
+          "list_uploads_files"
+        ]
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "installMs": 489771,

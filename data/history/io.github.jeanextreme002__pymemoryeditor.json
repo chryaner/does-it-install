@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 6ms\nThe MCP server needs the 'mcp' SDK (2.x), which is not installed. Install it with:  pip install \"PyMemoryEditor[mcp]\"   (underlying error: No module named 'mcp')",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 2ms\nThe MCP server needs the 'mcp' SDK (2.x), which is not installed. Install it with:  pip install \"PyMemoryEditor[mcp]\"   (underlying error: No module named 'mcp')",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 550ms\nThe MCP server needs the 'mcp' SDK (2.x), which is not installed. Install it with:  pip install \"PyMemoryEditor[mcp]\"   (underlying error: No module named 'mcp')",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.JeanExtreme002/PyMemoryEditor",
+  "slug": "io.github.jeanextreme002__pymemoryeditor"
+}

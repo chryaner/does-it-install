@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading webrouter (2.1MiB)\n Downloaded webrouter\nInstalled 21 packages in 95ms\n{\"error\": {\"type\": \"UsageError\", \"message\": \"webrouter: the following arguments are required: COMMAND\"}}",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading webrouter (1.7MiB)\n Downloaded webrouter\nInstalled 6 packages in 15ms\n{\"error\": {\"type\": \"UsageError\", \"message\": \"webrouter: the following arguments are required: COMMAND\"}}",
         "method": "pypi",
@@ -18,6 +25,13 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading tiktoken (1.1MiB)\nDownloading webrouter (2.1MiB)\n Downloaded tiktoken\n Downloaded webrouter\nInstalled 21 packages in 35ms\n{\"error\": {\"type\": \"UsageError\", \"message\": \"webrouter: the following arguments are required: COMMAND\"}}",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading webrouter (1.7MiB)\n Downloaded webrouter\nInstalled 6 packages in 33ms\n{\"error\": {\"type\": \"UsageError\", \"message\": \"webrouter: the following arguments are required: COMMAND\"}}",
         "method": "pypi",
@@ -33,6 +47,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading webrouter (2.1MiB)\n Downloaded webrouter\nInstalled 21 packages in 17.87s\n{\"error\": {\"type\": \"UsageError\", \"message\": \"webrouter: the following arguments are required: COMMAND\"}}",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading webrouter (1.7MiB)\n Downloaded webrouter\nInstalled 6 packages in 3.11s\n{\"error\": {\"type\": \"UsageError\", \"message\": \"webrouter: the following arguments are required: COMMAND\"}}",

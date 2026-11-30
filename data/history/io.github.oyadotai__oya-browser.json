@@ -2,6 +2,27 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "wait_for",
+          "navigate",
+          "click",
+          "type",
+          "press_key",
+          "scroll",
+          "open_tab",
+          "analyze_page",
+          "screenshot",
+          "list_tabs",
+          "view_browser",
+          "watch_browser"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "method": "remote-http",
         "runId": "2026-11-23T11-58-39Z-0cc398",
@@ -93,6 +114,27 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "wait_for",
+          "navigate",
+          "click",
+          "type",
+          "press_key",
+          "scroll",
+          "open_tab",
+          "analyze_page",
+          "screenshot",
+          "list_tabs",
+          "view_browser",
+          "watch_browser"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:35.779Z",
         "method": "remote-http",
         "runId": "2026-11-23T11-58-35Z-28b592",
@@ -183,6 +225,27 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "wait_for",
+          "navigate",
+          "click",
+          "type",
+          "press_key",
+          "scroll",
+          "open_tab",
+          "analyze_page",
+          "screenshot",
+          "list_tabs",
+          "view_browser",
+          "watch_browser"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "method": "remote-http",

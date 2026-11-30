@@ -2,6 +2,20 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "classify_texts",
+          "classify_dimensions",
+          "classify_multi_label",
+          "count_labels",
+          "review_uncertain"
+        ]
+      },
+      {
         "date": "2026-11-16T10:50:54.649Z",
         "method": "remote-http",
         "runId": "2026-11-16T10-50-54Z-9f87e0",
@@ -18,6 +32,20 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "classify_texts",
+          "classify_dimensions",
+          "classify_multi_label",
+          "count_labels",
+          "review_uncertain"
+        ]
+      },
+      {
         "date": "2026-11-16T10:50:46.214Z",
         "method": "remote-http",
         "runId": "2026-11-16T10-50-46Z-5c023d",
@@ -33,6 +61,20 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "classify_texts",
+          "classify_dimensions",
+          "classify_multi_label",
+          "count_labels",
+          "review_uncertain"
+        ]
+      },
       {
         "date": "2026-11-16T10:51:03.688Z",
         "method": "remote-http",

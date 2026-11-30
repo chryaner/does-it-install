@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n/private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/does-it-install/dii-npm-hmCLT5/node_modules/loki-mode/bin/loki:2\n#===============================================================================\n^\n\nSyntaxError: Invalid or unexpected token\n    at wrapSafe (node:internal/modules/cjs/loader:1713:18)\n    at Module._compile (node:internal/modules/cjs/loader:1755:20)\n    at Object..js (node:internal/modules/cjs/loader:1913:10)\n    at Module.load (node:internal/modules/cjs/loader:1505:32)\n    at Function._load (node:internal/modules/cjs/loader:1309:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n    at node:internal/main/run_main_module:36:49\n\nNode.js v22.23.5",
+        "installMs": 20230,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n/private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/does-it-install/dii-npm-ZG1Hzu/node_modules/loki-mode/bin/loki:2\n#===============================================================================\n^\n\nSyntaxError: Invalid or unexpected token\n    at wrapSafe (node:internal/modules/cjs/loader:1713:18)\n    at Module._compile (node:internal/modules/cjs/loader:1755:20)\n    at Object..js (node:internal/modules/cjs/loader:1913:10)\n    at Module.load (node:internal/modules/cjs/loader:1505:32)\n    at Function._load (node:internal/modules/cjs/loader:1309:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n    at node:internal/main/run_main_module:36:49\n\nNode.js v22.23.5",
         "installMs": 11200,
@@ -60,6 +68,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n/tmp/does-it-install/dii-npm-FS8ckN/node_modules/loki-mode/bin/loki:2\n#===============================================================================\n^\n\nSyntaxError: Invalid or unexpected token\n    at wrapSafe (node:internal/modules/cjs/loader:1713:18)\n    at Module._compile (node:internal/modules/cjs/loader:1755:20)\n    at Object..js (node:internal/modules/cjs/loader:1913:10)\n    at Module.load (node:internal/modules/cjs/loader:1505:32)\n    at Function._load (node:internal/modules/cjs/loader:1309:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n    at node:internal/main/run_main_module:36:49\n\nNode.js v22.23.5",
+        "installMs": 8724,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n/tmp/does-it-install/dii-npm-7PNDux/node_modules/loki-mode/bin/loki:2\n#===============================================================================\n^\n\nSyntaxError: Invalid or unexpected token\n    at wrapSafe (node:internal/modules/cjs/loader:1713:18)\n    at Module._compile (node:internal/modules/cjs/loader:1755:20)\n    at Object..js (node:internal/modules/cjs/loader:1913:10)\n    at Module.load (node:internal/modules/cjs/loader:1505:32)\n    at Function._load (node:internal/modules/cjs/loader:1309:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n    at node:internal/main/run_main_module:36:49\n\nNode.js v22.23.5",
         "installMs": 7094,
@@ -117,6 +133,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "npm install loki-mode@10.9.1 exited with code 1\n--- stderr (tail) ---\nnpm error code EBADPLATFORM\nnpm error notsup Unsupported platform for loki-mode@10.9.1: wanted {\"os\":\"darwin,linux\"} (current: {\"os\":\"win32\"})\nnpm error notsup Valid os:  darwin,linux\nnpm error notsup Actual os: win32\nnpm error A complete log of this run can be found in: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-FX9Bel\\.npm-cache\\_logs\\2026-11-30T13_07_04_725Z-debug-0.log",
+        "installMs": 6971,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "install_failed"
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "errorExcerpt": "npm install loki-mode@10.9.1 exited with code 1\n--- stderr (tail) ---\nnpm error code EBADPLATFORM\nnpm error notsup Unsupported platform for loki-mode@10.9.1: wanted {\"os\":\"darwin,linux\"} (current: {\"os\":\"win32\"})\nnpm error notsup Valid os:  darwin,linux\nnpm error notsup Actual os: win32\nnpm error A complete log of this run can be found in: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-ippMpm\\.npm-cache\\_logs\\2026-11-23T12_07_21_222Z-debug-0.log",

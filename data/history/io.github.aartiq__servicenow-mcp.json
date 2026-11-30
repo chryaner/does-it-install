@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected end of JSON input\nUnexpected token '╔', \"  ╔═╗╔╗╔  ╔╦╗╔═╗╔═╗\" is not valid JSON\nUnexpected token '╚', \"  ╚═╗║║║   ║ ║║║╠═╝\" is not valid JSON\nUnexpected token '╚', \"  ╚═╝╝╚╝   ╩\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'S', \"  ServiceNow\"... is not valid JSON\nUnexpected token 'C', \"  Connect An\"... is not valid JSON\nUnexpected end of JSON input\n--- stderr (tail) ---\nUsage: servicenow-mcp [options] [command]\n\nThe most comprehensive ServiceNow MCP server\n\nOptions:\n  -V, --version    output the version number\n  -h, --help       display help for command\n\nCommands:\n  setup [options]  Interactive setup wizard — connect to ServiceNow and your AI\n                   client\n  auth             Per-user authentication management\n  instances        Manage configured ServiceNow instances\n  help [command]   display help for command",
+        "installMs": 6408,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T15:41:59.741Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected end of JSON input\nUnexpected token '╔', \"  ╔═╗╔╗╔  ╔╦╗╔═╗╔═╗\" is not valid JSON\nUnexpected token '╚', \"  ╚═╗║║║   ║ ║║║╠═╝\" is not valid JSON\nUnexpected token '╚', \"  ╚═╝╝╚╝   ╩\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'S', \"  ServiceNow\"... is not valid JSON\nUnexpected token 'C', \"  Connect An\"... is not valid JSON\nUnexpected end of JSON input\n--- stderr (tail) ---\nUsage: servicenow-mcp [options] [command]\n\nThe most comprehensive ServiceNow MCP server\n\nOptions:\n  -V, --version    output the version number\n  -h, --help       display help for command\n\nCommands:\n  setup [options]  Interactive setup wizard — connect to ServiceNow and your AI\n                   client\n  auth             Per-user authentication management\n  instances        Manage configured ServiceNow instances\n  help [command]   display help for command",
         "installMs": 4953,
@@ -20,6 +28,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected end of JSON input\nUnexpected token '╔', \"  ╔═╗╔╗╔  ╔╦╗╔═╗╔═╗\" is not valid JSON\nUnexpected token '╚', \"  ╚═╗║║║   ║ ║║║╠═╝\" is not valid JSON\nUnexpected token '╚', \"  ╚═╝╝╚╝   ╩\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'S', \"  ServiceNow\"... is not valid JSON\nUnexpected token 'C', \"  Connect An\"... is not valid JSON\nUnexpected end of JSON input\n--- stderr (tail) ---\nUsage: servicenow-mcp [options] [command]\n\nThe most comprehensive ServiceNow MCP server\n\nOptions:\n  -V, --version    output the version number\n  -h, --help       display help for command\n\nCommands:\n  setup [options]  Interactive setup wizard — connect to ServiceNow and your AI\n                   client\n  auth             Per-user authentication management\n  instances        Manage configured ServiceNow instances\n  help [command]   display help for command",
+        "installMs": 5078,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T15:42:02.544Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected end of JSON input\nUnexpected token '╔', \"  ╔═╗╔╗╔  ╔╦╗╔═╗╔═╗\" is not valid JSON\nUnexpected token '╚', \"  ╚═╗║║║   ║ ║║║╠═╝\" is not valid JSON\nUnexpected token '╚', \"  ╚═╝╝╚╝   ╩\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'S', \"  ServiceNow\"... is not valid JSON\nUnexpected token 'C', \"  Connect An\"... is not valid JSON\nUnexpected end of JSON input\n--- stderr (tail) ---\nUsage: servicenow-mcp [options] [command]\n\nThe most comprehensive ServiceNow MCP server\n\nOptions:\n  -V, --version    output the version number\n  -h, --help       display help for command\n\nCommands:\n  setup [options]  Interactive setup wizard — connect to ServiceNow and your AI\n                   client\n  auth             Per-user authentication management\n  instances        Manage configured ServiceNow instances\n  help [command]   display help for command",
         "installMs": 5058,
@@ -37,6 +53,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected end of JSON input\nUnexpected token '╔', \"  ╔═╗╔╗╔  ╔╦╗╔═╗╔═╗\" is not valid JSON\nUnexpected token '╚', \"  ╚═╗║║║   ║ ║║║╠═╝\" is not valid JSON\nUnexpected token '╚', \"  ╚═╝╝╚╝   ╩\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'S', \"  ServiceNow\"... is not valid JSON\nUnexpected token 'C', \"  Connect An\"... is not valid JSON\nUnexpected end of JSON input\n--- stderr (tail) ---\nUsage: servicenow-mcp [options] [command]\n\nThe most comprehensive ServiceNow MCP server\n\nOptions:\n  -V, --version    output the version number\n  -h, --help       display help for command\n\nCommands:\n  setup [options]  Interactive setup wizard — connect to ServiceNow and your AI\n                   client\n  auth             Per-user authentication management\n  instances        Manage configured ServiceNow instances\n  help [command]   display help for command",
+        "installMs": 163757,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-08-16T15:42:15.480Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected end of JSON input\nUnexpected token '╔', \"  ╔═╗╔╗╔  ╔╦╗╔═╗╔═╗\" is not valid JSON\nUnexpected token '╚', \"  ╚═╗║║║   ║ ║║║╠═╝\" is not valid JSON\nUnexpected token '╚', \"  ╚═╝╝╚╝   ╩\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'S', \"  ServiceNow\"... is not valid JSON\nUnexpected token 'C', \"  Connect An\"... is not valid JSON\nUnexpected end of JSON input\n--- stderr (tail) ---\nUsage: servicenow-mcp [options] [command]\n\nThe most comprehensive ServiceNow MCP server\n\nOptions:\n  -V, --version    output the version number\n  -h, --help       display help for command\n\nCommands:\n  setup [options]  Interactive setup wizard — connect to ServiceNow and your AI\n                   client\n  auth             Per-user authentication management\n  instances        Manage configured ServiceNow instances\n  help [command]   display help for command",

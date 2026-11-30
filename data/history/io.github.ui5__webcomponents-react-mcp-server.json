@@ -2,6 +2,21 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 5298,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "create_app",
+          "get_component_api",
+          "get_documentation",
+          "get_public_utils",
+          "list_components"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "installMs": 5475,
         "method": "npm",
@@ -94,6 +109,21 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 4320,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "create_app",
+          "get_component_api",
+          "get_documentation",
+          "get_public_utils",
+          "list_components"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:35.779Z",
         "installMs": 2956,
         "method": "npm",
@@ -185,6 +215,21 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 169471,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "create_app",
+          "get_component_api",
+          "get_documentation",
+          "get_public_utils",
+          "list_components"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "installMs": 114310,

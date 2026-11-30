@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInitializing Anytype MCP Server...\nCan't connect to API. Please ensure Anytype is running and reachable.",
+        "installMs": 6715,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInitializing Anytype MCP Server...\nCan't connect to API. Please ensure Anytype is running and reachable.",
         "installMs": 7065,
@@ -52,6 +60,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInitializing Anytype MCP Server...\nCan't connect to API. Please ensure Anytype is running and reachable.",
+        "installMs": 3856,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInitializing Anytype MCP Server...\nCan't connect to API. Please ensure Anytype is running and reachable.",
         "installMs": 5481,
@@ -101,6 +117,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInitializing Anytype MCP Server...\nCan't connect to API. Please ensure Anytype is running and reachable.",
+        "installMs": 100186,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInitializing Anytype MCP Server...\nCan't connect to API. Please ensure Anytype is running and reachable.",

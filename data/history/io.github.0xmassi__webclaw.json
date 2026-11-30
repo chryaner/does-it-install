@@ -2,6 +2,30 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 1629,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "batch",
+          "brand",
+          "crawl",
+          "diff",
+          "extract",
+          "list_extractors",
+          "map",
+          "research",
+          "scrape",
+          "screenshot",
+          "search",
+          "select",
+          "summarize",
+          "vertical_scrape"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "installMs": 1578,
         "method": "npm",
@@ -52,6 +76,30 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 1186,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "batch",
+          "brand",
+          "crawl",
+          "diff",
+          "extract",
+          "list_extractors",
+          "map",
+          "research",
+          "scrape",
+          "screenshot",
+          "search",
+          "select",
+          "summarize",
+          "vertical_scrape"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:35.779Z",
         "installMs": 1062,
         "method": "npm",
@@ -101,6 +149,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\n[@webclaw/mcp] fetching webclaw-v0.7.1-x86_64-pc-windows-msvc.zip (first run for v0.7.1) ...",
+        "installMs": 1734,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "timeout"
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\n[@webclaw/mcp] fetching webclaw-v0.7.1-x86_64-pc-windows-msvc.zip (first run for v0.7.1) ...",

@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nOuroboros collects anonymous usage data (commands, versions, success rates - never code, prompts, or file contents) to guide improvements and to publish aggregate adoption stats.\nOpt out anytime: export OUROBOROS_TELEMETRY=0  |  details: https://github.com/Q00/ouroboros/blob/main/TELEMETRY.md\n\nMCP dependencies not installed: MCP SDK v2 server API unavailable. Install with:\npip install 'ouroboros-ai[mcp]'\nRun MCP 2 in an isolated profile:\n  uvx --isolated --python '>=3.12' --from 'ouroboros-ai[mcp]' ouroboros mcp \nserve --runtime claude-cli\nor:\n  pipx run --spec 'ouroboros-ai[mcp]' ouroboros mcp serve --runtime claude-cli\nDo not combine it with the MCP 1.x-based [claude] or [claude-sdk] extras; use \n[claude-cli] for the CLI path.",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nOuroboros collects anonymous usage data (commands, versions, success rates - never code, prompts, or file contents) to guide improvements and to publish aggregate adoption stats.\nOpt out anytime: export OUROBOROS_TELEMETRY=0  |  details: https://github.com/Q00/ouroboros/blob/main/TELEMETRY.md\n\nMCP dependencies not installed: MCP SDK v2 server API unavailable. Install with:\npip install 'ouroboros-ai[mcp]'\nRun MCP 2 in an isolated profile:\n  uvx --isolated --python '>=3.12' --from 'ouroboros-ai[mcp]' ouroboros mcp \nserve --runtime claude-cli\nor:\n  pipx run --spec 'ouroboros-ai[mcp]' ouroboros mcp serve --runtime claude-cli\nDo not combine it with the MCP 1.x-based [claude] or [claude-sdk] extras; use \n[claude-cli] for the CLI path.",
         "method": "pypi",
@@ -53,6 +60,13 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nOuroboros collects anonymous usage data (commands, versions, success rates - never code, prompts, or file contents) to guide improvements and to publish aggregate adoption stats.\nOpt out anytime: export OUROBOROS_TELEMETRY=0  |  details: https://github.com/Q00/ouroboros/blob/main/TELEMETRY.md\n\nMCP dependencies not installed: MCP SDK v2 server API unavailable. Install with:\npip install 'ouroboros-ai[mcp]'\nRun MCP 2 in an isolated profile:\n  uvx --isolated --python '>=3.12' --from 'ouroboros-ai[mcp]' ouroboros mcp \nserve --runtime claude-cli\nor:\n  pipx run --spec 'ouroboros-ai[mcp]' ouroboros mcp serve --runtime claude-cli\nDo not combine it with the MCP 1.x-based [claude] or [claude-sdk] extras; use \n[claude-cli] for the CLI path.",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nOuroboros collects anonymous usage data (commands, versions, success rates - never code, prompts, or file contents) to guide improvements and to publish aggregate adoption stats.\nOpt out anytime: export OUROBOROS_TELEMETRY=0  |  details: https://github.com/Q00/ouroboros/blob/main/TELEMETRY.md\n\nMCP dependencies not installed: MCP SDK v2 server API unavailable. Install with:\npip install 'ouroboros-ai[mcp]'\nRun MCP 2 in an isolated profile:\n  uvx --isolated --python '>=3.12' --from 'ouroboros-ai[mcp]' ouroboros mcp \nserve --runtime claude-cli\nor:\n  pipx run --spec 'ouroboros-ai[mcp]' ouroboros mcp serve --runtime claude-cli\nDo not combine it with the MCP 1.x-based [claude] or [claude-sdk] extras; use \n[claude-cli] for the CLI path.",
         "method": "pypi",
@@ -103,6 +117,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nOuroboros collects anonymous usage data (commands, versions, success rates - never code, prompts, or file contents) to guide improvements and to publish aggregate adoption stats.\r\nOpt out anytime: export OUROBOROS_TELEMETRY=0  |  details: https://github.com/Q00/ouroboros/blob/main/TELEMETRY.md\r\n\r\nMCP dependencies not installed: MCP SDK v2 server API unavailable. Install \r\nwith: pip install 'ouroboros-ai[mcp]'\r\nRun MCP 2 in an isolated profile:\r\n  uvx --isolated --python '>=3.12' --from 'ouroboros-ai[mcp]' ouroboros mcp \r\nserve --runtime claude-cli\r\nor:\r\n  pipx run --spec 'ouroboros-ai[mcp]' ouroboros mcp serve --runtime claude-cli\r\nDo not combine it with the MCP 1.x-based [claude] or [claude-sdk] extras; use \r\n[claude-cli] for the CLI path.",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nOuroboros collects anonymous usage data (commands, versions, success rates - never code, prompts, or file contents) to guide improvements and to publish aggregate adoption stats.\r\nOpt out anytime: export OUROBOROS_TELEMETRY=0  |  details: https://github.com/Q00/ouroboros/blob/main/TELEMETRY.md\r\n\r\nMCP dependencies not installed: MCP SDK v2 server API unavailable. Install \r\nwith: pip install 'ouroboros-ai[mcp]'\r\nRun MCP 2 in an isolated profile:\r\n  uvx --isolated --python '>=3.12' --from 'ouroboros-ai[mcp]' ouroboros mcp \r\nserve --runtime claude-cli\r\nor:\r\n  pipx run --spec 'ouroboros-ai[mcp]' ouroboros mcp serve --runtime claude-cli\r\nDo not combine it with the MCP 1.x-based [claude] or [claude-sdk] extras; use \r\n[claude-cli] for the CLI path.",

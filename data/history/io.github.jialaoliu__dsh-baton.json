@@ -1,0 +1,72 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 2435,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "dsh_list_workspaces",
+          "dsh_list_sessions",
+          "dsh_list_models",
+          "dsh_read_session",
+          "dsh_send",
+          "dsh_status",
+          "dsh_wait",
+          "dsh_answer",
+          "dsh_cancel",
+          "dsh_call"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 545,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "dsh_list_workspaces",
+          "dsh_list_sessions",
+          "dsh_list_models",
+          "dsh_read_session",
+          "dsh_send",
+          "dsh_status",
+          "dsh_wait",
+          "dsh_answer",
+          "dsh_cancel",
+          "dsh_call"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 8743,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "dsh_list_workspaces",
+          "dsh_list_sessions",
+          "dsh_list_models",
+          "dsh_read_session",
+          "dsh_send",
+          "dsh_status",
+          "dsh_wait",
+          "dsh_answer",
+          "dsh_cancel",
+          "dsh_call"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.JialaoLiu/dsh-baton",
+  "slug": "io.github.jialaoliu__dsh-baton"
+}

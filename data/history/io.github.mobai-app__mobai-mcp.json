@@ -2,6 +2,38 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 5288,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "list_devices",
+          "get_device",
+          "start_bridge",
+          "stop_bridge",
+          "get_screenshot",
+          "get_ui_tree",
+          "tap",
+          "type_text",
+          "swipe",
+          "go_home",
+          "launch_app",
+          "list_apps",
+          "get_ocr",
+          "execute_dsl",
+          "run_agent",
+          "web_list_pages",
+          "web_navigate",
+          "web_get_dom",
+          "web_click",
+          "web_type",
+          "web_execute_js",
+          "http_request"
+        ]
+      },
+      {
         "date": "2026-08-16T15:42:00.997Z",
         "installMs": 4512,
         "method": "npm",
@@ -68,6 +100,38 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 3510,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "list_devices",
+          "get_device",
+          "start_bridge",
+          "stop_bridge",
+          "get_screenshot",
+          "get_ui_tree",
+          "tap",
+          "type_text",
+          "swipe",
+          "go_home",
+          "launch_app",
+          "list_apps",
+          "get_ocr",
+          "execute_dsl",
+          "run_agent",
+          "web_list_pages",
+          "web_navigate",
+          "web_get_dom",
+          "web_click",
+          "web_type",
+          "web_execute_js",
+          "http_request"
+        ]
+      },
+      {
         "date": "2026-08-16T15:41:56.759Z",
         "installMs": 3804,
         "method": "npm",
@@ -133,6 +197,38 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 168694,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "list_devices",
+          "get_device",
+          "start_bridge",
+          "stop_bridge",
+          "get_screenshot",
+          "get_ui_tree",
+          "tap",
+          "type_text",
+          "swipe",
+          "go_home",
+          "launch_app",
+          "list_apps",
+          "get_ocr",
+          "execute_dsl",
+          "run_agent",
+          "web_list_pages",
+          "web_navigate",
+          "web_get_dom",
+          "web_click",
+          "web_type",
+          "web_execute_js",
+          "http_request"
+        ]
+      },
       {
         "date": "2026-08-16T15:42:18.905Z",
         "installMs": 115778,

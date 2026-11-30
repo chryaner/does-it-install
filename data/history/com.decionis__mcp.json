@@ -2,6 +2,27 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 7876,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "decionis_read_policy",
+          "decionis_evaluate",
+          "decionis_list_policy_packs",
+          "decionis_demo",
+          "decionis_verdict_help",
+          "shield.pair",
+          "shield.request_purchase",
+          "shield.check_spending_authority",
+          "shield.get_permission",
+          "shield.request_approval",
+          "shield.get_decision"
+        ]
+      },
+      {
         "date": "2026-11-16T10:50:54.649Z",
         "installMs": 5867,
         "method": "npm",
@@ -208,6 +229,27 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 2241,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "decionis_read_policy",
+          "decionis_evaluate",
+          "decionis_list_policy_packs",
+          "decionis_demo",
+          "decionis_verdict_help",
+          "shield.pair",
+          "shield.request_purchase",
+          "shield.check_spending_authority",
+          "shield.get_permission",
+          "shield.request_approval",
+          "shield.get_decision"
+        ]
+      },
+      {
         "date": "2026-11-16T10:50:46.214Z",
         "installMs": 2162,
         "method": "npm",
@@ -413,6 +455,27 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 77775,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "decionis_read_policy",
+          "decionis_evaluate",
+          "decionis_list_policy_packs",
+          "decionis_demo",
+          "decionis_verdict_help",
+          "shield.pair",
+          "shield.request_purchase",
+          "shield.check_spending_authority",
+          "shield.get_permission",
+          "shield.request_approval",
+          "shield.get_decision"
+        ]
+      },
       {
         "date": "2026-11-16T10:51:03.688Z",
         "installMs": 69070,

@@ -1,0 +1,78 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:54.822Z",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "log_event",
+          "reset_log_chain",
+          "search_memory",
+          "verify_chain",
+          "get_context",
+          "why",
+          "query_events",
+          "time_travel",
+          "get_baseline",
+          "get_token_usage",
+          "get_token_optimization",
+          "memory_diff",
+          "forget"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:43.739Z",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "log_event",
+          "reset_log_chain",
+          "search_memory",
+          "verify_chain",
+          "get_context",
+          "why",
+          "query_events",
+          "time_travel",
+          "get_baseline",
+          "get_token_usage",
+          "get_token_optimization",
+          "memory_diff",
+          "forget"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "log_event",
+          "reset_log_chain",
+          "search_memory",
+          "verify_chain",
+          "get_context",
+          "why",
+          "query_events",
+          "time_travel",
+          "get_baseline",
+          "get_token_usage",
+          "get_token_optimization",
+          "memory_diff",
+          "forget"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.ZIZKA-AI-SL/zizkadb-mcp",
+  "slug": "io.github.zizka-ai-sl__zizkadb-mcp"
+}

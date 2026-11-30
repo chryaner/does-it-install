@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nerror: No solution found when resolving tool dependencies\n  cause: Because onnxruntime>=1.17.0 has no wheels with a matching Python ABI tag (e.g., `cp315`) and tinysuite-search<=0.4.0 depends on onnxruntime>=1.17.0, we can conclude that tinysuite-search<=0.4.0 cannot be used.\n         And because you require tinysuite-search==0.4.0, we can conclude that your requirements are unsatisfiable.\n\nhint: You require CPython 3.15 (`cp315`), but we only found wheels for `onnxruntime` (v1.32.0) with the following Python ABI tags: `cp311`, `cp312`, `cp313`, `cp313t`, `cp314`, `cp314t`",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T02:45:24.166Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nTinySearch server dependencies are not installed.\nInstall them with: pip install \"tinysuite-search[server]\"",
         "method": "pypi",
@@ -11,6 +18,13 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nTinySearch server dependencies are not installed.\nInstall them with: pip install \"tinysuite-search[server]\"",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T02:45:18.892Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nTinySearch server dependencies are not installed.\nInstall them with: pip install \"tinysuite-search[server]\"",
         "method": "pypi",
@@ -19,6 +33,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nTinySearch server dependencies are not installed.\r\nInstall them with: pip install \"tinysuite-search[server]\"",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-08-16T02:45:38.462Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nTinySearch server dependencies are not installed.\r\nInstall them with: pip install \"tinysuite-search[server]\"",

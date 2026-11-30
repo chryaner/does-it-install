@@ -2,6 +2,19 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 5245,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "notion_read",
+          "notion_write",
+          "notion_describe"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:27.243Z",
         "installMs": 4747,
         "method": "npm",
@@ -16,6 +29,19 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 4388,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "notion_read",
+          "notion_write",
+          "notion_describe"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:19.430Z",
         "installMs": 4634,
         "method": "npm",
@@ -29,6 +55,19 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 124549,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "notion_read",
+          "notion_write",
+          "notion_describe"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:39.090Z",
         "installMs": 221367,

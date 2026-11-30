@@ -2,6 +2,25 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 18181,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "SAPRead",
+          "SAPSearch",
+          "SAPNavigate",
+          "SAPLint",
+          "SAPDiagnose",
+          "SAPContext",
+          "SAPManage",
+          "SAPTransport",
+          "SAPGit"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:24.166Z",
         "installMs": 19409,
         "method": "npm",
@@ -22,6 +41,25 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 7668,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "SAPRead",
+          "SAPSearch",
+          "SAPNavigate",
+          "SAPLint",
+          "SAPDiagnose",
+          "SAPContext",
+          "SAPManage",
+          "SAPTransport",
+          "SAPGit"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:18.892Z",
         "installMs": 10428,
         "method": "npm",
@@ -41,6 +79,25 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 306776,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "SAPRead",
+          "SAPSearch",
+          "SAPNavigate",
+          "SAPLint",
+          "SAPDiagnose",
+          "SAPContext",
+          "SAPManage",
+          "SAPTransport",
+          "SAPGit"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:38.462Z",
         "installMs": 295401,

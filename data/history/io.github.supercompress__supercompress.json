@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:54.641Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: valid JSON\nUnexpected token 'u', \"  tui        \"... is not valid JSON\nUnexpected token 'h', \"  help      \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'E', \"Examples:\" is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON",
+        "installMs": 6946,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:45.928Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: valid JSON\nUnexpected token 'u', \"  tui        \"... is not valid JSON\nUnexpected token 'h', \"  help      \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'E', \"Examples:\" is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON",
+        "installMs": 3445,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: valid JSON\nUnexpected token 'u', \"  tui        \"... is not valid JSON\nUnexpected token 'h', \"  help      \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'E', \"Examples:\" is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON\nUnexpected token 's', \"  supercompr\"... is not valid JSON",
+        "installMs": 30913,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.Supercompress/supercompress",
+  "slug": "io.github.supercompress__supercompress"
+}

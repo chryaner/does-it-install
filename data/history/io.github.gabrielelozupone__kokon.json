@@ -2,6 +2,24 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "installMs": 770,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "generate_image",
+          "edit_image",
+          "edit_images",
+          "outpaint_image",
+          "inpaint_image",
+          "upscale_image",
+          "get_image_info",
+          "get_generator_status"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "installMs": 691,
         "method": "npm",
@@ -40,6 +58,24 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "installMs": 531,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "generate_image",
+          "edit_image",
+          "edit_images",
+          "outpaint_image",
+          "inpaint_image",
+          "upscale_image",
+          "get_image_info",
+          "get_generator_status"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "installMs": 656,
         "method": "npm",
@@ -77,6 +113,24 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "installMs": 1818,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "generate_image",
+          "edit_image",
+          "edit_images",
+          "outpaint_image",
+          "inpaint_image",
+          "upscale_image",
+          "get_image_info",
+          "get_generator_status"
+        ]
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "installMs": 1762,

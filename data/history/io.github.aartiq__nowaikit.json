@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[ERROR] No ServiceNow instance configured. Run `nowaikit setup`, or set SERVICENOW_INSTANCE_URL or SN_INSTANCES_CONFIG.",
+        "installMs": 9834,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T15:42:00.997Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[ERROR] No ServiceNow instance configured. Set SERVICENOW_INSTANCE_URL or SN_INSTANCES_CONFIG.",
         "installMs": 14684,
@@ -20,6 +28,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[ERROR] No ServiceNow instance configured. Run `nowaikit setup`, or set SERVICENOW_INSTANCE_URL or SN_INSTANCES_CONFIG.",
+        "installMs": 6401,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T15:41:56.759Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[ERROR] No ServiceNow instance configured. Set SERVICENOW_INSTANCE_URL or SN_INSTANCES_CONFIG.",
         "installMs": 8580,
@@ -37,6 +53,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[ERROR] No ServiceNow instance configured. Run `nowaikit setup`, or set SERVICENOW_INSTANCE_URL or SN_INSTANCES_CONFIG.",
+        "installMs": 229094,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-08-16T15:42:18.905Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[ERROR] No ServiceNow instance configured. Set SERVICENOW_INSTANCE_URL or SN_INSTANCES_CONFIG.",

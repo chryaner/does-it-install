@@ -2,6 +2,27 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 7834,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "arr_status",
+          "search",
+          "fetch",
+          "arr_search_all",
+          "trash_list_profiles",
+          "trash_get_profile",
+          "trash_list_custom_formats",
+          "trash_get_naming",
+          "trash_get_quality_sizes",
+          "trash_compare_profile",
+          "trash_compare_naming"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:27.629Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: No *arr services configured. Set at least one pair of URL and API_KEY environment variables.\nExample: SONARR_URL and SONARR_API_KEY",
         "installMs": 6584,
@@ -12,6 +33,27 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 3190,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "arr_status",
+          "search",
+          "fetch",
+          "arr_search_all",
+          "trash_list_profiles",
+          "trash_get_profile",
+          "trash_list_custom_formats",
+          "trash_get_naming",
+          "trash_get_quality_sizes",
+          "trash_compare_profile",
+          "trash_compare_naming"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:24.037Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: No *arr services configured. Set at least one pair of URL and API_KEY environment variables.\nExample: SONARR_URL and SONARR_API_KEY",
         "installMs": 2711,
@@ -21,6 +63,27 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 133823,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "arr_status",
+          "search",
+          "fetch",
+          "arr_search_all",
+          "trash_list_profiles",
+          "trash_get_profile",
+          "trash_list_custom_formats",
+          "trash_get_naming",
+          "trash_get_quality_sizes",
+          "trash_compare_profile",
+          "trash_compare_naming"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:42.768Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: No *arr services configured. Set at least one pair of URL and API_KEY environment variables.\nExample: SONARR_URL and SONARR_API_KEY",

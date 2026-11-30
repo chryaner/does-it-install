@@ -2,6 +2,24 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 3364,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "sem_find",
+          "sem_grep",
+          "sem_impact",
+          "sem_check",
+          "sem_certify",
+          "sem_diff",
+          "sem_graph",
+          "sem_history"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "installMs": 2050,
         "method": "npm",
@@ -126,6 +144,24 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 2355,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "sem_find",
+          "sem_grep",
+          "sem_impact",
+          "sem_check",
+          "sem_certify",
+          "sem_diff",
+          "sem_graph",
+          "sem_history"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:35.779Z",
         "installMs": 2643,
         "method": "npm",
@@ -249,6 +285,24 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 18857,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "sem_find",
+          "sem_grep",
+          "sem_impact",
+          "sem_check",
+          "sem_certify",
+          "sem_diff",
+          "sem_graph",
+          "sem_history"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "installMs": 12391,

@@ -1,0 +1,54 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 1494,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "list_items",
+          "search_items",
+          "view_item",
+          "get_add_command"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 715,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "list_items",
+          "search_items",
+          "view_item",
+          "get_add_command"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 39907,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "list_items",
+          "search_items",
+          "view_item",
+          "get_add_command"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Anshkaran7/expokit",
+  "slug": "io.github.anshkaran7__expokit"
+}

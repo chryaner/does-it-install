@@ -2,6 +2,20 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "installMs": 18581,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "list_dialogs",
+          "get_messages",
+          "send_message",
+          "search_messages"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "installMs": 7222,
         "method": "npm",
@@ -88,6 +102,20 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 5244,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "list_dialogs",
+          "get_messages",
+          "send_message",
+          "search_messages"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "installMs": 5427,
         "method": "npm",
@@ -173,6 +201,20 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "installMs": 201169,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "list_dialogs",
+          "get_messages",
+          "send_message",
+          "search_messages"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "installMs": 144838,

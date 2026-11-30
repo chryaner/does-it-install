@@ -2,6 +2,23 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 11935,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "list_components",
+          "get_doc",
+          "search_docs",
+          "get_project_setup_guide",
+          "get_api_reference",
+          "search_api",
+          "resolve_import"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:27.243Z",
         "installMs": 7353,
         "method": "npm",
@@ -20,6 +37,23 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 4760,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "list_components",
+          "get_doc",
+          "search_docs",
+          "get_project_setup_guide",
+          "get_api_reference",
+          "search_api",
+          "resolve_import"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:19.430Z",
         "installMs": 3803,
         "method": "npm",
@@ -37,6 +71,23 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 111547,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "list_components",
+          "get_doc",
+          "search_docs",
+          "get_project_setup_guide",
+          "get_api_reference",
+          "search_api",
+          "resolve_import"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:39.090Z",
         "installMs": 249321,

@@ -2,6 +2,30 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "installMs": 1496,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "argon_sandbox_create",
+          "argon_sandbox_discard",
+          "argon_sandbox_keep",
+          "argon_sandbox_extend",
+          "argon_branch_list",
+          "argon_connect",
+          "argon_diff",
+          "argon_merge_preview",
+          "argon_merge_apply",
+          "argon_undo",
+          "argon_pin_create",
+          "argon_pin_list",
+          "argon_pin_sandbox",
+          "argon_snapshot_create"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:27.243Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out",
         "installMs": 30933,
@@ -12,6 +36,30 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "installMs": 1220,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "argon_sandbox_create",
+          "argon_sandbox_discard",
+          "argon_sandbox_keep",
+          "argon_sandbox_extend",
+          "argon_branch_list",
+          "argon_connect",
+          "argon_diff",
+          "argon_merge_preview",
+          "argon_merge_apply",
+          "argon_undo",
+          "argon_pin_create",
+          "argon_pin_list",
+          "argon_pin_sandbox",
+          "argon_snapshot_create"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:19.430Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out",
         "installMs": 30812,
@@ -21,6 +69,30 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "installMs": 5927,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "argon_sandbox_create",
+          "argon_sandbox_discard",
+          "argon_sandbox_keep",
+          "argon_sandbox_extend",
+          "argon_branch_list",
+          "argon_connect",
+          "argon_diff",
+          "argon_merge_preview",
+          "argon_merge_apply",
+          "argon_undo",
+          "argon_pin_create",
+          "argon_pin_list",
+          "argon_pin_sandbox",
+          "argon_snapshot_create"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:39.090Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out",

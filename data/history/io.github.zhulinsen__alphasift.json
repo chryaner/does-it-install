@@ -1,0 +1,49 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-11-30T13:04:54.641Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nBuilding jsonpath==0.82.2\nDownloading curl-cffi (2.8MiB)\nDownloading mini-racer (17.7MiB)\nDownloading lxml (8.4MiB)\nDownloading pandas (10.7MiB)\nDownloading akshare (1.1MiB)\nDownloading numpy (5.3MiB)\n Downloaded curl-cffi\n Downloaded akshare\n Downloaded lxml\n      Built jsonpath==0.82.2\n Downloaded numpy\n Downloaded mini-racer\n Downloaded pandas\nInstalled 48 packages in 365ms\nTraceback (most recent call last):\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py\", line 1887, in _check_help\n    formatter._expand_help(action)\n    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py\", line 729, in _expand_help\n    result = help_string % params\n             ~~~~~~~~~~~~^~~~~~~~\nValueError: stray % at position 8 or unexpected format character '套' (U+5957) at position 10\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/runner/.cache/uv/archive-v0/3JI5gsBJqre8A_Dz/bin/alphasift\", line 12, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/Users/runner/.cache/uv/archive-v0/3JI5gsBJqre8A_Dz/lib/python3.15/site-packages/alphasift/cli.py\", line 459, in main\n    pat_replay.add_argument(\n    ~~~~~~~~~~~~~~~~~~~~~~~^\n        \"--max-overhead-pct\",\n        ^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        help=\"仅保留上方 10% 套牢筹码占比严格低于该百分数的信号（例如 15 表示 <15%）\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py\", line 1695, in add_argument\n    self._check_help(action)\n    ~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py\", line 1889, in _check_help\n    raise ValueError('badly formed help string') from exc\nValueError: badly formed help string",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-11-30T13:04:45.928Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nBuilding jsonpath==0.82.2\nDownloading mini-racer (21.2MiB)\nDownloading curl-cffi (13.4MiB)\nDownloading lxml (5.0MiB)\nDownloading pandas (11.5MiB)\nDownloading akshare (1.1MiB)\n Downloaded akshare\n Downloaded lxml\n      Built jsonpath==0.82.2\n Downloaded curl-cffi\n Downloaded pandas\n Downloaded mini-racer\nInstalled 48 packages in 52ms\nTraceback (most recent call last):\n  File \"/usr/lib/python3.14/argparse.py\", line 1759, in _check_help\n    formatter._expand_help(action)\n    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/usr/lib/python3.14/argparse.py\", line 687, in _expand_help\n    return help_string % params\n           ~~~~~~~~~~~~^~~~~~~~\nValueError: unsupported format character '?' (0x5957) at index 10\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/.cache/uv/archive-v0/DjtUowSaMakQY3nY/bin/alphasift\", line 12, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/home/runner/.cache/uv/archive-v0/DjtUowSaMakQY3nY/lib/python3.14/site-packages/alphasift/cli.py\", line 459, in main\n    pat_replay.add_argument(\n    ~~~~~~~~~~~~~~~~~~~~~~~^\n        \"--max-overhead-pct\",\n        ^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        help=\"仅保留上方 10% 套牢筹码占比严格低于该百分数的信号（例如 15 表示 <15%）\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/lib/python3.14/argparse.py\", line 1573, in add_argument\n    self._check_help(action)\n    ~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/usr/lib/python3.14/argparse.py\", line 1761, in _check_help\n    raise ValueError('badly formed help string') from exc\nValueError: badly formed help string",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "alphasift_list_strategies",
+          "alphasift_get_strategy",
+          "alphasift_compare_strategies",
+          "alphasift_screen",
+          "alphasift_list_patterns",
+          "alphasift_scan_patterns",
+          "alphasift_replay_patterns",
+          "alphasift_overview",
+          "alphasift_doctor_data_sources",
+          "alphasift_notify_status",
+          "alphasift_list_runs",
+          "alphasift_markets_digest",
+          "alphasift_daily_report",
+          "alphasift_markets"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.ZhuLinsen/alphasift",
+  "slug": "io.github.zhulinsen__alphasift"
+}

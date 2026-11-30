@@ -2,6 +2,30 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "installMs": 1009,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "search_flights",
+          "resolve_location",
+          "book_flight",
+          "get_flight_booking",
+          "answer_booking_question",
+          "resolve_hotel_city",
+          "search_hotels",
+          "book_hotel",
+          "get_hotel_booking",
+          "cancel_hotel_booking",
+          "authenticate",
+          "connect_payment",
+          "get_agent_profile",
+          "load_resources"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "installMs": 644,
         "method": "npm",
@@ -124,6 +148,30 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "installMs": 589,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "search_flights",
+          "resolve_location",
+          "book_flight",
+          "get_flight_booking",
+          "answer_booking_question",
+          "resolve_hotel_city",
+          "search_hotels",
+          "book_hotel",
+          "get_hotel_booking",
+          "cancel_hotel_booking",
+          "authenticate",
+          "connect_payment",
+          "get_agent_profile",
+          "load_resources"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "installMs": 517,
         "method": "npm",
@@ -245,6 +293,30 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "installMs": 1812,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "search_flights",
+          "resolve_location",
+          "book_flight",
+          "get_flight_booking",
+          "answer_booking_question",
+          "resolve_hotel_city",
+          "search_hotels",
+          "book_hotel",
+          "get_hotel_booking",
+          "cancel_hotel_booking",
+          "authenticate",
+          "connect_payment",
+          "get_agent_profile",
+          "load_resources"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "installMs": 5066,

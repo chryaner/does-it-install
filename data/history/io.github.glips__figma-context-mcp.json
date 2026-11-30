@@ -2,6 +2,18 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.822Z",
+        "installMs": 36536,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-70a4d8",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "get_figma_data",
+          "download_figma_images"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "installMs": 16580,
         "method": "npm",
@@ -76,6 +88,18 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:43.739Z",
+        "installMs": 11997,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-43Z-7ce2aa",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "get_figma_data",
+          "download_figma_images"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:35.779Z",
         "installMs": 9707,
         "method": "npm",
@@ -149,6 +173,18 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:00.468Z",
+        "installMs": 257255,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-00Z-9e6a24",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "get_figma_data",
+          "download_figma_images"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "installMs": 170701,

@@ -2,6 +2,19 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "searchAppleDocumentation",
+          "fetchAppleDocumentation",
+          "fetchExternalDocumentation",
+          "fetchAppleVideoTranscript"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "method": "remote-http",
         "runId": "2026-11-23T11-58-41Z-598376",
@@ -43,6 +56,19 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "searchAppleDocumentation",
+          "fetchAppleDocumentation",
+          "fetchExternalDocumentation",
+          "fetchAppleVideoTranscript"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "method": "remote-http",
         "runId": "2026-11-23T11-58-39Z-025f37",
@@ -83,6 +109,19 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "method": "remote-http",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "searchAppleDocumentation",
+          "fetchAppleDocumentation",
+          "fetchExternalDocumentation",
+          "fetchAppleVideoTranscript"
+        ]
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "method": "remote-http",

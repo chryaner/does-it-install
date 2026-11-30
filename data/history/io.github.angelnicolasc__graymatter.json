@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "skipped"
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "errorExcerpt": "no npm, pypi, oci or remote distribution to probe",
         "method": "none",
@@ -25,6 +33,23 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "installMs": 2385,
+        "method": "oci",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "checkpoint_resume",
+          "checkpoint_save",
+          "memory_add",
+          "memory_alias",
+          "memory_reflect",
+          "memory_search",
+          "memory_search_batch"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "errorExcerpt": "no npm, pypi, oci or remote distribution to probe",
         "method": "none",
@@ -47,6 +72,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "skipped"
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "errorExcerpt": "no npm, pypi, oci or remote distribution to probe",

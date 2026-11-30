@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading obsidian-wiki (1.6MiB)\n Downloaded obsidian-wiki\nInstalled 1 package in 11ms\n⚠️  obsidian-wiki 2026.11.9 is installed but setup has never been run.\n   Run: obsidian-wiki setup --vault /path/to/your/vault\nobsidian-wiki mcp: No vault configured. Pass Memory('/path/to/vault'), set OBSIDIAN_VAULT_PATH, or run `obsidian-wiki setup`.",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading obsidian-wiki (1.6MiB)\n Downloaded obsidian-wiki\nInstalled 1 package in 5ms\n⚠️  obsidian-wiki 2026.11.8 is installed but setup has never been run.\n   Run: obsidian-wiki setup --vault /path/to/your/vault\nobsidian-wiki mcp: No vault configured. Pass Memory('/path/to/vault'), set OBSIDIAN_VAULT_PATH, or run `obsidian-wiki setup`.",
         "method": "pypi",
@@ -11,6 +18,13 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading obsidian-wiki (1.6MiB)\n Downloaded obsidian-wiki\nInstalled 1 package in 7ms\n⚠️  obsidian-wiki 2026.11.9 is installed but setup has never been run.\n   Run: obsidian-wiki setup --vault /path/to/your/vault\nobsidian-wiki mcp: No vault configured. Pass Memory('/path/to/vault'), set OBSIDIAN_VAULT_PATH, or run `obsidian-wiki setup`.",
+        "method": "pypi",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading obsidian-wiki (1.6MiB)\n Downloaded obsidian-wiki\nInstalled 1 package in 6ms\n⚠️  obsidian-wiki 2026.11.8 is installed but setup has never been run.\n   Run: obsidian-wiki setup --vault /path/to/your/vault\nobsidian-wiki mcp: No vault configured. Pass Memory('/path/to/vault'), set OBSIDIAN_VAULT_PATH, or run `obsidian-wiki setup`.",
         "method": "pypi",
@@ -19,6 +33,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading obsidian-wiki (1.6MiB)\n Downloaded obsidian-wiki\nInstalled 1 package in 1.01s\n??  obsidian-wiki 2026.11.9 is installed but setup has never been run.\r\n   Run: obsidian-wiki setup --vault /path/to/your/vault\r\nobsidian-wiki mcp: No vault configured. Pass Memory('/path/to/vault'), set OBSIDIAN_VAULT_PATH, or run `obsidian-wiki setup`.",
+        "method": "pypi",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading obsidian-wiki (1.6MiB)\n Downloaded obsidian-wiki\nInstalled 1 package in 890ms\n??  obsidian-wiki 2026.11.8 is installed but setup has never been run.\r\n   Run: obsidian-wiki setup --vault /path/to/your/vault\r\nobsidian-wiki mcp: No vault configured. Pass Memory('/path/to/vault'), set OBSIDIAN_VAULT_PATH, or run `obsidian-wiki setup`.",

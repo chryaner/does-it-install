@@ -2,6 +2,26 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:54.641Z",
+        "installMs": 64875,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-54Z-1b19a1",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "fetch",
+          "search",
+          "crawl",
+          "cache",
+          "extract",
+          "find_similar",
+          "research",
+          "agent",
+          "diff",
+          "watch"
+        ]
+      },
+      {
         "date": "2026-11-16T10:50:47.927Z",
         "installMs": 58991,
         "method": "npm",
@@ -124,6 +144,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:45.928Z",
+        "errorExcerpt": "npm install wigolo@0.3.4 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path /tmp/does-it-install/dii-npm-el0f22/node_modules/onnxruntime-node\nnpm error command failed\nnpm error command sh -c node ./script/install\nnpm error Downloading \"https://github.com/microsoft/onnxruntime/releases/download/v1.21.0/onnxruntime-linux-x64-gpu-1.21.0.tgz\"...\nnpm error `nvcc` not found. Assuming CUDA 12.\nnpm error /tmp/does-it-install/dii-npm-el0f22/node_modules/onnxruntime-node/script/install.js:112\nnpm error         throw new Error(`Failed to download the binaries: ${res.statusCode} ${res.statusMessage}.\nnpm error         ^\nnpm error\nnpm error Error: Failed to download the binaries: 404 Not Found.\nnpm error\nnpm error Use \"--onnxruntime-node-install-cuda=skip\" to skip the installation. You will still be able to use ONNX Runtime, but the CUDA EP will not be available.\nnpm error     at ClientRequest.<anonymous> (/tmp/does-it-install/dii-npm-el0f22/node_modules/onnxruntime-node/script/install.js:112:15)\nnpm error     at Object.onceWrapper (node:events:634:26)\nnpm error     at ClientRequest.emit (node:events:519:28)\nnpm error     at ClientRequest.emit (node:domain:489:12)\nnpm error     at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\nnpm error     at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\nnpm error     at TLSSocket.socketOnData (node:_http_client:615:22)\nnpm error     at TLSSocket.emit (node:events:519:28)\nnpm error     at TLSSocket.emit (node:domain:489:12)\nnpm error     at addChunk (node:internal/streams/readable:561:12)\nnpm error\nnpm error Node.js v22.23.5\nnpm error A complete log of this run can be found in: /tmp/does-it-install/dii-npm-el0f22/.npm-cache/_logs/2026-11-30T13_05_03_039Z-debug-0.log",
+        "installMs": 25004,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-45Z-66da49",
+        "status": "install_failed"
+      },
+      {
         "date": "2026-11-16T10:50:42.587Z",
         "installMs": 33374,
         "method": "npm",
@@ -245,6 +273,26 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:11.404Z",
+        "installMs": 190808,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-11Z-50a483",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "fetch",
+          "search",
+          "crawl",
+          "cache",
+          "extract",
+          "find_similar",
+          "research",
+          "agent",
+          "diff",
+          "watch"
+        ]
+      },
       {
         "date": "2026-11-16T10:51:04.903Z",
         "installMs": 193464,

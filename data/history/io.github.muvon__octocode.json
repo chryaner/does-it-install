@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\noctocode: downloading 0.30.2...",
+        "installMs": 815,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "timeout"
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\noctocode: downloading 0.29.2...",
         "installMs": 712,
@@ -57,6 +65,20 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-11-30T13:04:47.051Z",
+        "installMs": 695,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "graphrag",
+          "semantic_search",
+          "structural_search",
+          "view_signatures"
+        ]
+      },
       {
         "date": "2026-11-23T11:58:35.779Z",
         "installMs": 757,
@@ -143,6 +165,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\noctocode: downloading 0.30.2...\ntar: Cannot connect to C: resolve failed\noctocode: Command failed: tar -xf C:\\Users\\runneradmin\\.cache\\muvon\\octocode\\0.30.2.8412\\archive.zip -C C:\\Users\\runneradmin\\.cache\\muvon\\octocode\\0.30.2.8412",
+        "installMs": 1976,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\noctocode: downloading 0.29.2...\ntar: Cannot connect to C: resolve failed\noctocode: Command failed: tar -xf C:\\Users\\runneradmin\\.cache\\muvon\\octocode\\0.29.2.5668\\archive.zip -C C:\\Users\\runneradmin\\.cache\\muvon\\octocode\\0.29.2.5668",

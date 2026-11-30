@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-11-30T13:04:56.829Z",
+        "errorExcerpt": "listTools failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nNo existing OAuth tokens found, starting fresh authentication.\n\nNo existing OAuth tokens found, starting fresh authentication.\n\nAuthentication required, starting OAuth flow...\n\nListening for OAuth callback on port 8090...",
+        "installMs": 18867,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-56Z-44decb",
+        "status": "timeout"
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "installMs": 4410,
         "method": "npm",
@@ -62,6 +70,14 @@
     ],
     "linux": [
       {
+        "date": "2026-11-30T13:04:47.051Z",
+        "errorExcerpt": "listTools failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nNo existing OAuth tokens found, starting fresh authentication.\n\nNo existing OAuth tokens found, starting fresh authentication.\n\nAuthentication required, starting OAuth flow...\n\nListening for OAuth callback on port 8090...",
+        "installMs": 7450,
+        "method": "npm",
+        "runId": "2026-11-30T13-04-47Z-c30a7f",
+        "status": "timeout"
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "installMs": 4186,
         "method": "npm",
@@ -121,6 +137,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-11-30T13:05:04.305Z",
+        "errorExcerpt": "listTools failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nNo existing OAuth tokens found, starting fresh authentication.\n\nNo existing OAuth tokens found, starting fresh authentication.\n\nAuthentication required, starting OAuth flow...\n\nListening for OAuth callback on port 8090...",
+        "installMs": 384526,
+        "method": "npm",
+        "runId": "2026-11-30T13-05-04Z-7d8cdc",
+        "status": "timeout"
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "installMs": 249297,
