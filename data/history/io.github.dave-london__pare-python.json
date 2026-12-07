@@ -1,0 +1,84 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 8845,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "pip-install",
+          "pip-list",
+          "pip-show",
+          "mypy",
+          "ruff-check",
+          "ruff-format",
+          "pip-audit",
+          "pytest",
+          "uv-install",
+          "uv-run",
+          "black",
+          "conda",
+          "pyenv",
+          "poetry"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4465,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "pip-install",
+          "pip-list",
+          "pip-show",
+          "mypy",
+          "ruff-check",
+          "ruff-format",
+          "pip-audit",
+          "pytest",
+          "uv-install",
+          "uv-run",
+          "black",
+          "conda",
+          "pyenv",
+          "poetry"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 175792,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "pip-install",
+          "pip-list",
+          "pip-show",
+          "mypy",
+          "ruff-check",
+          "ruff-format",
+          "pip-audit",
+          "pytest",
+          "uv-install",
+          "uv-run",
+          "black",
+          "conda",
+          "pyenv",
+          "poetry"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-python",
+  "slug": "io.github.dave-london__pare-python"
+}

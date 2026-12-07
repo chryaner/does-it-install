@@ -2,6 +2,33 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:47.313Z",
+        "installMs": 11344,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "pass",
+        "toolCount": 17,
+        "toolNames": [
+          "extract_design",
+          "verify_ui",
+          "get_job_status",
+          "list_jobs",
+          "cancel_job",
+          "get_tokens",
+          "get_colors",
+          "get_typography",
+          "get_components",
+          "compute_drift",
+          "get_findings",
+          "export",
+          "search_tokens",
+          "find_nearest_color",
+          "get_region",
+          "get_component",
+          "list_failing_contrast_pairs"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:54.641Z",
         "installMs": 13020,
         "method": "npm",
@@ -85,6 +112,33 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:44.668Z",
+        "installMs": 4239,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "pass",
+        "toolCount": 17,
+        "toolNames": [
+          "extract_design",
+          "verify_ui",
+          "get_job_status",
+          "list_jobs",
+          "cancel_job",
+          "get_tokens",
+          "get_colors",
+          "get_typography",
+          "get_components",
+          "compute_drift",
+          "get_findings",
+          "export",
+          "search_tokens",
+          "find_nearest_color",
+          "get_region",
+          "get_component",
+          "list_failing_contrast_pairs"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:45.928Z",
         "installMs": 5784,
         "method": "npm",
@@ -167,6 +221,33 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "installMs": 210124,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "pass",
+        "toolCount": 17,
+        "toolNames": [
+          "extract_design",
+          "verify_ui",
+          "get_job_status",
+          "list_jobs",
+          "cancel_job",
+          "get_tokens",
+          "get_colors",
+          "get_typography",
+          "get_components",
+          "compute_drift",
+          "get_findings",
+          "export",
+          "search_tokens",
+          "find_nearest_color",
+          "get_region",
+          "get_component",
+          "list_failing_contrast_pairs"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:11.404Z",
         "installMs": 191215,

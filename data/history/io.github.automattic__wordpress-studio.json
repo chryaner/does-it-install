@@ -1,0 +1,98 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 21591,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 29,
+        "toolNames": [
+          "studio_instructions",
+          "site_create",
+          "site_list",
+          "site_info",
+          "site_start",
+          "site_stop",
+          "site_delete",
+          "preview_create",
+          "preview_list",
+          "preview_update",
+          "preview_delete",
+          "wp_cli",
+          "scaffold_theme",
+          "pick_design",
+          "validate_blocks",
+          "take_screenshot",
+          "inspect_design",
+          "install_taxonomy_scripts",
+          "need_for_speed",
+          "rank_me_up",
+          "site_connected_remote_sites",
+          "wpcom_request",
+          "site_push",
+          "site_pull",
+          "site_import",
+          "site_export",
+          "open_annotation_browser",
+          "send_feedback",
+          "present_design_options"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 5481,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 29,
+        "toolNames": [
+          "studio_instructions",
+          "site_create",
+          "site_list",
+          "site_info",
+          "site_start",
+          "site_stop",
+          "site_delete",
+          "preview_create",
+          "preview_list",
+          "preview_update",
+          "preview_delete",
+          "wp_cli",
+          "scaffold_theme",
+          "pick_design",
+          "validate_blocks",
+          "take_screenshot",
+          "inspect_design",
+          "install_taxonomy_scripts",
+          "need_for_speed",
+          "rank_me_up",
+          "site_connected_remote_sites",
+          "wpcom_request",
+          "site_push",
+          "site_pull",
+          "site_import",
+          "site_export",
+          "open_annotation_browser",
+          "send_feedback",
+          "present_design_options"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out",
+        "installMs": 289732,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "timeout"
+      }
+    ]
+  },
+  "serverId": "io.github.Automattic/wordpress-studio",
+  "slug": "io.github.automattic__wordpress-studio"
+}

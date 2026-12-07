@@ -1,0 +1,78 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 1180,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "login",
+          "list_sandboxes",
+          "sandbox_status",
+          "create_sandbox",
+          "connect_sandbox",
+          "start_sandbox",
+          "stop_sandbox",
+          "run_command",
+          "get_command_result",
+          "cancel_command",
+          "branch_sandbox",
+          "destroy_sandbox"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 944,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "login",
+          "list_sandboxes",
+          "sandbox_status",
+          "create_sandbox",
+          "connect_sandbox",
+          "start_sandbox",
+          "stop_sandbox",
+          "run_command",
+          "get_command_result",
+          "cancel_command",
+          "branch_sandbox",
+          "destroy_sandbox"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 37388,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "login",
+          "list_sandboxes",
+          "sandbox_status",
+          "create_sandbox",
+          "connect_sandbox",
+          "start_sandbox",
+          "stop_sandbox",
+          "run_command",
+          "get_command_result",
+          "cancel_command",
+          "branch_sandbox",
+          "destroy_sandbox"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Godcreatebugs/raytrace",
+  "slug": "io.github.godcreatebugs__raytrace"
+}

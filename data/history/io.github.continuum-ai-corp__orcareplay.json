@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:47.313Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ],\n          \"message\": \"Invalid input: expected object, received undefined\"\n        },\n        {\n          \"code\": \"unrecognized_keys\",\n          \"keys\": [\n            \"command\",\n            \"args\"\n          ],\n          \"path\": [],\n          \"message\": \"Unrecognized keys: \\\"command\\\", \\\"args\\\"\"\n        }\n      ]\n    ],\n    \"path\": [],\n    \"message\": \"Invalid input\"\n  }\n]\nUnexpected end of JSON input\nUnexpected token 'D', \"Docs: http\"... is not valid JSON\nUnexpected end of JSON input",
+        "installMs": 4954,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ],\n          \"message\": \"Invalid input: expected object, received undefined\"\n        },\n        {\n          \"code\": \"unrecognized_keys\",\n          \"keys\": [\n            \"command\",\n            \"args\"\n          ],\n          \"path\": [],\n          \"message\": \"Unrecognized keys: \\\"command\\\", \\\"args\\\"\"\n        }\n      ]\n    ],\n    \"path\": [],\n    \"message\": \"Invalid input\"\n  }\n]\nUnexpected end of JSON input\nUnexpected token 'D', \"Docs: http\"... is not valid JSON\nUnexpected end of JSON input",
         "installMs": 4085,
@@ -20,6 +28,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:44.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ],\n          \"message\": \"Invalid input: expected object, received undefined\"\n        },\n        {\n          \"code\": \"unrecognized_keys\",\n          \"keys\": [\n            \"command\",\n            \"args\"\n          ],\n          \"path\": [],\n          \"message\": \"Unrecognized keys: \\\"command\\\", \\\"args\\\"\"\n        }\n      ]\n    ],\n    \"path\": [],\n    \"message\": \"Invalid input\"\n  }\n]\nUnexpected end of JSON input\nUnexpected token 'D', \"Docs: http\"... is not valid JSON\nUnexpected end of JSON input",
+        "installMs": 2835,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ],\n          \"message\": \"Invalid input: expected object, received undefined\"\n        },\n        {\n          \"code\": \"unrecognized_keys\",\n          \"keys\": [\n            \"command\",\n            \"args\"\n          ],\n          \"path\": [],\n          \"message\": \"Unrecognized keys: \\\"command\\\", \\\"args\\\"\"\n        }\n      ]\n    ],\n    \"path\": [],\n    \"message\": \"Invalid input\"\n  }\n]\nUnexpected end of JSON input\nUnexpected token 'D', \"Docs: http\"... is not valid JSON\nUnexpected end of JSON input",
         "installMs": 3711,
@@ -37,6 +53,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ],\n          \"message\": \"Invalid input: expected object, received undefined\"\n        },\n        {\n          \"code\": \"unrecognized_keys\",\n          \"keys\": [\n            \"command\",\n            \"args\"\n          ],\n          \"path\": [],\n          \"message\": \"Unrecognized keys: \\\"command\\\", \\\"args\\\"\"\n        }\n      ]\n    ],\n    \"path\": [],\n    \"message\": \"Invalid input\"\n  }\n]\nUnexpected end of JSON input\nUnexpected token 'D', \"Docs: http\"... is not valid JSON\nUnexpected end of JSON input",
+        "installMs": 37306,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ],\n          \"message\": \"Invalid input: expected object, received undefined\"\n        },\n        {\n          \"code\": \"unrecognized_keys\",\n          \"keys\": [\n            \"command\",\n            \"args\"\n          ],\n          \"path\": [],\n          \"message\": \"Unrecognized keys: \\\"command\\\", \\\"args\\\"\"\n        }\n      ]\n    ],\n    \"path\": [],\n    \"message\": \"Invalid input\"\n  }\n]\nUnexpected end of JSON input\nUnexpected token 'D', \"Docs: http\"... is not valid JSON\nUnexpected end of JSON input",

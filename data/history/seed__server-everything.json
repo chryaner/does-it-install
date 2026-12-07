@@ -2,6 +2,29 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 11141,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "echo",
+          "get-annotated-message",
+          "get-env",
+          "get-resource-links",
+          "get-resource-reference",
+          "get-structured-content",
+          "get-sum",
+          "get-tiny-image",
+          "gzip-file-as-resource",
+          "toggle-simulated-logging",
+          "toggle-subscriber-updates",
+          "trigger-long-running-operation",
+          "simulate-research-query"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:54.641Z",
         "installMs": 8299,
         "method": "npm",
@@ -574,6 +597,29 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 5283,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "echo",
+          "get-annotated-message",
+          "get-env",
+          "get-resource-links",
+          "get-resource-reference",
+          "get-structured-content",
+          "get-sum",
+          "get-tiny-image",
+          "gzip-file-as-resource",
+          "toggle-simulated-logging",
+          "toggle-subscriber-updates",
+          "trigger-long-running-operation",
+          "simulate-research-query"
+        ]
+      },
       {
         "date": "2026-11-30T13:04:45.928Z",
         "installMs": 3625,
@@ -1169,6 +1215,29 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 206975,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "echo",
+          "get-annotated-message",
+          "get-env",
+          "get-resource-links",
+          "get-resource-reference",
+          "get-structured-content",
+          "get-sum",
+          "get-tiny-image",
+          "gzip-file-as-resource",
+          "toggle-simulated-logging",
+          "toggle-subscriber-updates",
+          "trigger-long-running-operation",
+          "simulate-research-query"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:11.404Z",
         "installMs": 116803,

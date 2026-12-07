@@ -1,0 +1,66 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 16119,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "build",
+          "test",
+          "run",
+          "publish",
+          "restore",
+          "clean",
+          "add-package",
+          "list-package"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4299,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "build",
+          "test",
+          "run",
+          "publish",
+          "restore",
+          "clean",
+          "add-package",
+          "list-package"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 182102,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "build",
+          "test",
+          "run",
+          "publish",
+          "restore",
+          "clean",
+          "add-package",
+          "list-package"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-dotnet",
+  "slug": "io.github.dave-london__pare-dotnet"
+}

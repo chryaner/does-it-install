@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:47.313Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND mcp.planexe.org",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "connect_failed"
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND mcp.planexe.org",
         "method": "remote-http",
@@ -65,6 +72,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:44.668Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND mcp.planexe.org",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "connect_failed"
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND mcp.planexe.org",
         "method": "remote-http",
@@ -127,6 +141,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND mcp.planexe.org",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "connect_failed"
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND mcp.planexe.org",

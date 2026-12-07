@@ -1,0 +1,72 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 6647,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "build",
+          "test",
+          "vet",
+          "run",
+          "mod-tidy",
+          "fmt",
+          "generate",
+          "env",
+          "list",
+          "get"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3568,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "build",
+          "test",
+          "vet",
+          "run",
+          "mod-tidy",
+          "fmt",
+          "generate",
+          "env",
+          "list",
+          "get"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 145300,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "build",
+          "test",
+          "vet",
+          "run",
+          "mod-tidy",
+          "fmt",
+          "generate",
+          "env",
+          "list",
+          "get"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/go",
+  "slug": "io.github.dave-london__go"
+}

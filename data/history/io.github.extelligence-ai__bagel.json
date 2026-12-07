@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:46.320Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "skipped"
+      },
+      {
         "date": "2026-11-30T13:04:56.829Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
         "installMs": 0,
@@ -51,6 +59,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:39.300Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nDisk usage: cache /home/ubuntu/.cache/bagel = 0 bytes, artifacts /home/ubuntu/.bagel/artifacts = 0 bytes\nINFO:     Started server process [17]\nINFO:     Waiting for application startup.\nStreamableHTTP session manager started\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)",
+        "installMs": 33128,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "timeout"
+      },
+      {
         "date": "2026-11-30T13:04:47.051Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nDisk usage: cache /home/ubuntu/.cache/bagel = 0 bytes, artifacts /home/ubuntu/.bagel/artifacts = 0 bytes\nINFO:     Started server process [17]\nINFO:     Waiting for application startup.\nStreamableHTTP session manager started\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)",
         "installMs": 31282,
@@ -99,6 +115,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "skipped"
+      },
       {
         "date": "2026-11-30T13:05:04.305Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",

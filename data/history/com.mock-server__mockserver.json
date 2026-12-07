@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "skipped"
+      },
+      {
         "date": "2026-11-16T10:50:49.802Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
         "installMs": 0,
@@ -36,6 +44,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: ine 1 column 5)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 6 (line 1 column 7)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 4 (line 1 column 5)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\n--- stderr (tail) ---\nPicked up JAVA_TOOL_OPTIONS: -XX:+UseZGC",
+        "installMs": 6878,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "timeout"
+      },
+      {
         "date": "2026-11-16T10:50:47.770Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: ine 1 column 5)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 6 (line 1 column 7)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 4 (line 1 column 5)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\nNo number after minus sign in JSON at position 2 (line 1 column 3)\n--- stderr (tail) ---\nPicked up JAVA_TOOL_OPTIONS: -XX:+UseZGC",
         "installMs": 5392,
@@ -69,6 +85,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "skipped"
+      },
       {
         "date": "2026-11-16T10:51:00.349Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",

@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDataverseCLI collects anonymous usage data to improve the product.\nTo opt out: set DATAVERSE_TELEMETRY_OPT_OUT=1\n\nUsage: dataverse mcp <subcommand-or-url> [options]\n\nSubcommands:\n  <url>          Start MCP server. Routes to Dataverse or ERP based on URL host.\n  allow <appId>  Allow an app as MCP client (--erp targets the F&O allow-list)\n\nRun 'dataverse mcp allow --help' for allow-command options.\nRun 'dataverse mcp <dataverseUrl> --help' for Dataverse server options.\nRun 'dataverse mcp <erpUrl> --help' for ERP server options.",
+        "installMs": 13451,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "needs_config"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDataverseCLI collects anonymous usage data to improve the product.\nTo opt out: set DATAVERSE_TELEMETRY_OPT_OUT=1\n\nUsage: dataverse mcp <subcommand-or-url> [options]\n\nSubcommands:\n  <url>          Start MCP server. Routes to Dataverse or ERP based on URL host.\n  allow <appId>  Allow an app as MCP client (--erp targets the F&O allow-list)\n\nRun 'dataverse mcp allow --help' for allow-command options.\nRun 'dataverse mcp <dataverseUrl> --help' for Dataverse server options.\nRun 'dataverse mcp <erpUrl> --help' for ERP server options.",
+        "installMs": 2662,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "needs_config"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDataverseCLI collects anonymous usage data to improve the product.\r\nTo opt out: set DATAVERSE_TELEMETRY_OPT_OUT=1\r\n\r\nUsage: dataverse mcp <subcommand-or-url> [options]\r\n\r\nSubcommands:\r\n  <url>          Start MCP server. Routes to Dataverse or ERP based on URL host.\r\n  allow <appId>  Allow an app as MCP client (--erp targets the F&O allow-list)\r\n\r\nRun 'dataverse mcp allow --help' for allow-command options.\r\nRun 'dataverse mcp <dataverseUrl> --help' for Dataverse server options.\r\nRun 'dataverse mcp <erpUrl> --help' for ERP server options.",
+        "installMs": 20022,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "needs_config"
+      }
+    ]
+  },
+  "serverId": "com.microsoft/dataverse",
+  "slug": "com.microsoft__dataverse"
+}

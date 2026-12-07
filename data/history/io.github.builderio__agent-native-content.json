@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://content.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://content.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://content.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://content.agent-native.com\",\"authorizeUrl\":\"https://content.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://content.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://content.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://content.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://content.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://content.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://content.agent-native.com\",\"authorizeUrl\":\"https://content.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://content.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://content.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -32,6 +39,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://content.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://content.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://content.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://content.agent-native.com\",\"authorizeUrl\":\"https://content.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://content.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://content.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://content.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://content.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://content.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://content.agent-native.com\",\"authorizeUrl\":\"https://content.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://content.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://content.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -61,6 +75,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://content.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://content.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://content.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://content.agent-native.com\",\"authorizeUrl\":\"https://content.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://content.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://content.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://content.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://content.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://content.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://content.agent-native.com\",\"authorizeUrl\":\"https://content.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://content.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://content.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",

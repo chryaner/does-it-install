@@ -1,0 +1,81 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 5665,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3437,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 147667,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/docker",
+  "slug": "io.github.dave-london__docker"
+}

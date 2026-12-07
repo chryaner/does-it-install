@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "skipped"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: ON input\nUnexpected token 'M', \"  Mirli 0.7.\"... is not valid JSON\nUnexpected token 'M', \"  MCP endpoi\"... is not valid JSON\nUnexpected token 'A', \"  Access tok\"... is not valid JSON\nUnexpected token 'P', \"  Profile   \"... is not valid JSON\nUnexpected token 'D', \"  Data direc\"... is not valid JSON\nUnexpected token 'L', \"  Log file  \"... is not valid JSON\nUnexpected token 'L', \"  Log level \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'M', \"Mirli 0.7.\"... is not valid JSON\n--- stderr (tail) ---\n12:51:16 WARNING mirli.cli: Binding 0.0.0.0 exposes Mirli beyond this machine, and no access token is set; anyone who can reach this port can generate audio and read your library. Set MIRLI_API_TOKEN to require one.",
+        "installMs": 18050,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "timeout"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "skipped"
+      }
+    ]
+  },
+  "serverId": "io.github.HamSanders/mirli",
+  "slug": "io.github.hamsanders__mirli"
+}

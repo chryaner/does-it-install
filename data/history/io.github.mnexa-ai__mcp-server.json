@@ -2,6 +2,34 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 39051,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 18,
+        "toolNames": [
+          "send_email",
+          "reply_to_message",
+          "list_messages",
+          "get_message",
+          "get_attachment_data",
+          "list_agents",
+          "whoami",
+          "create_agent",
+          "update_agent",
+          "delete_agent",
+          "list_domains",
+          "register_domain",
+          "verify_domain",
+          "delete_domain",
+          "list_pending_messages",
+          "get_pending_message",
+          "approve_pending_message",
+          "reject_pending_message"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:56.829Z",
         "installMs": 8237,
         "method": "npm",
@@ -60,6 +88,34 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 4235,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 18,
+        "toolNames": [
+          "send_email",
+          "reply_to_message",
+          "list_messages",
+          "get_message",
+          "get_attachment_data",
+          "list_agents",
+          "whoami",
+          "create_agent",
+          "update_agent",
+          "delete_agent",
+          "list_domains",
+          "register_domain",
+          "verify_domain",
+          "delete_domain",
+          "list_pending_messages",
+          "get_pending_message",
+          "approve_pending_message",
+          "reject_pending_message"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:47.051Z",
         "installMs": 3781,
         "method": "npm",
@@ -117,6 +173,34 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 145492,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 18,
+        "toolNames": [
+          "send_email",
+          "reply_to_message",
+          "list_messages",
+          "get_message",
+          "get_attachment_data",
+          "list_agents",
+          "whoami",
+          "create_agent",
+          "update_agent",
+          "delete_agent",
+          "list_domains",
+          "register_domain",
+          "verify_domain",
+          "delete_domain",
+          "list_pending_messages",
+          "get_pending_message",
+          "approve_pending_message",
+          "reject_pending_message"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:04.305Z",
         "installMs": 93952,

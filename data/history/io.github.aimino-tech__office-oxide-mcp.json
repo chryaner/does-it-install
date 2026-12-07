@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "errorExcerpt": "npm install @aimino/opendocswork-mcp@0.2.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path /private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/does-it-install/dii-npm-IMa0Wz/node_modules/@aimino/opendocswork-mcp\nnpm error command failed\nnpm error command sh -c node install.js\nnpm error Downloading opendocswork-mcp for aarch64-apple-darwin...\nnpm error Failed to download binary: Download failed: 404\nnpm error A complete log of this run can be found in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/does-it-install/dii-npm-IMa0Wz/.npm-cache/_logs/2026-12-07T12_52_30_028Z-debug-0.log",
+        "installMs": 3200,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "install_failed"
+      },
+      {
         "date": "2026-11-30T13:04:56.829Z",
         "errorExcerpt": "npm install @aimino/opendocswork-mcp@0.2.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path /private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/does-it-install/dii-npm-Oosw5a/node_modules/@aimino/opendocswork-mcp\nnpm error command failed\nnpm error command sh -c node install.js\nnpm error Downloading opendocswork-mcp for aarch64-apple-darwin...\nnpm error Failed to download binary: Download failed: 404\nnpm error A complete log of this run can be found in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/does-it-install/dii-npm-Oosw5a/.npm-cache/_logs/2026-11-30T13_07_40_461Z-debug-0.log",
         "installMs": 1406,
@@ -27,6 +35,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "errorExcerpt": "npm install @aimino/opendocswork-mcp@0.2.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path /tmp/does-it-install/dii-npm-1ofz9y/node_modules/@aimino/opendocswork-mcp\nnpm error command failed\nnpm error command sh -c node install.js\nnpm error Downloading opendocswork-mcp for x86_64-unknown-linux-gnu...\nnpm error Failed to download binary: Download failed: 404\nnpm error A complete log of this run can be found in: /tmp/does-it-install/dii-npm-1ofz9y/.npm-cache/_logs/2026-12-07T12_50_57_827Z-debug-0.log",
+        "installMs": 1356,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "install_failed"
+      },
+      {
         "date": "2026-11-30T13:04:47.051Z",
         "errorExcerpt": "npm install @aimino/opendocswork-mcp@0.2.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path /tmp/does-it-install/dii-npm-THfQBL/node_modules/@aimino/opendocswork-mcp\nnpm error command failed\nnpm error command sh -c node install.js\nnpm error Downloading opendocswork-mcp for x86_64-unknown-linux-gnu...\nnpm error Failed to download binary: Download failed: 404\nnpm error A complete log of this run can be found in: /tmp/does-it-install/dii-npm-THfQBL/.npm-cache/_logs/2026-11-30T13_06_23_569Z-debug-0.log",
         "installMs": 865,
@@ -51,6 +67,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "npm install @aimino/opendocswork-mcp@0.2.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-wBAu2x\\node_modules\\@aimino\\opendocswork-mcp\nnpm error command failed\nnpm error command C:\\Windows\\system32\\cmd.exe /d /s /c node install.js\nnpm error Downloading opendocswork-mcp.exe for x86_64-pc-windows-msvc...\nnpm error Failed to download binary: Download failed: 404\nnpm error A complete log of this run can be found in: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-wBAu2x\\.npm-cache\\_logs\\2026-12-07T13_12_38_329Z-debug-0.log",
+        "installMs": 1832,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "install_failed"
+      },
       {
         "date": "2026-11-30T13:05:04.305Z",
         "errorExcerpt": "npm install @aimino/opendocswork-mcp@0.2.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-SpgFvC\\node_modules\\@aimino\\opendocswork-mcp\nnpm error command failed\nnpm error command C:\\Windows\\system32\\cmd.exe /d /s /c node install.js\nnpm error Downloading opendocswork-mcp.exe for x86_64-pc-windows-msvc...\nnpm error Failed to download binary: Download failed: 404\nnpm error A complete log of this run can be found in: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-SpgFvC\\.npm-cache\\_logs\\2026-11-30T13_23_09_422Z-debug-0.log",

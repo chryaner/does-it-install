@@ -1,0 +1,78 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:47.313Z",
+        "installMs": 11684,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "build",
+          "test",
+          "clippy",
+          "run",
+          "add",
+          "remove",
+          "fmt",
+          "doc",
+          "check",
+          "update",
+          "tree",
+          "audit"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:44.668Z",
+        "installMs": 3314,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "build",
+          "test",
+          "clippy",
+          "run",
+          "add",
+          "remove",
+          "fmt",
+          "doc",
+          "check",
+          "update",
+          "tree",
+          "audit"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "installMs": 130494,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "build",
+          "test",
+          "clippy",
+          "run",
+          "add",
+          "remove",
+          "fmt",
+          "doc",
+          "check",
+          "update",
+          "tree",
+          "audit"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-cargo",
+  "slug": "io.github.dave-london__pare-cargo"
+}

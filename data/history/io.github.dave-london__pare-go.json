@@ -1,0 +1,75 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 15559,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "build",
+          "test",
+          "vet",
+          "run",
+          "mod-tidy",
+          "fmt",
+          "generate",
+          "env",
+          "list",
+          "get",
+          "golangci-lint"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4939,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "build",
+          "test",
+          "vet",
+          "run",
+          "mod-tidy",
+          "fmt",
+          "generate",
+          "env",
+          "list",
+          "get",
+          "golangci-lint"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 180831,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "build",
+          "test",
+          "vet",
+          "run",
+          "mod-tidy",
+          "fmt",
+          "generate",
+          "env",
+          "list",
+          "get",
+          "golangci-lint"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-go",
+  "slug": "io.github.dave-london__pare-go"
+}

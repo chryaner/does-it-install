@@ -1,0 +1,63 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:47.313Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "list_sessions",
+          "get_session",
+          "search_events",
+          "get_session_summary",
+          "diff_sessions",
+          "health",
+          "skills",
+          "review"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:44.668Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "list_sessions",
+          "get_session",
+          "search_events",
+          "get_session_summary",
+          "diff_sessions",
+          "health",
+          "skills",
+          "review"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "list_sessions",
+          "get_session",
+          "search_events",
+          "get_session_summary",
+          "diff_sessions",
+          "health",
+          "skills",
+          "review"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Siddhant-K-code/agent-trace",
+  "slug": "io.github.siddhant-k-code__agent-trace"
+}

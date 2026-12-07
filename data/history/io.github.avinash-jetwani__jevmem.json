@@ -1,0 +1,54 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:47.313Z",
+        "installMs": 21876,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "search_memory",
+          "add_memory",
+          "list_memory",
+          "audit_memory"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:44.668Z",
+        "installMs": 2891,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "search_memory",
+          "add_memory",
+          "list_memory",
+          "audit_memory"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "installMs": 123430,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "search_memory",
+          "add_memory",
+          "list_memory",
+          "audit_memory"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Avinash-jetwani/jevmem",
+  "slug": "io.github.avinash-jetwani__jevmem"
+}

@@ -1,0 +1,63 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "overview",
+          "deobfuscate",
+          "list_classes",
+          "show",
+          "search",
+          "xrefs",
+          "rename",
+          "export_names"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "overview",
+          "deobfuscate",
+          "list_classes",
+          "show",
+          "search",
+          "xrefs",
+          "rename",
+          "export_names"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "overview",
+          "deobfuscate",
+          "list_classes",
+          "show",
+          "search",
+          "xrefs",
+          "rename",
+          "export_names"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Gyoonus/deoptfuscator",
+  "slug": "io.github.gyoonus__deoptfuscator"
+}

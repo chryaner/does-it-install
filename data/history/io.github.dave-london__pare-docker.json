@@ -1,0 +1,90 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 5489,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 16,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps",
+          "compose-logs",
+          "compose-build",
+          "stats"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3567,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 16,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps",
+          "compose-logs",
+          "compose-build",
+          "stats"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 190705,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 16,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps",
+          "compose-logs",
+          "compose-build",
+          "stats"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-docker",
+  "slug": "io.github.dave-london__pare-docker"
+}

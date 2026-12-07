@@ -2,6 +2,19 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 13576,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "list_mpp32_services",
+          "call_mpp32_endpoint",
+          "get_solana_token_intelligence"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:54.822Z",
         "installMs": 9298,
         "method": "npm",
@@ -43,6 +56,19 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 6030,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "list_mpp32_services",
+          "call_mpp32_endpoint",
+          "get_solana_token_intelligence"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:43.739Z",
         "installMs": 8150,
         "method": "npm",
@@ -83,6 +109,19 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 208451,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "list_mpp32_services",
+          "call_mpp32_endpoint",
+          "get_solana_token_intelligence"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:00.468Z",
         "installMs": 88896,

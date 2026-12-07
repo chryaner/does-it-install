@@ -1,0 +1,87 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 14422,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "status",
+          "log",
+          "diff",
+          "branch",
+          "show",
+          "add",
+          "commit",
+          "push",
+          "pull",
+          "checkout",
+          "tag",
+          "stash-list",
+          "stash",
+          "remote",
+          "blame"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4644,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "status",
+          "log",
+          "diff",
+          "branch",
+          "show",
+          "add",
+          "commit",
+          "push",
+          "pull",
+          "checkout",
+          "tag",
+          "stash-list",
+          "stash",
+          "remote",
+          "blame"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 181535,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "status",
+          "log",
+          "diff",
+          "branch",
+          "show",
+          "add",
+          "commit",
+          "push",
+          "pull",
+          "checkout",
+          "tag",
+          "stash-list",
+          "stash",
+          "remote",
+          "blame"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/git",
+  "slug": "io.github.dave-london__git"
+}

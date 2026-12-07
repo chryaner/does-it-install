@@ -1,0 +1,78 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 13430,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "compile",
+          "describe",
+          "lint",
+          "validate",
+          "score",
+          "repair",
+          "fix",
+          "finish",
+          "suggest",
+          "complete",
+          "explain",
+          "link"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 5038,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "compile",
+          "describe",
+          "lint",
+          "validate",
+          "score",
+          "repair",
+          "fix",
+          "finish",
+          "suggest",
+          "complete",
+          "explain",
+          "link"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 208435,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "compile",
+          "describe",
+          "lint",
+          "validate",
+          "score",
+          "repair",
+          "fix",
+          "finish",
+          "suggest",
+          "complete",
+          "explain",
+          "link"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.ChanMeng666/archlang-mcp",
+  "slug": "io.github.chanmeng666__archlang-mcp"
+}

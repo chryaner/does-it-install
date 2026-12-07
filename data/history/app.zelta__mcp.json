@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nOpen this URL to authorize:\n  https://zelta.app/oauth/authorize?response_type=code&client_id=01a25090-f424-708f-b128-1c38a7dc2f24&redirect_uri=http%3A%2F%2F127.0.0.1%3A53682%2Fcallback&scope=accounts%3Aread+accounts%3Awrite+payments%3Aread+payments%3Awrite+transactions%3Aread+exchange%3Aread+exchange%3Awrite+ramp%3Aread+ramp%3Awrite+sms%3Asend&state=K80Jw6Lg5NdmFjG8__8g-A&code_challenge=oxPifHB-xFL2ZqRJH8PNn4GGYAVSMeXd4TY_I4tgmJE&code_challenge_method=S256",
+        "installMs": 9750,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "timeout"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nOpen this URL to authorize:\n  https://zelta.app/oauth/authorize?response_type=code&client_id=01a2508f-3d80-74a7-807c-4bb6e77c066b&redirect_uri=http%3A%2F%2F127.0.0.1%3A53682%2Fcallback&scope=accounts%3Aread+accounts%3Awrite+payments%3Aread+payments%3Awrite+transactions%3Aread+exchange%3Aread+exchange%3Awrite+ramp%3Aread+ramp%3Awrite+sms%3Asend&state=9TLmkXYGigqL8L193mpk0Q&code_challenge=b-FRgY0rkrMtzRaxa4_BW2fBLySFVQYeJyRTd01gmEM&code_challenge_method=S256",
+        "installMs": 3549,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "timeout"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\nOpen this URL to authorize:\n  https://zelta.app/oauth/authorize?response_type=code&client_id=01a250a5-4eb1-7170-803a-403215c133c9&redirect_uri=http%3A%2F%2F127.0.0.1%3A53682%2Fcallback&scope=accounts%3Aread+accounts%3Awrite+payments%3Aread+payments%3Awrite+transactions%3Aread+exchange%3Aread+exchange%3Awrite+ramp%3Aread+ramp%3Awrite+sms%3Asend&state=jisgQA3EF-eFkQO-idp-_w&code_challenge=GGQUE1RW9rhjS5i7rCT3tUvBvSTwyROOM0KBtA32vaw&code_challenge_method=S256\nOpen this URL to authorize:\n  https://zelta.app/oauth/authorize?response_type=code&client_id=01a250a5-4eb1-7170-803a-403215c133c9&redirect_uri=http%3A%2F%2F127.0.0.1%3A53682%2Fcallback&scope=accounts%3Aread+accounts%3Awrite+payments%3Aread+payments%3Awrite+transactions%3Aread+exchange%3Aread+exchange%3Awrite+ramp%3Aread+ramp%3Awrite+sms%3Asend&state=RIfqHxTf1IBdcZ_kyL_m5g&code_challenge=paq6aXGon-YG8AjshCH1Ikh4FlvubAdRtt4fGSVuv4Y&code_challenge_method=S256\nauth-token unavailable: Error: listen EADDRINUSE: address already in use 127.0.0.1:53682",
+        "installMs": 176422,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "timeout"
+      }
+    ]
+  },
+  "serverId": "app.zelta/mcp",
+  "slug": "app.zelta__mcp"
+}

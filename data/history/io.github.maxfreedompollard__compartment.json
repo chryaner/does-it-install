@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:46.320Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nerror: No solution found when resolving tool dependencies\n  cause: Because onnxruntime>=1.17.0 has no wheels with a matching Python ABI tag (e.g., `cp315`) and compartment>=4.17.0 depends on onnxruntime>=1.17, we can conclude that compartment>=4.17.0 cannot be used.\n         And because you require compartment==4.17.0, we can conclude that your requirements are unsatisfiable.\n\nhint: You require CPython 3.15 (`cp315`), but we only found wheels for `onnxruntime` (v1.32.0) with the following Python ABI tags: `cp311`, `cp312`, `cp313`, `cp313t`, `cp314`, `cp314t`",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-30T13:04:54.641Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nerror: No solution found when resolving tool dependencies\n  cause: Because onnxruntime>=1.17.0 has no wheels with a matching Python ABI tag (e.g., `cp315`) and compartment>=4.14.0 depends on onnxruntime>=1.17, we can conclude that compartment>=4.14.0 cannot be used.\n         And because you require compartment==4.14.0, we can conclude that your requirements are unsatisfiable.\n\nhint: You require CPython 3.15 (`cp315`), but we only found wheels for `onnxruntime` (v1.32.0) with the following Python ABI tags: `cp311`, `cp312`, `cp313`, `cp313t`, `cp314`, `cp314t`",
         "method": "pypi",
@@ -91,6 +98,35 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 20,
+        "toolNames": [
+          "memory_store",
+          "memory_store_many",
+          "memory_search",
+          "memory_link",
+          "memory_relations",
+          "memory_unlink",
+          "memory_get",
+          "memory_forget",
+          "memory_list_namespaces",
+          "memory_recent",
+          "memory_status",
+          "memory_selftest",
+          "doc_put",
+          "doc_patch",
+          "doc_get",
+          "doc_list",
+          "doc_search",
+          "doc_delete",
+          "memory_lock",
+          "memory_unlock"
+        ]
+      },
       {
         "date": "2026-11-30T13:04:45.928Z",
         "method": "pypi",
@@ -277,6 +313,35 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "method": "pypi",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 20,
+        "toolNames": [
+          "memory_store",
+          "memory_store_many",
+          "memory_search",
+          "memory_link",
+          "memory_relations",
+          "memory_unlink",
+          "memory_get",
+          "memory_forget",
+          "memory_list_namespaces",
+          "memory_recent",
+          "memory_status",
+          "memory_selftest",
+          "doc_put",
+          "doc_patch",
+          "doc_get",
+          "doc_list",
+          "doc_search",
+          "doc_delete",
+          "memory_lock",
+          "memory_unlock"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:11.404Z",
         "method": "pypi",

@@ -1,0 +1,66 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 16859,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "gradle-build",
+          "gradle-test",
+          "gradle-tasks",
+          "gradle-dependencies",
+          "maven-build",
+          "maven-test",
+          "maven-dependencies",
+          "maven-verify"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4771,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "gradle-build",
+          "gradle-test",
+          "gradle-tasks",
+          "gradle-dependencies",
+          "maven-build",
+          "maven-test",
+          "maven-dependencies",
+          "maven-verify"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 180366,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "gradle-build",
+          "gradle-test",
+          "gradle-tasks",
+          "gradle-dependencies",
+          "maven-build",
+          "maven-test",
+          "maven-dependencies",
+          "maven-verify"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-jvm",
+  "slug": "io.github.dave-london__pare-jvm"
+}

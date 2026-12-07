@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "errorExcerpt": "listTools failed: [\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      5,\n      \"outputSchema\",\n      \"properties\",\n      \"attestation\"\n    ],\n    \"message\": \"Invalid input\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      14,\n      \"outputSchema\",\n      \"properties\",\n      \"attestation\"\n    ],\n    \"message\": \"Invalid input\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      14,\n      \"outputSchema\",\n      \"properties\",\n      \"revision\"\n    ],\n    \"message\": \"Invalid input\"\n  }\n]",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "tools_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "errorExcerpt": "listTools failed: [\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      5,\n      \"outputSchema\",\n      \"properties\",\n      \"attestation\"\n    ],\n    \"message\": \"Invalid input\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      14,\n      \"outputSchema\",\n      \"properties\",\n      \"attestation\"\n    ],\n    \"message\": \"Invalid input\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      14,\n      \"outputSchema\",\n      \"properties\",\n      \"revision\"\n    ],\n    \"message\": \"Invalid input\"\n  }\n]",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "tools_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "listTools failed: [\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      5,\n      \"outputSchema\",\n      \"properties\",\n      \"attestation\"\n    ],\n    \"message\": \"Invalid input\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      14,\n      \"outputSchema\",\n      \"properties\",\n      \"attestation\"\n    ],\n    \"message\": \"Invalid input\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"tools\",\n      14,\n      \"outputSchema\",\n      \"properties\",\n      \"revision\"\n    ],\n    \"message\": \"Invalid input\"\n  }\n]",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "tools_failed"
+      }
+    ]
+  },
+  "serverId": "com.qedsquare/qed",
+  "slug": "com.qedsquare__qed"
+}

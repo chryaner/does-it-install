@@ -2,6 +2,22 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 12454,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "chat_completion",
+          "completion",
+          "list_models",
+          "get_user_balance",
+          "reset_conversation",
+          "list_conversations"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "installMs": 8525,
         "method": "npm",
@@ -51,6 +67,22 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 3957,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "chat_completion",
+          "completion",
+          "list_models",
+          "get_user_balance",
+          "reset_conversation",
+          "list_conversations"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "installMs": 5407,
         "method": "npm",
@@ -99,6 +131,22 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 157650,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "chat_completion",
+          "completion",
+          "list_models",
+          "get_user_balance",
+          "reset_conversation",
+          "list_conversations"
+        ]
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "installMs": 144037,

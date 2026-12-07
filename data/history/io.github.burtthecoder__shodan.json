@@ -2,6 +2,23 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 27647,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "ip_lookup",
+          "shodan_search",
+          "cve_lookup",
+          "dns_lookup",
+          "reverse_dns_lookup",
+          "cpe_lookup",
+          "cves_by_product"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:27.243Z",
         "installMs": 7844,
         "method": "npm",
@@ -37,6 +54,23 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 7687,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "ip_lookup",
+          "shodan_search",
+          "cve_lookup",
+          "dns_lookup",
+          "reverse_dns_lookup",
+          "cpe_lookup",
+          "cves_by_product"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:19.430Z",
         "installMs": 7189,
         "method": "npm",
@@ -71,6 +105,23 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 340917,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "ip_lookup",
+          "shodan_search",
+          "cve_lookup",
+          "dns_lookup",
+          "reverse_dns_lookup",
+          "cpe_lookup",
+          "cves_by_product"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:39.090Z",
         "installMs": 362380,

@@ -1,0 +1,63 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 9359,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "build",
+          "run",
+          "develop",
+          "shell",
+          "flake-show",
+          "flake-check",
+          "flake-update"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4540,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "build",
+          "run",
+          "develop",
+          "shell",
+          "flake-show",
+          "flake-check",
+          "flake-update"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 180754,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "build",
+          "run",
+          "develop",
+          "shell",
+          "flake-show",
+          "flake-check",
+          "flake-update"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-nix",
+  "slug": "io.github.dave-london__pare-nix"
+}

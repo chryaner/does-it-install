@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:47.313Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://mail.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://mail.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://mail.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://mail.agent-native.com\",\"authorizeUrl\":\"https://mail.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://mail.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://mail.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-23T11:58:40.736Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://mail.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://mail.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://mail.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://mail.agent-native.com\",\"authorizeUrl\":\"https://mail.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://mail.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://mail.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -32,6 +39,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:44.668Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://mail.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://mail.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://mail.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://mail.agent-native.com\",\"authorizeUrl\":\"https://mail.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://mail.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://mail.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-23T11:58:37.996Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://mail.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://mail.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://mail.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://mail.agent-native.com\",\"authorizeUrl\":\"https://mail.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://mail.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://mail.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -61,6 +75,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://mail.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://mail.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://mail.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://mail.agent-native.com\",\"authorizeUrl\":\"https://mail.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://mail.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://mail.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-11-23T11:58:54.641Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"Unauthorized\",\"message\":\"Authentication required. Run `npx -y @agent-native/core@latest reconnect https://mail.agent-native.com` to re-authenticate this MCP connector without reinstalling it (or, in a Claude Code host, run /mcp and choose Authenticate), then retry. For first-time setup, run `npx @agent-native/core@latest connect https://mail.agent-native.com`.\",\"authenticate\":{\"command\":\"npx -y @agent-native/core@latest reconnect https://mail.agent-native.com\",\"firstTimeCommand\":\"npx @agent-native/core@latest connect https://mail.agent-native.com\",\"authorizeUrl\":\"https://mail.agent-native.com/mcp/oauth/authorize\",\"resourceMetadataUrl\":\"https://mail.agent-native.com/.well-known/oauth-protected-resource\",\"mcpUrl\":\"https://mail.agent-native.com/mcp\"}} (endpoint reachable but requires credentials the harness does not send)",

@@ -2,6 +2,23 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 27018,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "get_url_report",
+          "get_url_relationship",
+          "get_file_report",
+          "get_file_relationship",
+          "get_ip_report",
+          "get_ip_relationship",
+          "get_domain_report"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:27.629Z",
         "installMs": 31342,
         "method": "npm",
@@ -37,6 +54,23 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 7534,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "get_url_report",
+          "get_url_relationship",
+          "get_file_report",
+          "get_file_relationship",
+          "get_ip_report",
+          "get_ip_relationship",
+          "get_domain_report"
+        ]
+      },
+      {
         "date": "2026-08-16T02:45:24.037Z",
         "installMs": 5002,
         "method": "npm",
@@ -71,6 +105,23 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 233246,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "get_url_report",
+          "get_url_relationship",
+          "get_file_report",
+          "get_file_relationship",
+          "get_ip_report",
+          "get_ip_relationship",
+          "get_domain_report"
+        ]
+      },
       {
         "date": "2026-08-16T02:45:42.768Z",
         "installMs": 196909,

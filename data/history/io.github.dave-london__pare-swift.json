@@ -1,0 +1,66 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 8616,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "build",
+          "test",
+          "run",
+          "package-resolve",
+          "package-update",
+          "package-show-dependencies",
+          "package-clean",
+          "package-init"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3930,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "build",
+          "test",
+          "run",
+          "package-resolve",
+          "package-update",
+          "package-show-dependencies",
+          "package-clean",
+          "package-init"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 221304,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "build",
+          "test",
+          "run",
+          "package-resolve",
+          "package-update",
+          "package-show-dependencies",
+          "package-clean",
+          "package-init"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-swift",
+  "slug": "io.github.dave-london__pare-swift"
+}

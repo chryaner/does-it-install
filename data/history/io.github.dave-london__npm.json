@@ -1,0 +1,69 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 11907,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "install",
+          "audit",
+          "outdated",
+          "list",
+          "run",
+          "test",
+          "init",
+          "info",
+          "search"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 4565,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "install",
+          "audit",
+          "outdated",
+          "list",
+          "run",
+          "test",
+          "init",
+          "info",
+          "search"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 175755,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "install",
+          "audit",
+          "outdated",
+          "list",
+          "run",
+          "test",
+          "init",
+          "info",
+          "search"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/npm",
+  "slug": "io.github.dave-london__npm"
+}

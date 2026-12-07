@@ -1,0 +1,69 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 16370,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "psql-query",
+          "psql-list-databases",
+          "mysql-query",
+          "mysql-list-databases",
+          "redis-ping",
+          "redis-info",
+          "redis-command",
+          "mongosh-eval",
+          "mongosh-stats"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 5090,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "psql-query",
+          "psql-list-databases",
+          "mysql-query",
+          "mysql-list-databases",
+          "redis-ping",
+          "redis-info",
+          "redis-command",
+          "mongosh-eval",
+          "mongosh-stats"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 181726,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "psql-query",
+          "psql-list-databases",
+          "mysql-query",
+          "mysql-list-databases",
+          "redis-ping",
+          "redis-info",
+          "redis-command",
+          "mongosh-eval",
+          "mongosh-stats"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-db",
+  "slug": "io.github.dave-london__pare-db"
+}

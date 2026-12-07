@@ -2,6 +2,23 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 34324,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "list_sessions",
+          "start_session",
+          "send_prompt",
+          "wait_for_session",
+          "read_output",
+          "interrupt_session",
+          "delete_session"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:54.822Z",
         "installMs": 33410,
         "method": "npm",
@@ -72,6 +89,23 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 15405,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "list_sessions",
+          "start_session",
+          "send_prompt",
+          "wait_for_session",
+          "read_output",
+          "interrupt_session",
+          "delete_session"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:43.739Z",
         "installMs": 15942,
         "method": "npm",
@@ -141,6 +175,23 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 540989,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "list_sessions",
+          "start_session",
+          "send_prompt",
+          "wait_for_session",
+          "read_output",
+          "interrupt_session",
+          "delete_session"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:00.468Z",
         "installMs": 504816,

@@ -1,0 +1,69 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 5963,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack",
+          "turbo",
+          "nx",
+          "lerna",
+          "rollup"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3545,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack",
+          "turbo",
+          "nx",
+          "lerna",
+          "rollup"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 179978,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack",
+          "turbo",
+          "nx",
+          "lerna",
+          "rollup"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-build",
+  "slug": "io.github.dave-london__pare-build"
+}

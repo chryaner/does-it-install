@@ -1,0 +1,66 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 12621,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "run",
+          "test",
+          "build",
+          "install",
+          "add",
+          "remove",
+          "outdated",
+          "pm-ls"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 5083,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "run",
+          "test",
+          "build",
+          "install",
+          "add",
+          "remove",
+          "outdated",
+          "pm-ls"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 168178,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "run",
+          "test",
+          "build",
+          "install",
+          "add",
+          "remove",
+          "outdated",
+          "pm-ls"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-bun",
+  "slug": "io.github.dave-london__pare-bun"
+}

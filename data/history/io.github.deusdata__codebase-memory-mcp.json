@@ -2,6 +2,33 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 6121,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 17,
+        "toolNames": [
+          "index_repository",
+          "search_graph",
+          "query_graph",
+          "trace_path",
+          "get_code_snippet",
+          "get_file_outline",
+          "get_graph_schema",
+          "compare_graphs",
+          "get_architecture",
+          "search_code",
+          "list_projects",
+          "delete_project",
+          "index_status",
+          "check_index_coverage",
+          "detect_changes",
+          "manage_adr",
+          "ingest_traces"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:41.956Z",
         "installMs": 4040,
         "method": "npm",
@@ -112,6 +139,33 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 5301,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 17,
+        "toolNames": [
+          "index_repository",
+          "search_graph",
+          "query_graph",
+          "trace_path",
+          "get_code_snippet",
+          "get_file_outline",
+          "get_graph_schema",
+          "compare_graphs",
+          "get_architecture",
+          "search_code",
+          "list_projects",
+          "delete_project",
+          "index_status",
+          "check_index_coverage",
+          "detect_changes",
+          "manage_adr",
+          "ingest_traces"
+        ]
+      },
+      {
         "date": "2026-11-23T11:58:39.705Z",
         "installMs": 5084,
         "method": "npm",
@@ -221,6 +275,33 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 81616,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 17,
+        "toolNames": [
+          "index_repository",
+          "search_graph",
+          "query_graph",
+          "trace_path",
+          "get_code_snippet",
+          "get_file_outline",
+          "get_graph_schema",
+          "compare_graphs",
+          "get_architecture",
+          "search_code",
+          "list_projects",
+          "delete_project",
+          "index_status",
+          "check_index_coverage",
+          "detect_changes",
+          "manage_adr",
+          "ingest_traces"
+        ]
+      },
       {
         "date": "2026-11-23T11:59:27.112Z",
         "installMs": 69031,

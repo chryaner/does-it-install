@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: Invalid API key format.\n\nAPI keys must start with nskey_live_.\nGet your key at: https://app.nitrosend.com/my/settings/api-keys",
+        "installMs": 972,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "needs_auth"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: Invalid API key format.\n\nAPI keys must start with nskey_live_.\nGet your key at: https://app.nitrosend.com/my/settings/api-keys",
+        "installMs": 849,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "needs_auth"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: Invalid API key format.\n\nAPI keys must start with nskey_live_.\nGet your key at: https://app.nitrosend.com/my/settings/api-keys",
+        "installMs": 5616,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "needs_auth"
+      }
+    ]
+  },
+  "serverId": "com.nitrosend/nitrosend",
+  "slug": "com.nitrosend__nitrosend"
+}

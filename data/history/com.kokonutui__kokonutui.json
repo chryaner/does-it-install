@@ -1,0 +1,45 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "search_components",
+          "get_component"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "search_components",
+          "get_component"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "search_components",
+          "get_component"
+        ]
+      }
+    ]
+  },
+  "serverId": "com.kokonutui/kokonutui",
+  "slug": "com.kokonutui__kokonutui"
+}

@@ -1,0 +1,57 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 20525,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 5468,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 184743,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/build",
+  "slug": "io.github.dave-london__build"
+}

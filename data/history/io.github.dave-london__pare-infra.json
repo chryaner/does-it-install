@@ -1,0 +1,78 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 6150,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "init",
+          "plan",
+          "validate",
+          "fmt",
+          "output",
+          "state-list",
+          "workspace",
+          "show",
+          "vagrant",
+          "ansible-playbook",
+          "ansible-inventory",
+          "ansible-galaxy"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3671,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "init",
+          "plan",
+          "validate",
+          "fmt",
+          "output",
+          "state-list",
+          "workspace",
+          "show",
+          "vagrant",
+          "ansible-playbook",
+          "ansible-inventory",
+          "ansible-galaxy"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 225767,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "init",
+          "plan",
+          "validate",
+          "fmt",
+          "output",
+          "state-list",
+          "workspace",
+          "show",
+          "vagrant",
+          "ansible-playbook",
+          "ansible-inventory",
+          "ansible-galaxy"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-infra",
+  "slug": "io.github.dave-london__pare-infra"
+}

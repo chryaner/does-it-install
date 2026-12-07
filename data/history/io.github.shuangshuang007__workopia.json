@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:47.313Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: 'h', \"  https://wo\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'T', \"Tools available:\" is not valid JSON\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nUnexpected end of JSON input\nUnexpected token 'N', \"No authent\"... is not valid JSON\nUnexpected token 'M', \"More info:\"... is not valid JSON\nUnexpected end of JSON input",
+        "installMs": 1024,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-47Z-33acb1",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:39.889Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: 'h', \"  https://wo\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'T', \"Tools available:\" is not valid JSON\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nUnexpected end of JSON input\nUnexpected token 'N', \"No authent\"... is not valid JSON\nUnexpected token 'M', \"More info:\"... is not valid JSON\nUnexpected end of JSON input",
         "installMs": 1021,
@@ -28,6 +36,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:44.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: 'h', \"  https://wo\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'T', \"Tools available:\" is not valid JSON\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nUnexpected end of JSON input\nUnexpected token 'N', \"No authent\"... is not valid JSON\nUnexpected token 'M', \"More info:\"... is not valid JSON\nUnexpected end of JSON input",
+        "installMs": 700,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-44Z-9c1355",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-11-23T11:58:35.779Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: 'h', \"  https://wo\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'T', \"Tools available:\" is not valid JSON\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nUnexpected end of JSON input\nUnexpected token 'N', \"No authent\"... is not valid JSON\nUnexpected token 'M', \"More info:\"... is not valid JSON\nUnexpected end of JSON input",
         "installMs": 887,
@@ -53,6 +69,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:49:59.922Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: 'h', \"  https://wo\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'T', \"Tools available:\" is not valid JSON\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nUnexpected end of JSON input\nUnexpected token 'N', \"No authent\"... is not valid JSON\nUnexpected token 'M', \"More info:\"... is not valid JSON\nUnexpected end of JSON input",
+        "installMs": 1807,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-59Z-83e029",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-11-23T11:58:56.670Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: 'h', \"  https://wo\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'T', \"Tools available:\" is not valid JSON\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nNo number after minus sign in JSON at position 3 (line 1 column 4)\nUnexpected end of JSON input\nUnexpected token 'N', \"No authent\"... is not valid JSON\nUnexpected token 'M', \"More info:\"... is not valid JSON\nUnexpected end of JSON input",

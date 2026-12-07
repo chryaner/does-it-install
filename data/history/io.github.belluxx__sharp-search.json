@@ -1,0 +1,40 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "skipped"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 7871,
+        "method": "oci",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "search",
+          "fetch"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "skipped"
+      }
+    ]
+  },
+  "serverId": "io.github.Belluxx/sharp-search",
+  "slug": "io.github.belluxx__sharp-search"
+}

@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"detail\": \"Missing API key\"} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-30T13:04:54.641Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"detail\": \"Missing API key\"} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -81,6 +88,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"detail\": \"Missing API key\"} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-11-30T13:04:45.928Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"detail\": \"Missing API key\"} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -159,6 +173,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"detail\": \"Missing API key\"} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-11-30T13:05:11.404Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"detail\": \"Missing API key\"} (endpoint reachable but requires credentials the harness does not send)",

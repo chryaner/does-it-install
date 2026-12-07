@@ -1,0 +1,66 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-07T12:49:46.320Z",
+        "installMs": 6025,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-46Z-498d33",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "run",
+          "check",
+          "gem-list",
+          "gem-install",
+          "gem-outdated",
+          "bundle-install",
+          "bundle-exec",
+          "bundle-check"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-07T12:49:39.300Z",
+        "installMs": 3756,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-39Z-3203db",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "run",
+          "check",
+          "gem-list",
+          "gem-install",
+          "gem-outdated",
+          "bundle-install",
+          "bundle-exec",
+          "bundle-check"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-07T12:50:10.054Z",
+        "installMs": 227474,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-10Z-000ad7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "run",
+          "check",
+          "gem-list",
+          "gem-install",
+          "gem-outdated",
+          "bundle-install",
+          "bundle-exec",
+          "bundle-check"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dave-London/pare-ruby",
+  "slug": "io.github.dave-london__pare-ruby"
+}

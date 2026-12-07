@@ -2,6 +2,21 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-07T12:49:49.560Z",
+        "installMs": 22164,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-49Z-7dbfe7",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "session_start",
+          "session_end",
+          "remember",
+          "recall",
+          "check"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:54.641Z",
         "installMs": 16909,
         "method": "npm",
@@ -63,6 +78,21 @@
     ],
     "linux": [
       {
+        "date": "2026-12-07T12:49:40.984Z",
+        "installMs": 8748,
+        "method": "npm",
+        "runId": "2026-12-07T12-49-40Z-42b468",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "session_start",
+          "session_end",
+          "remember",
+          "recall",
+          "check"
+        ]
+      },
+      {
         "date": "2026-11-30T13:04:45.928Z",
         "installMs": 6963,
         "method": "npm",
@@ -123,6 +153,21 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-07T12:50:03.293Z",
+        "installMs": 426072,
+        "method": "npm",
+        "runId": "2026-12-07T12-50-03Z-421456",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "session_start",
+          "session_end",
+          "remember",
+          "recall",
+          "check"
+        ]
+      },
       {
         "date": "2026-11-30T13:05:11.404Z",
         "installMs": 341951,
