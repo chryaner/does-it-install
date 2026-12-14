@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "skipped"
+      },
+      {
         "date": "2026-08-17T03:51:22.049Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
         "installMs": 0,
@@ -40,6 +48,27 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 5569,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 11,
+        "toolNames": [
+          "getCompactionConfig",
+          "getCompactionStatus",
+          "getDatasources",
+          "getLookups",
+          "queryDruidSql",
+          "getRetentionRules",
+          "getSegmentLoadQueue",
+          "getSegments",
+          "getSupervisors",
+          "getTaskDetails",
+          "getTasks"
+        ]
+      },
       {
         "date": "2026-08-17T03:51:19.235Z",
         "installMs": 9779,
@@ -105,6 +134,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "skipped"
+      },
       {
         "date": "2026-08-17T03:51:31.244Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",

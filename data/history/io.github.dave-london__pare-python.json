@@ -2,6 +2,30 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "installMs": 8431,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "pip-install",
+          "pip-list",
+          "pip-show",
+          "mypy",
+          "ruff-check",
+          "ruff-format",
+          "pip-audit",
+          "pytest",
+          "uv-install",
+          "uv-run",
+          "black",
+          "conda",
+          "pyenv",
+          "poetry"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:49.560Z",
         "installMs": 8845,
         "method": "npm",
@@ -28,6 +52,30 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 3979,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "pip-install",
+          "pip-list",
+          "pip-show",
+          "mypy",
+          "ruff-check",
+          "ruff-format",
+          "pip-audit",
+          "pytest",
+          "uv-install",
+          "uv-run",
+          "black",
+          "conda",
+          "pyenv",
+          "poetry"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:40.984Z",
         "installMs": 4465,
         "method": "npm",
@@ -53,6 +101,30 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "installMs": 153370,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 14,
+        "toolNames": [
+          "pip-install",
+          "pip-list",
+          "pip-show",
+          "mypy",
+          "ruff-check",
+          "ruff-format",
+          "pip-audit",
+          "pytest",
+          "uv-install",
+          "uv-run",
+          "black",
+          "conda",
+          "pyenv",
+          "poetry"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:03.293Z",
         "installMs": 175792,

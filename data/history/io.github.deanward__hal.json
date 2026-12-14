@@ -1,0 +1,66 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "installMs": 6396,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "http-get",
+          "http-post",
+          "http-put",
+          "http-patch",
+          "http-delete",
+          "http-head",
+          "http-options",
+          "list-secrets"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 4601,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "http-get",
+          "http-post",
+          "http-put",
+          "http-patch",
+          "http-delete",
+          "http-head",
+          "http-options",
+          "list-secrets"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "installMs": 143607,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 8,
+        "toolNames": [
+          "http-get",
+          "http-post",
+          "http-put",
+          "http-patch",
+          "http-delete",
+          "http-head",
+          "http-options",
+          "list-secrets"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.DeanWard/HAL",
+  "slug": "io.github.deanward__hal"
+}

@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "skipped"
+      },
+      {
         "date": "2026-10-19T08:32:37.593Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
         "installMs": 0,
@@ -120,6 +128,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "docker pull ghcr.io/haymon-ai/database:0.7.0 exited with code 1\n--- stderr (tail) ---\nError response from daemon: error from registry: denied\ndenied",
+        "installMs": 133,
+        "method": "oci",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "install_failed"
+      },
+      {
         "date": "2026-10-19T08:32:31.287Z",
         "errorExcerpt": "docker pull ghcr.io/haymon-ai/database:0.7.0 exited with code 1\n--- stderr (tail) ---\nError response from daemon: Head \"https://ghcr.io/v2/haymon-ai/database/manifests/0.7.0\": denied",
         "installMs": 296,
@@ -237,6 +253,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "skipped"
+      },
       {
         "date": "2026-10-19T08:32:56.955Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",

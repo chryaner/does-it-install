@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 37 packages in 241ms\nTraceback (most recent call last):\n  File \"/Users/runner/.cache/uv/archive-v0/C3fR-nzPWY1WVLns/bin/codesurface\", line 6, in <module>\n    from codesurface.server import main\n  File \"/Users/runner/.cache/uv/archive-v0/C3fR-nzPWY1WVLns/lib/python3.15/site-packages/codesurface/server.py\", line 11, in <module>\n    from mcp.server.fastmcp import FastMCP\n  File \"/Users/runner/.cache/uv/archive-v0/C3fR-nzPWY1WVLns/lib/python3.15/site-packages/mcp/server/fastmcp.py\", line 16, in <module>\n    raise ModuleNotFoundError(_MESSAGE, name=__name__)\nModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin 'mcp<2' to keep running v1 code.. Did you mean: 'mcp.server.auth'?",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 37 packages in 30ms\nTraceback (most recent call last):\n  File \"/home/runner/.cache/uv/archive-v0/TiQ-Y6B14zawIJ-l/bin/codesurface\", line 6, in <module>\n    from codesurface.server import main\n  File \"/home/runner/.cache/uv/archive-v0/TiQ-Y6B14zawIJ-l/lib/python3.14/site-packages/codesurface/server.py\", line 11, in <module>\n    from mcp.server.fastmcp import FastMCP\n  File \"/home/runner/.cache/uv/archive-v0/TiQ-Y6B14zawIJ-l/lib/python3.14/site-packages/mcp/server/fastmcp.py\", line 16, in <module>\n    raise ModuleNotFoundError(_MESSAGE, name=__name__)\nModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin 'mcp<2' to keep running v1 code.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 39 packages in 7.14s\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\VKYjodPDKq_0lTuH\\Scripts\\codesurface.exe\\__main__.py\", line 4, in <module>\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\VKYjodPDKq_0lTuH\\Lib\\site-packages\\codesurface\\server.py\", line 11, in <module>\r\n    from mcp.server.fastmcp import FastMCP\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\VKYjodPDKq_0lTuH\\Lib\\site-packages\\mcp\\server\\fastmcp.py\", line 16, in <module>\r\n    raise ModuleNotFoundError(_MESSAGE, name=__name__)\r\nModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin 'mcp<2' to keep running v1 code.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.Codeturion/codesurface",
+  "slug": "io.github.codeturion__codesurface"
+}

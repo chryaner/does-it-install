@@ -1,0 +1,54 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "search_unreal_api",
+          "get_function_signature",
+          "get_include_path",
+          "get_class_reference",
+          "get_deprecation_warnings"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "search_unreal_api",
+          "get_function_signature",
+          "get_include_path",
+          "get_class_reference",
+          "get_deprecation_warnings"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "search_unreal_api",
+          "get_function_signature",
+          "get_include_path",
+          "get_class_reference",
+          "get_deprecation_warnings"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Codeturion/unreal-api-mcp",
+  "slug": "io.github.codeturion__unreal-api-mcp"
+}

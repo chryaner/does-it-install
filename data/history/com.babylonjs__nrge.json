@@ -1,0 +1,114 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "installMs": 1280,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 24,
+        "toolNames": [
+          "create_render_graph",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_render_graph",
+          "clear_all",
+          "list_render_graphs",
+          "add_block",
+          "add_blocks_batch",
+          "remove_block",
+          "connect_blocks",
+          "connect_blocks_batch",
+          "disconnect_input",
+          "set_block_properties",
+          "describe_block",
+          "describe_graph",
+          "validate_graph",
+          "export_graph_json",
+          "import_graph_json",
+          "import_from_snippet",
+          "list_block_types",
+          "get_block_type_info",
+          "save_snippet"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "installMs": 971,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 24,
+        "toolNames": [
+          "create_render_graph",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_render_graph",
+          "clear_all",
+          "list_render_graphs",
+          "add_block",
+          "add_blocks_batch",
+          "remove_block",
+          "connect_blocks",
+          "connect_blocks_batch",
+          "disconnect_input",
+          "set_block_properties",
+          "describe_block",
+          "describe_graph",
+          "validate_graph",
+          "export_graph_json",
+          "import_graph_json",
+          "import_from_snippet",
+          "list_block_types",
+          "get_block_type_info",
+          "save_snippet"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "installMs": 1780,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 24,
+        "toolNames": [
+          "create_render_graph",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_render_graph",
+          "clear_all",
+          "list_render_graphs",
+          "add_block",
+          "add_blocks_batch",
+          "remove_block",
+          "connect_blocks",
+          "connect_blocks_batch",
+          "disconnect_input",
+          "set_block_properties",
+          "describe_block",
+          "describe_graph",
+          "validate_graph",
+          "export_graph_json",
+          "import_graph_json",
+          "import_from_snippet",
+          "list_block_types",
+          "get_block_type_info",
+          "save_snippet"
+        ]
+      }
+    ]
+  },
+  "serverId": "com.babylonjs/nrge",
+  "slug": "com.babylonjs__nrge"
+}

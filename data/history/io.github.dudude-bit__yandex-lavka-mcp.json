@@ -1,0 +1,105 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "lavka_status",
+          "set_location",
+          "list_addresses",
+          "use_address",
+          "set_delivery_address",
+          "search_products",
+          "get_product",
+          "list_categories",
+          "get_category_group",
+          "get_category_products",
+          "view_cart",
+          "add_to_cart",
+          "update_cart_item",
+          "clear_cart",
+          "checkout_preview",
+          "confirm_order",
+          "cancel_order",
+          "list_payment_methods",
+          "set_payment_method",
+          "active_orders",
+          "order_history",
+          "get_order"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "lavka_status",
+          "set_location",
+          "list_addresses",
+          "use_address",
+          "set_delivery_address",
+          "search_products",
+          "get_product",
+          "list_categories",
+          "get_category_group",
+          "get_category_products",
+          "view_cart",
+          "add_to_cart",
+          "update_cart_item",
+          "clear_cart",
+          "checkout_preview",
+          "confirm_order",
+          "cancel_order",
+          "list_payment_methods",
+          "set_payment_method",
+          "active_orders",
+          "order_history",
+          "get_order"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "lavka_status",
+          "set_location",
+          "list_addresses",
+          "use_address",
+          "set_delivery_address",
+          "search_products",
+          "get_product",
+          "list_categories",
+          "get_category_group",
+          "get_category_products",
+          "view_cart",
+          "add_to_cart",
+          "update_cart_item",
+          "clear_cart",
+          "checkout_preview",
+          "confirm_order",
+          "cancel_order",
+          "list_payment_methods",
+          "set_payment_method",
+          "active_orders",
+          "order_history",
+          "get_order"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Dudude-bit/yandex-lavka-mcp",
+  "slug": "io.github.dudude-bit__yandex-lavka-mcp"
+}

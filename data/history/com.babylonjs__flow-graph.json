@@ -1,0 +1,120 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 1119,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 26,
+        "toolNames": [
+          "create_graph",
+          "delete_graph",
+          "clear_all",
+          "list_graphs",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "add_block",
+          "remove_block",
+          "set_block_config",
+          "connect_signal",
+          "disconnect_signal",
+          "connect_data",
+          "disconnect_data",
+          "set_variable",
+          "describe_graph",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_graph",
+          "export_graph_json",
+          "import_graph_json",
+          "add_blocks_batch",
+          "connect_signals_batch",
+          "connect_data_batch"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 1203,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 26,
+        "toolNames": [
+          "create_graph",
+          "delete_graph",
+          "clear_all",
+          "list_graphs",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "add_block",
+          "remove_block",
+          "set_block_config",
+          "connect_signal",
+          "disconnect_signal",
+          "connect_data",
+          "disconnect_data",
+          "set_variable",
+          "describe_graph",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_graph",
+          "export_graph_json",
+          "import_graph_json",
+          "add_blocks_batch",
+          "connect_signals_batch",
+          "connect_data_batch"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 1312,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 26,
+        "toolNames": [
+          "create_graph",
+          "delete_graph",
+          "clear_all",
+          "list_graphs",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "add_block",
+          "remove_block",
+          "set_block_config",
+          "connect_signal",
+          "disconnect_signal",
+          "connect_data",
+          "disconnect_data",
+          "set_variable",
+          "describe_graph",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_graph",
+          "export_graph_json",
+          "import_graph_json",
+          "add_blocks_batch",
+          "connect_signals_batch",
+          "connect_data_batch"
+        ]
+      }
+    ]
+  },
+  "serverId": "com.babylonjs/flow-graph",
+  "slug": "com.babylonjs__flow-graph"
+}

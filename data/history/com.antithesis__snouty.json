@@ -1,0 +1,82 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 2573,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 21,
+        "toolNames": [
+          "runs_list",
+          "runs_show",
+          "runs_wait",
+          "runs_cancel",
+          "runs_properties",
+          "runs_property",
+          "runs_build_logs",
+          "runs_logs",
+          "runs_search",
+          "runs_usage",
+          "runs_modules",
+          "runs_exec",
+          "runs_events",
+          "debug",
+          "docs_tree",
+          "docs_show",
+          "docs_search",
+          "doctor",
+          "version",
+          "settings_show",
+          "tool_help"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 1992,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 21,
+        "toolNames": [
+          "runs_list",
+          "runs_show",
+          "runs_wait",
+          "runs_cancel",
+          "runs_properties",
+          "runs_property",
+          "runs_build_logs",
+          "runs_logs",
+          "runs_search",
+          "runs_usage",
+          "runs_modules",
+          "runs_exec",
+          "runs_events",
+          "debug",
+          "docs_tree",
+          "docs_show",
+          "docs_search",
+          "doctor",
+          "version",
+          "settings_show",
+          "tool_help"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "npm install snouty@0.11.0 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-YDCDdI\\node_modules\\snouty\nnpm error command failed\nnpm error command C:\\Windows\\system32\\cmd.exe /d /s /c node ./install.js\nnpm error Platform with type \"Windows_NT\" and architecture \"x64\" is not supported by snouty.\nnpm error Your system must be one of the following:\nnpm error\nnpm error aarch64-apple-darwin,aarch64-unknown-linux-gnu,aarch64-unknown-linux-musl-dynamic,aarch64-unknown-linux-musl-static,x86_64-unknown-linux-gnu,x86_64-unknown-linux-musl-dynamic,x86_64-unknown-linux-musl-static\nnpm error A complete log of this run can be found in: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-YDCDdI\\.npm-cache\\_logs\\2026-12-14T18_56_18_282Z-debug-0.log",
+        "installMs": 4116,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "install_failed"
+      }
+    ]
+  },
+  "serverId": "com.antithesis/snouty",
+  "slug": "com.antithesis__snouty"
+}

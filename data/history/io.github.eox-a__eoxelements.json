@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: Unexpected token 'M', \"MCP server\"... is not valid JSON",
+        "installMs": 4385,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "timeout"
+      },
+      {
         "date": "2026-08-15T04:06:29.606Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: Unexpected token 'M', \"MCP server\"... is not valid JSON",
         "method": "npm",
@@ -11,6 +19,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: Unexpected token 'M', \"MCP server\"... is not valid JSON",
+        "installMs": 4454,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "timeout"
+      },
+      {
         "date": "2026-08-15T04:06:26.501Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: Unexpected token 'M', \"MCP server\"... is not valid JSON",
         "method": "npm",
@@ -19,6 +35,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: Unexpected token 'M', \"MCP server\"... is not valid JSON",
+        "installMs": 124578,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "timeout"
+      },
       {
         "date": "2026-08-15T04:06:54.549Z",
         "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\ntransport: Unexpected token 'M', \"MCP server\"... is not valid JSON",

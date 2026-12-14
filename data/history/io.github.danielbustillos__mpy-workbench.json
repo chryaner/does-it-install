@@ -1,0 +1,96 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 19,
+        "toolNames": [
+          "list_ports",
+          "board_info",
+          "run_file",
+          "run_code",
+          "read_output",
+          "stop",
+          "soft_reset",
+          "upload",
+          "list_files",
+          "diff",
+          "sync",
+          "install_package",
+          "delete_file",
+          "download_file",
+          "hard_reset",
+          "rescue_board",
+          "firmware_info",
+          "install_firmware",
+          "read_file"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 19,
+        "toolNames": [
+          "list_ports",
+          "board_info",
+          "run_file",
+          "run_code",
+          "read_output",
+          "stop",
+          "soft_reset",
+          "upload",
+          "list_files",
+          "diff",
+          "sync",
+          "install_package",
+          "delete_file",
+          "download_file",
+          "hard_reset",
+          "rescue_board",
+          "firmware_info",
+          "install_firmware",
+          "read_file"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 19,
+        "toolNames": [
+          "list_ports",
+          "board_info",
+          "run_file",
+          "run_code",
+          "read_output",
+          "stop",
+          "soft_reset",
+          "upload",
+          "list_files",
+          "diff",
+          "sync",
+          "install_package",
+          "delete_file",
+          "download_file",
+          "hard_reset",
+          "rescue_board",
+          "firmware_info",
+          "install_firmware",
+          "read_file"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.DanielBustillos/mpy-workbench",
+  "slug": "io.github.danielbustillos__mpy-workbench"
+}

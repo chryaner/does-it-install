@@ -1,0 +1,77 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 20,
+        "toolNames": [
+          "cns_overview",
+          "cns_ready",
+          "cns_card_read",
+          "cns_search",
+          "cns_board_snapshot",
+          "cns_verify_repo",
+          "cns_trust_status",
+          "cns_validate",
+          "cns_check_pr_proof",
+          "cns_recall_related",
+          "cns_intake_add",
+          "cns_intake_resolve",
+          "cns_new_card",
+          "cns_bug",
+          "cns_comment",
+          "cns_inbox_add",
+          "cns_board_post",
+          "cns_checkpoint",
+          "cns_claim",
+          "cns_release"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 20,
+        "toolNames": [
+          "cns_overview",
+          "cns_ready",
+          "cns_card_read",
+          "cns_search",
+          "cns_board_snapshot",
+          "cns_verify_repo",
+          "cns_trust_status",
+          "cns_validate",
+          "cns_check_pr_proof",
+          "cns_recall_related",
+          "cns_intake_add",
+          "cns_intake_resolve",
+          "cns_new_card",
+          "cns_bug",
+          "cns_comment",
+          "cns_inbox_add",
+          "cns_board_post",
+          "cns_checkpoint",
+          "cns_claim",
+          "cns_release"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n… (3.5MiB)\n Downloaded swarmcns\nInstalled 2 packages in 931ms\nTraceback (most recent call last):\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\zoneinfo\\_common.py\", line 12, in load_tzdata\r\n    return resources.files(package_name).joinpath(resource_name).open(\"rb\")\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\importlib\\resources\\_common.py\", line 46, in wrapper\r\n    return func(anchor)\r\n           ^^^^^^^^^^^^\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\importlib\\resources\\_common.py\", line 56, in files\r\n    return from_package(resolve(anchor))\r\n                        ^^^^^^^^^^^^^^^\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\functools.py\", line 912, in wrapper\r\n    return dispatch(args[0].__class__)(*args, **kw)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\importlib\\resources\\_common.py\", line 82, in _\r\n    return importlib.import_module(cand)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\importlib\\__init__.py\", line 90, in import_module\r\n    return _bootstrap._gcd_import(name[level:], package, level)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\r\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\r\n  File \"<frozen importlib._bootstrap>\", line 1310, in _find_and_load_unlocked\r\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\r\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\r\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\r\n  File \"<frozen importlib._bootstrap>\", line 1310, in _find_and_load_unlocked\r\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\r\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\r\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\r\n  File \"<frozen importlib._bootstrap>\", line 1324, in _find_and_load_unlocked\r\nModuleNotFoundError: No module named 'tzdata'\r\n\r\nDuring handling of the above exception, another exception occurred:\r\n\r\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\fEQeRWyh-ipDS2Pw\\Scripts\\swarmcns.exe\\__main__.py\", line 10, in <module>\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\fEQeRWyh-ipDS2Pw\\Lib\\site-packages\\swarmcns_pkg\\__init__.py\", line 115, in main\r\n    runpy.run_path(str(epic_py), run_name=\"__main__\")\r\n  File \"<frozen runpy>\", line 287, in run_path\r\n  File \"<frozen runpy>\", line 98, in _run_module_code\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\fEQeRWyh-ipDS2Pw\\Lib\\site-packages\\swarmcns_pkg\\_framework\\epic.py\", line 97, in <module>\r\n    import cns_factory\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\fEQeRWyh-ipDS2Pw\\Lib\\site-packages\\swarmcns_pkg\\_framework\\cns_factory.py\", line 43, in <module>\r\n    import cns_reflex\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\fEQeRWyh-ipDS2Pw\\Lib\\site-packages\\swarmcns_pkg\\_framework\\cns_reflex.py\", line 77, in <module>\r\n    import cns_triggers\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\fEQeRWyh-ipDS2Pw\\Lib\\site-packages\\swarmcns_pkg\\_framework\\cns_triggers.py\", line 50, in <module>\r\n    ET_ZONE = ZoneInfo(\"America/New_York\")\r\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\zoneinfo\\_common.py\", line 24, in load_tzdata\r\n    raise ZoneInfoNotFoundError(f\"No time zone found with key {key}\")\r\nzoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New_York'",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "needs_config"
+      }
+    ]
+  },
+  "serverId": "ai.swarmcns/swarmcns",
+  "slug": "ai.swarmcns__swarmcns"
+}

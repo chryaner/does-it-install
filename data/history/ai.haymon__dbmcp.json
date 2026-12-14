@@ -2,6 +2,19 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 2216,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "explain",
+          "objects",
+          "read"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:38.849Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
         "installMs": 0,
@@ -119,6 +132,19 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 1487,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "explain",
+          "objects",
+          "read"
+        ]
+      },
       {
         "date": "2026-10-19T08:32:36.094Z",
         "installMs": 3731,
@@ -347,6 +373,19 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 7059,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 3,
+        "toolNames": [
+          "explain",
+          "objects",
+          "read"
+        ]
+      },
       {
         "date": "2026-10-19T08:33:06.762Z",
         "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",

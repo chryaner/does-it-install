@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nUsage: dep-scope [options] [command]\n\nAnalyze granular dependency usage in TypeScript/JavaScript projects\n\nOptions:\n  -V, --version                output the version number\n  -h, --help                   display help for command\n\nCommands:\n  scan [options]               Scan all dependencies in the project\n  analyze [options] <package>  Analyze a specific dependency\n  duplicates [options]         Find duplicate/overlapping libraries\n  report [options]             Generate a full dependency report\n  migrate [options] [package]  Generate LLM-ready migration prompts. Pass a\n                               package name to target one dep, or omit it to\n                               auto-detect all migratable dependencies in the\n                               project.\n  init [options]               Configure dep-scope for your project\n                               (interactive wizard)\n  help [command]               display help for command",
+        "installMs": 14303,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nUsage: dep-scope [options] [command]\n\nAnalyze granular dependency usage in TypeScript/JavaScript projects\n\nOptions:\n  -V, --version                output the version number\n  -h, --help                   display help for command\n\nCommands:\n  scan [options]               Scan all dependencies in the project\n  analyze [options] <package>  Analyze a specific dependency\n  duplicates [options]         Find duplicate/overlapping libraries\n  report [options]             Generate a full dependency report\n  migrate [options] [package]  Generate LLM-ready migration prompts. Pass a\n                               package name to target one dep, or omit it to\n                               auto-detect all migratable dependencies in the\n                               project.\n  init [options]               Configure dep-scope for your project\n                               (interactive wizard)\n  help [command]               display help for command",
+        "installMs": 11458,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nUsage: dep-scope [options] [command]\n\nAnalyze granular dependency usage in TypeScript/JavaScript projects\n\nOptions:\n  -V, --version                output the version number\n  -h, --help                   display help for command\n\nCommands:\n  scan [options]               Scan all dependencies in the project\n  analyze [options] <package>  Analyze a specific dependency\n  duplicates [options]         Find duplicate/overlapping libraries\n  report [options]             Generate a full dependency report\n  migrate [options] [package]  Generate LLM-ready migration prompts. Pass a\n                               package name to target one dep, or omit it to\n                               auto-detect all migratable dependencies in the\n                               project.\n  init [options]               Configure dep-scope for your project\n                               (interactive wizard)\n  help [command]               display help for command",
+        "installMs": 208408,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.FlorianBruniaux/dep-scope",
+  "slug": "io.github.florianbruniaux__dep-scope"
+}

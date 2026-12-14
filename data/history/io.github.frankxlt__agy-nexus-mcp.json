@@ -1,0 +1,53 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "skipped"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 12946,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "send_handoff_and_resume",
+          "inspect_visual_artifacts",
+          "get_session_tree",
+          "manage_background_run",
+          "list_models_and_agents",
+          "list_relay_headers",
+          "read_relay_messages",
+          "mark_relay_status",
+          "post_relay_message",
+          "unlock_sessions",
+          "lock_bridge",
+          "list_saved_sessions",
+          "load_session_into_gemini",
+          "ask_workspace_readonly",
+          "inspect_git_diff"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "skipped"
+      }
+    ]
+  },
+  "serverId": "io.github.FrankXLT/agy-nexus-mcp",
+  "slug": "io.github.frankxlt__agy-nexus-mcp"
+}

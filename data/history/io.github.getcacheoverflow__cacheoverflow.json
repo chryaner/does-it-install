@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nFatal error: MCP config fetch failed: 503 Service Unavailable\n\nError details have been logged to: /Users/runner/.cache-overflow/cache-overflow-mcp.log",
+        "installMs": 3987,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-15T04:06:28.268Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nFatal error: MCP config fetch failed: 503 Service Unavailable\n\nError details have been logged to: /Users/runner/.cache-overflow/cache-overflow-mcp.log",
         "method": "npm",
@@ -11,6 +19,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nFatal error: MCP config fetch failed: 503 Service Unavailable\n\nError details have been logged to: /home/runner/.cache-overflow/cache-overflow-mcp.log",
+        "installMs": 3531,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-15T04:06:32.275Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nFatal error: MCP config fetch failed: 503 Service Unavailable\n\nError details have been logged to: /home/runner/.cache-overflow/cache-overflow-mcp.log",
         "method": "npm",
@@ -19,6 +35,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nFatal error: MCP config fetch failed: 503 Service Unavailable\n\nError details have been logged to: C:\\Users\\runneradmin\\.cache-overflow\\cache-overflow-mcp.log",
+        "installMs": 78244,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-08-15T04:06:54.151Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nFatal error: MCP config fetch failed: 503 Service Unavailable\n\nError details have been logged to: C:\\Users\\runneradmin\\.cache-overflow\\cache-overflow-mcp.log",

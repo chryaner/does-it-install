@@ -1,0 +1,81 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "installMs": 1802,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "metrika_status",
+          "metrika_connect",
+          "metrika_disconnect",
+          "metrika_list_counters",
+          "metrika_describe_counter",
+          "metrika_catalog",
+          "metrika_run_report",
+          "metrika_compare_periods",
+          "metrika_run_timeseries",
+          "metrika_export_report",
+          "metrika_get_job",
+          "metrika_cancel_job",
+          "metrika_read_artifact"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "installMs": 1148,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "metrika_status",
+          "metrika_connect",
+          "metrika_disconnect",
+          "metrika_list_counters",
+          "metrika_describe_counter",
+          "metrika_catalog",
+          "metrika_run_report",
+          "metrika_compare_periods",
+          "metrika_run_timeseries",
+          "metrika_export_report",
+          "metrika_get_job",
+          "metrika_cancel_job",
+          "metrika_read_artifact"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "installMs": 4851,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "metrika_status",
+          "metrika_connect",
+          "metrika_disconnect",
+          "metrika_list_counters",
+          "metrika_describe_counter",
+          "metrika_catalog",
+          "metrika_run_report",
+          "metrika_compare_periods",
+          "metrika_run_timeseries",
+          "metrika_export_report",
+          "metrika_get_job",
+          "metrika_cancel_job",
+          "metrika_read_artifact"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.DevCrabs-Inc/yandex-metrika-mcp",
+  "slug": "io.github.devcrabs-inc__yandex-metrika-mcp"
+}

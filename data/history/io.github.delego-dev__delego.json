@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 6 packages in 88ms\nUsage: delego [OPTIONS] COMMAND [ARGS]...\n\n  Delego — a policy & audit firewall for agent actions.\n\nOptions:\n  --home TEXT  Delego home dir (default: $DELEGO_HOME or ~/.delego)\n  --help       Show this message and exit.\n\nCommands:\n  approve  Approve a pending action.\n  daemon   Run the single-writer daemon: one process owns the ledger.\n  deny     Deny a pending action.\n  home     Print the resolved delego home (where state + policy live).\n  init     Create the home dir, generate signing keys, install an example...\n  log      Show the most recent audit receipts.\n  pending  List actions awaiting human approval.\n  policy   Show the loaded policy summary.\n  verify   Verify the audit chain (hashes, linkage, signatures).",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 6 packages in 2ms\nUsage: delego [OPTIONS] COMMAND [ARGS]...\n\n  Delego — a policy & audit firewall for agent actions.\n\nOptions:\n  --home TEXT  Delego home dir (default: $DELEGO_HOME or ~/.delego)\n  --help       Show this message and exit.\n\nCommands:\n  approve  Approve a pending action.\n  daemon   Run the single-writer daemon: one process owns the ledger.\n  deny     Deny a pending action.\n  home     Print the resolved delego home (where state + policy live).\n  init     Create the home dir, generate signing keys, install an example...\n  log      Show the most recent audit receipts.\n  pending  List actions awaiting human approval.\n  policy   Show the loaded policy summary.\n  verify   Verify the audit chain (hashes, linkage, signatures).",
+        "method": "pypi",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 6 packages in 896ms\nUsage: delego [OPTIONS] COMMAND [ARGS]...\r\n\r\n  Delego � a policy & audit firewall for agent actions.\r\n\r\nOptions:\r\n  --home TEXT  Delego home dir (default: $DELEGO_HOME or ~/.delego)\r\n  --help       Show this message and exit.\r\n\r\nCommands:\r\n  approve  Approve a pending action.\r\n  daemon   Run the single-writer daemon: one process owns the ledger.\r\n  deny     Deny a pending action.\r\n  home     Print the resolved delego home (where state + policy live).\r\n  init     Create the home dir, generate signing keys, install an example...\r\n  log      Show the most recent audit receipts.\r\n  pending  List actions awaiting human approval.\r\n  policy   Show the loaded policy summary.\r\n  verify   Verify the audit chain (hashes, linkage, signatures).",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.Delego-Dev/delego",
+  "slug": "io.github.delego-dev__delego"
+}

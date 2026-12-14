@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading pandas (10.7MiB)\nDownloading pikepdf (2.1MiB)\nDownloading pypdfium2 (3.5MiB)\n   Building langdetect==1.0.9\n Downloaded pikepdf\n Downloaded pypdfium2\n Downloaded pandas\n      Built langdetect==1.0.9\nInstalled 22 packages in 234ms\nusage: docslicer [-h] [--output OUTPUT] [--max-chunk-size MAX_CHUNK_SIZE]\n                 [--optimal-chunk-size OPTIMAL_CHUNK_SIZE]\n                 [--min-chunk-size MIN_CHUNK_SIZE]\n                 [--table-representation {markdown,jsonl,melted}]\n                 [--no-chunking] [--no-merge] [--exact-tokens]\n                 [--extra-fields EXTRA_FIELDS [EXTRA_FIELDS ...]]\n                 [--password PASSWORD] [--max-workers MAX_WORKERS]\n                 [--no-browser] [--include-headers-footers] [--no-footnotes]\n                 [--include-comments] [--no-speaker-notes] [--debug]\n                 source\ndocslicer: error: the following arguments are required: source",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "needs_auth"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading pikepdf (2.6MiB)\nDownloading pandas (11.5MiB)\nDownloading pypdfium2 (3.8MiB)\n   Building langdetect==1.0.9\n Downloaded pikepdf\n Downloaded pypdfium2\n Downloaded pandas\n      Built langdetect==1.0.9\nInstalled 22 packages in 23ms\nusage: docslicer [-h] [--output OUTPUT] [--max-chunk-size MAX_CHUNK_SIZE]\n                 [--optimal-chunk-size OPTIMAL_CHUNK_SIZE]\n                 [--min-chunk-size MIN_CHUNK_SIZE]\n                 [--table-representation {markdown,jsonl,melted}]\n                 [--no-chunking] [--no-merge] [--exact-tokens]\n                 [--extra-fields EXTRA_FIELDS [EXTRA_FIELDS ...]]\n                 [--password PASSWORD] [--max-workers MAX_WORKERS]\n                 [--no-browser] [--include-headers-footers] [--no-footnotes]\n                 [--include-comments] [--no-speaker-notes] [--debug]\n                 source\ndocslicer: error: the following arguments are required: source",
+        "method": "pypi",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "needs_auth"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading pypdfium2 (4.0MiB)\nDownloading pikepdf (3.7MiB)\nDownloading pandas (10.2MiB)\n   Building langdetect==1.0.9\n Downloaded pypdfium2\n Downloaded pikepdf\n      Built langdetect==1.0.9\n Downloaded pandas\nInstalled 22 packages in 15.54s\nusage: docslicer [-h] [--output OUTPUT] [--max-chunk-size MAX_CHUNK_SIZE]\r\n                 [--optimal-chunk-size OPTIMAL_CHUNK_SIZE]\r\n                 [--min-chunk-size MIN_CHUNK_SIZE]\r\n                 [--table-representation {markdown,jsonl,melted}]\r\n                 [--no-chunking] [--no-merge] [--exact-tokens]\r\n                 [--extra-fields EXTRA_FIELDS [EXTRA_FIELDS ...]]\r\n                 [--password PASSWORD] [--max-workers MAX_WORKERS]\r\n                 [--no-browser] [--include-headers-footers] [--no-footnotes]\r\n                 [--include-comments] [--no-speaker-notes] [--debug]\r\n                 source\r\ndocslicer: error: the following arguments are required: source",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "needs_auth"
+      }
+    ]
+  },
+  "serverId": "io.github.DocSlicer/docslicer",
+  "slug": "io.github.docslicer__docslicer"
+}

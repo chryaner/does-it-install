@@ -2,6 +2,22 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 4556,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "search_briefings",
+          "latest",
+          "latest_by_company",
+          "get_briefing",
+          "trending",
+          "list_categories"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:46.320Z",
         "installMs": 7353,
         "method": "npm",
@@ -18,6 +34,22 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 3325,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "search_briefings",
+          "latest",
+          "latest_by_company",
+          "get_briefing",
+          "trending",
+          "list_categories"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:39.300Z",
         "installMs": 3495,
         "method": "npm",
@@ -33,6 +65,22 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 133720,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "search_briefings",
+          "latest",
+          "latest_by_company",
+          "get_briefing",
+          "trending",
+          "list_categories"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:10.054Z",
         "installMs": 90686,

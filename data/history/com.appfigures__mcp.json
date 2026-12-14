@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n✗ Not logged in. Sign-in command: `appfigures auth login`.\nTry: auth login",
+        "installMs": 2361,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-10-19T08:32:37.593Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n✗ Not logged in. Sign-in command: `appfigures auth login`.\nTry: auth login",
         "installMs": 1376,
@@ -114,6 +122,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n✗ Not logged in. Sign-in command: `appfigures auth login`.\nTry: auth login",
+        "installMs": 1421,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-10-19T08:32:31.287Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n✗ Not logged in. Sign-in command: `appfigures auth login`.\nTry: auth login",
         "installMs": 1029,
@@ -225,6 +241,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n✗ Not logged in. Sign-in command: `appfigures auth login`.\nTry: auth login",
+        "installMs": 5907,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-10-19T08:32:56.955Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n✗ Not logged in. Sign-in command: `appfigures auth login`.\nTry: auth login",

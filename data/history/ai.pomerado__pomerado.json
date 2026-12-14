@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":{\"code\":\"unauthorized\",\"message\":\"The request's credentials were missing, expired or rejected. Sign in again, or send a valid API key or access token.\",\"retryable\":false,\"docs_url\":\"https://docs.pomerado.ai/errors#unauthorized\",\"details\":{}}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-12-07T12:49:49.560Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":{\"code\":\"unauthorized\",\"message\":\"The request's credentials were missing, expired or rejected. Sign in again, or send a valid API key or access token.\",\"retryable\":false,\"docs_url\":\"https://docs.pomerado.ai/errors#unauthorized\",\"details\":{}}} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -25,6 +32,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.449Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":{\"code\":\"unauthorized\",\"message\":\"The request's credentials were missing, expired or rejected. Sign in again, or send a valid API key or access token.\",\"retryable\":false,\"docs_url\":\"https://docs.pomerado.ai/errors#unauthorized\",\"details\":{}}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-12-07T12:49:40.984Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":{\"code\":\"unauthorized\",\"message\":\"The request's credentials were missing, expired or rejected. Sign in again, or send a valid API key or access token.\",\"retryable\":false,\"docs_url\":\"https://docs.pomerado.ai/errors#unauthorized\",\"details\":{}}} (endpoint reachable but requires credentials the harness does not send)",
         "method": "remote-http",
@@ -47,6 +61,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":{\"code\":\"unauthorized\",\"message\":\"The request's credentials were missing, expired or rejected. Sign in again, or send a valid API key or access token.\",\"retryable\":false,\"docs_url\":\"https://docs.pomerado.ai/errors#unauthorized\",\"details\":{}}} (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-12-07T12:50:03.293Z",
         "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: {\"error\":{\"code\":\"unauthorized\",\"message\":\"The request's credentials were missing, expired or rejected. Sign in again, or send a valid API key or access token.\",\"retryable\":false,\"docs_url\":\"https://docs.pomerado.ai/errors#unauthorized\",\"details\":{}}} (endpoint reachable but requires credentials the harness does not send)",

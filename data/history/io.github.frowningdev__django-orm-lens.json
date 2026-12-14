@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 2ms\nusage: django-orm-lens [-h] [--version]\n                       {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp} ...\ndjango-orm-lens: error: argument command: invalid choice: 'django-orm-lens-mcp' (choose from 'scan', 'describe', 'hover', 'list', 'er', 'diff', 'nplusone', 'n-plus-one', 'migration-risk', 'suggest-indexes', 'indexes', 'signals', 'signal-graph', 'migration-deps', 'migration-dependencies', 'cascade', 'cascade-preview', 'impact', 'blast-radius', 'blast', 'drift', 'stats-sql', 'mcp')",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T02:45:27.243Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 2ms\nusage: django-orm-lens [-h] [--version]\n                       {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp} ...\ndjango-orm-lens: error: argument command: invalid choice: 'django-orm-lens-mcp' (choose from 'scan', 'describe', 'hover', 'list', 'er', 'diff', 'nplusone', 'n-plus-one', 'migration-risk', 'suggest-indexes', 'indexes', 'signals', 'signal-graph', 'migration-deps', 'migration-dependencies', 'cascade', 'cascade-preview', 'impact', 'blast-radius', 'blast', 'drift', 'stats-sql', 'mcp')",
         "method": "pypi",
@@ -18,6 +25,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.449Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 2ms\nusage: django-orm-lens [-h] [--version]\n                       {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp} ...\ndjango-orm-lens: error: argument command: invalid choice: 'django-orm-lens-mcp' (choose from scan, describe, hover, list, er, diff, nplusone, n-plus-one, migration-risk, suggest-indexes, indexes, signals, signal-graph, migration-deps, migration-dependencies, cascade, cascade-preview, impact, blast-radius, blast, drift, stats-sql, mcp)",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-08-16T02:45:19.430Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 4ms\nusage: django-orm-lens [-h] [--version]\n                       {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp} ...\ndjango-orm-lens: error: argument command: invalid choice: 'django-orm-lens-mcp' (choose from 'scan', 'describe', 'hover', 'list', 'er', 'diff', 'nplusone', 'n-plus-one', 'migration-risk', 'suggest-indexes', 'indexes', 'signals', 'signal-graph', 'migration-deps', 'migration-dependencies', 'cascade', 'cascade-preview', 'impact', 'blast-radius', 'blast', 'drift', 'stats-sql', 'mcp')",
         "method": "pypi",
@@ -33,6 +47,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 150ms\nusage: django-orm-lens [-h] [--version]\r\n                       {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp}\r\n                       ...\r\ndjango-orm-lens: error: argument command: invalid choice: 'django-orm-lens-mcp' (choose from scan, describe, hover, list, er, diff, nplusone, n-plus-one, migration-risk, suggest-indexes, indexes, signals, signal-graph, migration-deps, migration-dependencies, cascade, cascade-preview, impact, blast-radius, blast, drift, stats-sql, mcp)",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-08-15T04:06:54.151Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 290ms\nusage: django-orm-lens [-h] [--version]\r\n                       {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp}\r\n                       ...\r\ndjango-orm-lens: error: argument command: invalid choice: 'django-orm-lens-mcp' (choose from scan, describe, hover, list, er, diff, nplusone, n-plus-one, migration-risk, suggest-indexes, indexes, signals, signal-graph, migration-deps, migration-dependencies, cascade, cascade-preview, impact, blast-radius, blast, drift, stats-sql, mcp)",

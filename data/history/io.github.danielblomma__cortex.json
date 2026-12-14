@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: c', \"  cortex update\" is not valid JSON\nUnexpected token 'c', \"  cortex status\" is not valid JSON\nUnexpected token 'c', \"  cortex ing\"... is not valid JSON\nUnexpected token 'c', \"  cortex emb\"... is not valid JSON\nUnexpected token 'c', \"  cortex gra\"... is not valid JSON\nUnexpected token 'c', \"  cortex not\"... is not valid JSON\nUnexpected token 'c', \"  cortex plan\" is not valid JSON\nUnexpected token 'c', \"  cortex tod\"... is not valid JSON\nUnexpected token 'c', \"  cortex help\" is not valid JSON",
+        "installMs": 1210,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: c', \"  cortex update\" is not valid JSON\nUnexpected token 'c', \"  cortex status\" is not valid JSON\nUnexpected token 'c', \"  cortex ing\"... is not valid JSON\nUnexpected token 'c', \"  cortex emb\"... is not valid JSON\nUnexpected token 'c', \"  cortex gra\"... is not valid JSON\nUnexpected token 'c', \"  cortex not\"... is not valid JSON\nUnexpected token 'c', \"  cortex plan\" is not valid JSON\nUnexpected token 'c', \"  cortex tod\"... is not valid JSON\nUnexpected token 'c', \"  cortex help\" is not valid JSON",
+        "installMs": 785,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: c', \"  cortex update\" is not valid JSON\nUnexpected token 'c', \"  cortex status\" is not valid JSON\nUnexpected token 'c', \"  cortex ing\"... is not valid JSON\nUnexpected token 'c', \"  cortex emb\"... is not valid JSON\nUnexpected token 'c', \"  cortex gra\"... is not valid JSON\nUnexpected token 'c', \"  cortex not\"... is not valid JSON\nUnexpected token 'c', \"  cortex plan\" is not valid JSON\nUnexpected token 'c', \"  cortex tod\"... is not valid JSON\nUnexpected token 'c', \"  cortex help\" is not valid JSON",
+        "installMs": 6905,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.DanielBlomma/cortex",
+  "slug": "io.github.danielblomma__cortex"
+}

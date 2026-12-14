@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-10-19T08:32:43.888Z",
         "errorExcerpt": "listTools failed: Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Authorization required\"},\"id\":null}",
         "method": "remote-http",
@@ -216,6 +223,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-10-19T08:32:36.383Z",
         "errorExcerpt": "listTools failed: Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Authorization required\"},\"id\":null}",
         "method": "remote-http",
@@ -429,6 +443,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: HTTP 401: Streamable HTTP error: Error POSTing to endpoint: (endpoint reachable but requires credentials the harness does not send)",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-10-19T08:33:01.714Z",
         "errorExcerpt": "listTools failed: Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Authorization required\"},\"id\":null}",

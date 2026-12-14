@@ -1,0 +1,117 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 973,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 25,
+        "toolNames": [
+          "create_material",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_material",
+          "clear_all",
+          "list_materials",
+          "add_block",
+          "remove_block",
+          "set_block_properties",
+          "connect_blocks",
+          "disconnect_input",
+          "describe_material",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_material",
+          "export_material_json",
+          "import_material_json",
+          "import_from_snippet",
+          "get_snippet_url",
+          "add_blocks_batch",
+          "connect_blocks_batch",
+          "save_snippet"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 878,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 25,
+        "toolNames": [
+          "create_material",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_material",
+          "clear_all",
+          "list_materials",
+          "add_block",
+          "remove_block",
+          "set_block_properties",
+          "connect_blocks",
+          "disconnect_input",
+          "describe_material",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_material",
+          "export_material_json",
+          "import_material_json",
+          "import_from_snippet",
+          "get_snippet_url",
+          "add_blocks_batch",
+          "connect_blocks_batch",
+          "save_snippet"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 1581,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 25,
+        "toolNames": [
+          "create_material",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_material",
+          "clear_all",
+          "list_materials",
+          "add_block",
+          "remove_block",
+          "set_block_properties",
+          "connect_blocks",
+          "disconnect_input",
+          "describe_material",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_material",
+          "export_material_json",
+          "import_material_json",
+          "import_from_snippet",
+          "get_snippet_url",
+          "add_blocks_batch",
+          "connect_blocks_batch",
+          "save_snippet"
+        ]
+      }
+    ]
+  },
+  "serverId": "com.babylonjs/nme",
+  "slug": "com.babylonjs__nme"
+}

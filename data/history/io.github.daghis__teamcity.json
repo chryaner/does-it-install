@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[\n  {\n    \"code\": \"invalid_format\",\n    \"format\": \"url\",\n    \"path\": [\n      \"TEAMCITY_URL\"\n    ],\n    \"message\": \"Invalid URL\"\n  }\n]\nPlease configure TEAMCITY_URL and TEAMCITY_TOKEN via:\n  - CLI arguments: --url <url> --token <token>\n  - Config file: --config <path>\n  - Environment variables\n  - .env file\nRun with --help for more information.",
+        "installMs": 12782,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-08-15T04:06:29.606Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[\n  {\n    \"code\": \"invalid_format\",\n    \"format\": \"url\",\n    \"path\": [\n      \"TEAMCITY_URL\"\n    ],\n    \"message\": \"Invalid URL\"\n  }\n]\nPlease configure TEAMCITY_URL and TEAMCITY_TOKEN via:\n  - CLI arguments: --url <url> --token <token>\n  - Config file: --config <path>\n  - Environment variables\n  - .env file\nRun with --help for more information.",
         "method": "npm",
@@ -11,6 +19,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[\n  {\n    \"code\": \"invalid_format\",\n    \"format\": \"url\",\n    \"path\": [\n      \"TEAMCITY_URL\"\n    ],\n    \"message\": \"Invalid URL\"\n  }\n]\nPlease configure TEAMCITY_URL and TEAMCITY_TOKEN via:\n  - CLI arguments: --url <url> --token <token>\n  - Config file: --config <path>\n  - Environment variables\n  - .env file\nRun with --help for more information.",
+        "installMs": 4368,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-08-15T04:06:26.501Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[\n  {\n    \"code\": \"invalid_format\",\n    \"format\": \"url\",\n    \"path\": [\n      \"TEAMCITY_URL\"\n    ],\n    \"message\": \"Invalid URL\"\n  }\n]\nPlease configure TEAMCITY_URL and TEAMCITY_TOKEN via:\n  - CLI arguments: --url <url> --token <token>\n  - Config file: --config <path>\n  - Environment variables\n  - .env file\nRun with --help for more information.",
         "method": "npm",
@@ -19,6 +35,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[\n  {\n    \"code\": \"invalid_format\",\n    \"format\": \"url\",\n    \"path\": [\n      \"TEAMCITY_URL\"\n    ],\n    \"message\": \"Invalid URL\"\n  }\n]\nPlease configure TEAMCITY_URL and TEAMCITY_TOKEN via:\n  - CLI arguments: --url <url> --token <token>\n  - Config file: --config <path>\n  - Environment variables\n  - .env file\nRun with --help for more information.",
+        "installMs": 145778,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-08-15T04:06:54.549Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[\n  {\n    \"code\": \"invalid_format\",\n    \"format\": \"url\",\n    \"path\": [\n      \"TEAMCITY_URL\"\n    ],\n    \"message\": \"Invalid URL\"\n  }\n]\nPlease configure TEAMCITY_URL and TEAMCITY_TOKEN via:\n  - CLI arguments: --url <url> --token <token>\n  - Config file: --config <path>\n  - Environment variables\n  - .env file\nRun with --help for more information.",

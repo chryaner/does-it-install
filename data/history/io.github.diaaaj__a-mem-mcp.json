@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nerror: No solution found when resolving tool dependencies\n  cause: Because onnxruntime>=1.14.1 has no wheels with a matching Python ABI tag (e.g., `cp315`) and all of:\n             chromadb>=0.4.22,<=1.5.2\n             chromadb>=1.5.4\n         depend on onnxruntime>=1.14.1, we can conclude that all of:\n             chromadb>=0.4.22,<=1.5.2\n             chromadb>=1.5.4\n          cannot be used.\n         And because only the following versions of chromadb are available:\n             chromadb<=1.5.2\n             chromadb==1.5.3\n             chromadb>=1.5.4\n         and chromadb==1.5.3 was yanked, we can conclude that chromadb>=0.4.22 cannot be used.\n         And because a-mem==0.2.1 depends on chromadb>=0.4.22 and you require a-mem==0.2.1, we can conclude that your requirements are unsatisfiable.\n\nhint: You require CPython 3.15 (`cp315`), but we only found wheels for `onnxruntime` (v1.32.0) with the following Python ABI tags: `cp311`, `cp312`, `cp313`, `cp313t`, `cp314`, `cp314t`",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "needs_auth"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected token 'I', \"Installing\"... is not valid JSON\nUnexpected token '✓', \"✓ A-MEM ho\"... is not valid JSON\nUnexpected token '✓', \"✓ Created \"... is not valid JSON\nUnexpected token '✓', \"✓ Configur\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token '✅', \"✅ A-MEM is\"... is not valid JSON",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "needs_auth"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: Unexpected token 'I', \"Installing\"... is not valid JSON\n--- stderr (tail) ---\nError: Failed to install A-MEM hook: 'charmap' codec can't encode character '\\u2713' in position 0: character maps to <undefined>",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "needs_auth"
+      }
+    ]
+  },
+  "serverId": "io.github.DiaaAj/a-mem-mcp",
+  "slug": "io.github.diaaaj__a-mem-mcp"
+}

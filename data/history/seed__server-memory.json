@@ -2,6 +2,25 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "installMs": 7645,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "create_entities",
+          "create_relations",
+          "add_observations",
+          "delete_entities",
+          "delete_observations",
+          "delete_relations",
+          "read_graph",
+          "search_nodes",
+          "open_nodes"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:49.560Z",
         "installMs": 10493,
         "method": "npm",
@@ -493,6 +512,25 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 3234,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "create_entities",
+          "create_relations",
+          "add_observations",
+          "delete_entities",
+          "delete_observations",
+          "delete_relations",
+          "read_graph",
+          "search_nodes",
+          "open_nodes"
+        ]
+      },
       {
         "date": "2026-12-07T12:49:40.984Z",
         "installMs": 3877,
@@ -1003,6 +1041,25 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "installMs": 170931,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "create_entities",
+          "create_relations",
+          "add_observations",
+          "delete_entities",
+          "delete_observations",
+          "delete_relations",
+          "read_graph",
+          "search_nodes",
+          "open_nodes"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:03.293Z",
         "installMs": 139450,

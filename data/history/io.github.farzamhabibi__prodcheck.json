@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ot valid JSON\nUnexpected end of JSON input\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected end of JSON input\nNo number after minus sign in JSON at position 1 (line 1 column 2)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 5 (line 1 column 6)\nUnexpected token 'h', \"https://gi\"... is not valid JSON",
+        "installMs": 970,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ot valid JSON\nUnexpected end of JSON input\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected end of JSON input\nNo number after minus sign in JSON at position 1 (line 1 column 2)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 5 (line 1 column 6)\nUnexpected token 'h', \"https://gi\"... is not valid JSON",
+        "installMs": 493,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: ot valid JSON\nUnexpected end of JSON input\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected token '*', \"* [ ] Veri\"... is not valid JSON\nUnexpected end of JSON input\nUnexpected end of JSON input\nNo number after minus sign in JSON at position 1 (line 1 column 2)\nUnexpected end of JSON input\nUnexpected non-whitespace character after JSON at position 5 (line 1 column 6)\nUnexpected token 'h', \"https://gi\"... is not valid JSON",
+        "installMs": 2683,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.FarzamHabibi/prodcheck",
+  "slug": "io.github.farzamhabibi__prodcheck"
+}

@@ -2,6 +2,38 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 23,
+        "toolNames": [
+          "search_library",
+          "search_translations",
+          "search_concept",
+          "search_within_book",
+          "list_books",
+          "get_book",
+          "get_book_text",
+          "get_quote",
+          "list_editions",
+          "check_duplicate",
+          "find_work",
+          "get_quotes",
+          "search_images",
+          "list_image_facets",
+          "submit_feedback",
+          "share_findings",
+          "propose_collection",
+          "start_review_shift",
+          "continue_review_shift",
+          "start_blind_check",
+          "submit_page_review",
+          "propose_correction",
+          "get_locus"
+        ]
+      },
+      {
         "date": "2026-08-15T04:06:28.791Z",
         "method": "remote-http",
         "runId": "2026-08-15T04-06-28Z-3dc5e1",
@@ -28,6 +60,38 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 23,
+        "toolNames": [
+          "search_library",
+          "search_translations",
+          "search_concept",
+          "search_within_book",
+          "list_books",
+          "get_book",
+          "get_book_text",
+          "get_quote",
+          "list_editions",
+          "check_duplicate",
+          "find_work",
+          "get_quotes",
+          "search_images",
+          "list_image_facets",
+          "submit_feedback",
+          "share_findings",
+          "propose_collection",
+          "start_review_shift",
+          "continue_review_shift",
+          "start_blind_check",
+          "submit_page_review",
+          "propose_correction",
+          "get_locus"
+        ]
+      },
+      {
         "date": "2026-08-15T04:06:31.639Z",
         "method": "remote-http",
         "runId": "2026-08-15T04-06-31Z-5068b8",
@@ -48,6 +112,40 @@
           "submit_feedback",
           "share_findings",
           "propose_collection",
+          "get_locus"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 23,
+        "toolNames": [
+          "search_library",
+          "search_translations",
+          "search_concept",
+          "search_within_book",
+          "list_books",
+          "get_book",
+          "get_book_text",
+          "get_quote",
+          "list_editions",
+          "check_duplicate",
+          "find_work",
+          "get_quotes",
+          "search_images",
+          "list_image_facets",
+          "submit_feedback",
+          "share_findings",
+          "propose_collection",
+          "start_review_shift",
+          "continue_review_shift",
+          "start_blind_check",
+          "submit_page_review",
+          "propose_correction",
           "get_locus"
         ]
       }

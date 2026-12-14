@@ -2,6 +2,21 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "get_source_info",
+          "search_registry",
+          "get_wine",
+          "find_similar_wines",
+          "list_guides",
+          "read_guide"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:38.849Z",
         "method": "remote-http",
         "runId": "2026-10-19T08-32-38Z-3e3f33",
@@ -228,6 +243,21 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "get_source_info",
+          "search_registry",
+          "get_wine",
+          "find_similar_wines",
+          "list_guides",
+          "read_guide"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:36.094Z",
         "method": "remote-http",
         "runId": "2026-10-19T08-32-36Z-47b225",
@@ -453,6 +483,21 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 6,
+        "toolNames": [
+          "get_source_info",
+          "search_registry",
+          "get_wine",
+          "find_similar_wines",
+          "list_guides",
+          "read_guide"
+        ]
+      },
       {
         "date": "2026-10-19T08:33:06.762Z",
         "method": "remote-http",

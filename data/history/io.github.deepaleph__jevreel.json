@@ -1,0 +1,69 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "index_video",
+          "ask_video",
+          "find_in_video",
+          "locate_in_frame",
+          "zoom_video",
+          "video_transcript",
+          "ask_whole_video",
+          "run_lens",
+          "query_timeline",
+          "list_videos"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "index_video",
+          "ask_video",
+          "find_in_video",
+          "locate_in_frame",
+          "zoom_video",
+          "video_transcript",
+          "ask_whole_video",
+          "run_lens",
+          "query_timeline",
+          "list_videos"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 10,
+        "toolNames": [
+          "index_video",
+          "ask_video",
+          "find_in_video",
+          "locate_in_frame",
+          "zoom_video",
+          "video_transcript",
+          "ask_whole_video",
+          "run_lens",
+          "query_timeline",
+          "list_videos"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.DeepAleph/jevreel",
+  "slug": "io.github.deepaleph__jevreel"
+}

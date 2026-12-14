@@ -1,0 +1,75 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nerror: No solution found when resolving tool dependencies\n  cause: Because onnxruntime>=1.14.1 has no wheels with a matching Python ABI tag (e.g., `cp315`) and all of:\n             chromadb>=1.3.0,<=1.5.2\n             chromadb>=1.5.4\n         depend on onnxruntime>=1.14.1, we can conclude that all of:\n             chromadb>=1.3.0,<=1.5.2\n             chromadb>=1.5.4\n          cannot be used.\n         And because only the following versions of chromadb are available:\n             chromadb<=1.5.2\n             chromadb==1.5.3\n             chromadb>=1.5.4\n         and chromadb==1.5.3 was yanked, we can conclude that chromadb>=1.3.0 cannot be used.\n         And because ctxvault>=0.10.1 depends on chromadb>=1.3.0 and you require ctxvault==0.10.1, we can conclude that your requirements are unsatisfiable.\n\nhint: You require CPython 3.15 (`cp315`), but we only found wheels for `onnxruntime` (v1.32.0) with the following Python ABI tags: `cp311`, `cp312`, `cp313`, `cp313t`, `cp314`, `cp314t`",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "needs_config"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 19,
+        "toolNames": [
+          "warmup_status",
+          "query",
+          "write_doc",
+          "list_vaults",
+          "list_docs",
+          "prune_report",
+          "write_skill",
+          "list_skills",
+          "read_skill",
+          "write_episode",
+          "query_episodes",
+          "invalidate_episode",
+          "reopen_episode",
+          "supersede_episode",
+          "revise_episode",
+          "confirm_episode",
+          "dispute_episodes",
+          "episode_history",
+          "list_entities"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 19,
+        "toolNames": [
+          "warmup_status",
+          "query",
+          "write_doc",
+          "list_vaults",
+          "list_docs",
+          "prune_report",
+          "write_skill",
+          "list_skills",
+          "read_skill",
+          "write_episode",
+          "query_episodes",
+          "invalidate_episode",
+          "reopen_episode",
+          "supersede_episode",
+          "revise_episode",
+          "confirm_episode",
+          "dispute_episodes",
+          "episode_history",
+          "list_entities"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Filippo-Venturini/ctxvault",
+  "slug": "io.github.filippo-venturini__ctxvault"
+}

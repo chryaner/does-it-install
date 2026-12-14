@@ -2,6 +2,38 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 23,
+        "toolNames": [
+          "search_doctrine",
+          "get_law_article",
+          "search_decisions_citing",
+          "search",
+          "search_case_law",
+          "search_recent_admin_decisions",
+          "get_decision",
+          "search_legislation",
+          "resolve_reference",
+          "get_legislative_history",
+          "search_directory",
+          "about",
+          "search_reports",
+          "search_public_procurement",
+          "search_legal_notices",
+          "search_environment",
+          "delete_account_item",
+          "check_citations",
+          "get_account_item",
+          "create_account_item",
+          "update_account_item",
+          "open_ticket",
+          "reply_ticket"
+        ]
+      },
+      {
         "date": "2026-08-15T04:06:28.268Z",
         "method": "remote-http",
         "runId": "2026-08-15T04-06-28Z-bd83fc",
@@ -44,6 +76,38 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 23,
+        "toolNames": [
+          "search_doctrine",
+          "get_law_article",
+          "search_decisions_citing",
+          "search",
+          "search_case_law",
+          "search_recent_admin_decisions",
+          "get_decision",
+          "search_legislation",
+          "resolve_reference",
+          "get_legislative_history",
+          "search_directory",
+          "about",
+          "search_reports",
+          "search_public_procurement",
+          "search_legal_notices",
+          "search_environment",
+          "delete_account_item",
+          "check_citations",
+          "get_account_item",
+          "create_account_item",
+          "update_account_item",
+          "open_ticket",
+          "reply_ticket"
+        ]
+      },
+      {
         "date": "2026-08-15T04:06:32.275Z",
         "method": "remote-http",
         "runId": "2026-08-15T04-06-32Z-64cc50",
@@ -85,6 +149,38 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 23,
+        "toolNames": [
+          "search_doctrine",
+          "get_law_article",
+          "search_decisions_citing",
+          "search",
+          "search_case_law",
+          "search_recent_admin_decisions",
+          "get_decision",
+          "search_legislation",
+          "resolve_reference",
+          "get_legislative_history",
+          "search_directory",
+          "about",
+          "search_reports",
+          "search_public_procurement",
+          "search_legal_notices",
+          "search_environment",
+          "delete_account_item",
+          "check_citations",
+          "get_account_item",
+          "create_account_item",
+          "update_account_item",
+          "open_ticket",
+          "reply_ticket"
+        ]
+      },
       {
         "date": "2026-08-15T04:06:54.151Z",
         "method": "remote-http",

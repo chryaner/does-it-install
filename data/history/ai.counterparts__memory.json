@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: s not valid JSON\nUnexpected token 'e', \"  export    \"... is not valid JSON\nUnexpected token 'b', \"  backup    \"... is not valid JSON\nUnexpected token 'r', \"  remove    \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'c', \"counterpar\"... is not valid JSON\nUnexpected token 'c', \"counterpar\"... is not valid JSON\nUnexpected token 'h', \"https://ww\"... is not valid JSON\nUnexpected token 'B', \"Bugs: http\"... is not valid JSON\nUnexpected token 'A', \"Anything e\"... is not valid JSON\n--- stderr (tail) ---\nunknown command: counterparts-mcp",
+        "installMs": 3904,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: s not valid JSON\nUnexpected token 'e', \"  export    \"... is not valid JSON\nUnexpected token 'b', \"  backup    \"... is not valid JSON\nUnexpected token 'r', \"  remove    \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'c', \"counterpar\"... is not valid JSON\nUnexpected token 'c', \"counterpar\"... is not valid JSON\nUnexpected token 'h', \"https://ww\"... is not valid JSON\nUnexpected token 'B', \"Bugs: http\"... is not valid JSON\nUnexpected token 'A', \"Anything e\"... is not valid JSON\n--- stderr (tail) ---\nunknown command: counterparts-mcp",
+        "installMs": 1697,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\ntransport: s not valid JSON\nUnexpected token 'e', \"  export    \"... is not valid JSON\nUnexpected token 'b', \"  backup    \"... is not valid JSON\nUnexpected token 'r', \"  remove    \"... is not valid JSON\nUnexpected end of JSON input\nUnexpected token 'c', \"counterpar\"... is not valid JSON\nUnexpected token 'c', \"counterpar\"... is not valid JSON\nUnexpected token 'h', \"https://ww\"... is not valid JSON\nUnexpected token 'B', \"Bugs: http\"... is not valid JSON\nUnexpected token 'A', \"Anything e\"... is not valid JSON\n--- stderr (tail) ---\nunknown command: counterparts-mcp",
+        "installMs": 78296,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "ai.counterparts/memory",
+  "slug": "ai.counterparts__memory"
+}

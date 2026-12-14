@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: native node_repl launch configuration unavailable in /Users/runner/.codex/config.toml (mcp_servers rows: unreadable); configure [mcp_servers.node_repl] in Codex or pass --native-config <MCP JSON>",
+        "installMs": 1708,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: native node_repl launch configuration unavailable in /home/runner/.codex/config.toml (mcp_servers rows: unreadable); configure [mcp_servers.node_repl] in Codex or pass --native-config <MCP JSON>",
+        "installMs": 1294,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: native node_repl launch configuration unavailable in C:\\Users\\runneradmin\\.codex\\config.toml (mcp_servers rows: unreadable); configure [mcp_servers.node_repl] in Codex or pass --native-config <MCP JSON>",
+        "installMs": 5173,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.DeliciousBuding/codex-browser-bridge",
+  "slug": "io.github.deliciousbuding__codex-browser-bridge"
+}

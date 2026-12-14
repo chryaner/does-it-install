@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading tree-sitter-language-pack (1.9MiB)\nDownloading numpy (5.3MiB)\n Downloaded tree-sitter-language-pack\n Downloaded numpy\n   Building codenib==0.2.6\n      Built codenib==0.2.6\nInstalled 26 packages in 115ms\nerror: the MCP server requires the `mcp` optional dependencies (missing: mcp). Install them with `pip install 'codenib[mcp]'`.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "needs_config"
+      },
+      {
         "date": "2026-10-19T08:32:37.593Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading tree-sitter-language-pack (1.9MiB)\n Downloaded tree-sitter-language-pack\n   Building tree-sitter==0.26.0\n   Building codenib==0.2.3\n      Built codenib==0.2.3\n      Built tree-sitter==0.26.0\nInstalled 26 packages in 113ms\nerror: the MCP server requires the `mcp` optional dependencies (missing: mcp). Install them with `pip install 'codenib[mcp]'`.",
         "method": "pypi",
@@ -123,6 +130,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.449Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading numpy (15.0MiB)\nDownloading tree-sitter-language-pack (2.1MiB)\nDownloading codenib (3.9MiB)\n Downloaded tree-sitter-language-pack\n Downloaded codenib\n Downloaded numpy\nInstalled 26 packages in 26ms\nerror: the MCP server requires the `mcp` optional dependencies (missing: mcp). Install them with `pip install 'codenib[mcp]'`.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "needs_config"
+      },
+      {
         "date": "2026-10-19T08:32:31.287Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading tree-sitter-language-pack (2.1MiB)\n Downloaded tree-sitter-language-pack\nDownloading codenib (3.2MiB)\n Downloaded codenib\nInstalled 26 packages in 121ms\nerror: the MCP server requires the `mcp` optional dependencies (missing: mcp). Install them with `pip install 'codenib[mcp]'`.",
         "method": "pypi",
@@ -243,6 +257,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading numpy (12.0MiB)\nDownloading tree-sitter-language-pack (1.9MiB)\n Downloaded tree-sitter-language-pack\n Downloaded numpy\n   Building codenib==0.2.6\n      Built codenib==0.2.6\nInstalled 26 packages in 8.48s\nerror: the MCP server requires the `mcp` optional dependencies (missing: mcp). Install them with `pip install 'codenib[mcp]'`.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "needs_config"
+      },
       {
         "date": "2026-10-19T08:32:56.955Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading tree-sitter-language-pack (1.9MiB)\n Downloaded tree-sitter-language-pack\n   Building codenib==0.2.3\n      Built codenib==0.2.3\nInstalled 26 packages in 11.80s\nerror: the MCP server requires the `mcp` optional dependencies (missing: mcp). Install them with `pip install 'codenib[mcp]'`.",

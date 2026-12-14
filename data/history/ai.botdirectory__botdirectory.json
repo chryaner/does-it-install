@@ -1,0 +1,60 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "search_bots",
+          "get_bot",
+          "list_categories",
+          "get_updates",
+          "get_bot_reviews",
+          "submit_bot",
+          "submit_bot_review"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "search_bots",
+          "get_bot",
+          "list_categories",
+          "get_updates",
+          "get_bot_reviews",
+          "submit_bot",
+          "submit_bot_review"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 7,
+        "toolNames": [
+          "search_bots",
+          "get_bot",
+          "list_categories",
+          "get_updates",
+          "get_bot_reviews",
+          "submit_bot",
+          "submit_bot_review"
+        ]
+      }
+    ]
+  },
+  "serverId": "ai.botdirectory/botdirectory",
+  "slug": "ai.botdirectory__botdirectory"
+}

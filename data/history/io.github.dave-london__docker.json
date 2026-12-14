@@ -2,6 +2,29 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 4884,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:46.320Z",
         "installMs": 5665,
         "method": "npm",
@@ -27,6 +50,29 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 3612,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:39.300Z",
         "installMs": 3437,
         "method": "npm",
@@ -51,6 +97,29 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 89075,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 13,
+        "toolNames": [
+          "ps",
+          "build",
+          "logs",
+          "images",
+          "run",
+          "exec",
+          "compose-up",
+          "compose-down",
+          "pull",
+          "inspect",
+          "network-ls",
+          "volume-ls",
+          "compose-ps"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:10.054Z",
         "installMs": 147667,

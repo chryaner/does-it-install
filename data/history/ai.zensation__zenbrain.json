@@ -2,6 +2,21 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 4981,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "zenbrain_store",
+          "zenbrain_recall",
+          "zenbrain_forget",
+          "zenbrain_consolidate",
+          "zenbrain_health"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:37.593Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed",
         "installMs": 9907,
@@ -67,6 +82,21 @@
       }
     ],
     "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 3937,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "zenbrain_store",
+          "zenbrain_recall",
+          "zenbrain_forget",
+          "zenbrain_consolidate",
+          "zenbrain_health"
+        ]
+      },
       {
         "date": "2026-10-19T08:32:31.287Z",
         "installMs": 5329,
@@ -181,6 +211,21 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 150749,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "zenbrain_store",
+          "zenbrain_recall",
+          "zenbrain_forget",
+          "zenbrain_consolidate",
+          "zenbrain_health"
+        ]
+      },
       {
         "date": "2026-10-19T08:32:56.955Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed",

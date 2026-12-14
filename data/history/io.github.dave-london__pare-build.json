@@ -2,6 +2,25 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 3748,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack",
+          "turbo",
+          "nx",
+          "lerna",
+          "rollup"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:46.320Z",
         "installMs": 5963,
         "method": "npm",
@@ -23,6 +42,25 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 3376,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack",
+          "turbo",
+          "nx",
+          "lerna",
+          "rollup"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:39.300Z",
         "installMs": 3545,
         "method": "npm",
@@ -43,6 +81,25 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 120885,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "tsc",
+          "build",
+          "esbuild",
+          "vite-build",
+          "webpack",
+          "turbo",
+          "nx",
+          "lerna",
+          "rollup"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:10.054Z",
         "installMs": 179978,

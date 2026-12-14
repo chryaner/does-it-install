@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[aura-mcp-connect] v0.11.1 · stdio shim → shared daemon\n[aura-mcp-connect] Daemon not running — starting it on port 4816...\n[aura-mcp-connect] Daemon is up.\n[aura-mcp-connect] FATAL: Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Not paired with a phone. Run `aura-mcp pair <PIN>` first (the PIN is in AURA → MCP Center).\"},\"id\":0}",
+        "installMs": 5875,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[aura-mcp-connect] v0.11.1 · stdio shim → shared daemon\n[aura-mcp-connect] Daemon not running — starting it on port 4816...\n[aura-mcp-connect] Daemon is up.\n[aura-mcp-connect] FATAL: Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Not paired with a phone. Run `aura-mcp pair <PIN>` first (the PIN is in AURA → MCP Center).\"},\"id\":0}",
+        "installMs": 4305,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\n[aura-mcp-connect] v0.11.1 · stdio shim → shared daemon\n[aura-mcp-connect] Daemon not running — starting it on port 4816...\n[aura-mcp-connect] Daemon is up.\n[aura-mcp-connect] FATAL: Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Not paired with a phone. Run `aura-mcp pair <PIN>` first (the PIN is in AURA → MCP Center).\"},\"id\":0}",
+        "installMs": 169370,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.Dinesh210805/aura-mcp-connect",
+  "slug": "io.github.dinesh210805__aura-mcp-connect"
+}

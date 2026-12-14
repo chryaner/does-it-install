@@ -1,0 +1,81 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "setup_profile",
+          "generate_icp",
+          "create_campaign",
+          "book_meeting",
+          "check_replies",
+          "show_status",
+          "send_message",
+          "suggest_next_action",
+          "edit_campaign",
+          "analytics",
+          "accounts",
+          "campaign_status",
+          "prospect_view",
+          "scheduler_status",
+          "update_contact",
+          "answer_inbox",
+          "account",
+          "campaign",
+          "prospect",
+          "scheduler",
+          "contacts",
+          "inbox"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 22,
+        "toolNames": [
+          "setup_profile",
+          "generate_icp",
+          "create_campaign",
+          "book_meeting",
+          "check_replies",
+          "show_status",
+          "send_message",
+          "suggest_next_action",
+          "edit_campaign",
+          "analytics",
+          "accounts",
+          "campaign_status",
+          "prospect_view",
+          "scheduler_status",
+          "update_contact",
+          "answer_inbox",
+          "account",
+          "campaign",
+          "prospect",
+          "scheduler",
+          "contacts",
+          "inbox"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nDownloading heylead (2.0MiB)\n Downloaded heylead\nInstalled 38 packages in 6.99s\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\e-u0-nC1YdnwQ4Cs\\Scripts\\heylead.exe\\__main__.py\", line 10, in <module>\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\e-u0-nC1YdnwQ4Cs\\Lib\\site-packages\\heylead\\__main__.py\", line 80, in main\r\n    from .server import main as serve\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\e-u0-nC1YdnwQ4Cs\\Lib\\site-packages\\heylead\\server.py\", line 35, in <module>\r\n    from .logging_setup import setup_logging\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\e-u0-nC1YdnwQ4Cs\\Lib\\site-packages\\heylead\\logging_setup.py\", line 9, in <module>\r\n    import fcntl\r\nModuleNotFoundError: No module named 'fcntl'",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.D4umak/heylead",
+  "slug": "io.github.d4umak__heylead"
+}

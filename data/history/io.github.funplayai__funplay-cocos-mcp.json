@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Proxy transport error: connect ECONNREFUSED 127.0.0.1:8765\n--- stderr (tail) ---\n[Funplay Cocos MCP] Bridging stdio to http://127.0.0.1:8765/\n[Funplay Cocos MCP] connect ECONNREFUSED 127.0.0.1:8765",
+        "installMs": 1151,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-12-07T12:49:46.320Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Proxy transport error: connect ECONNREFUSED 127.0.0.1:8765\n--- stderr (tail) ---\n[Funplay Cocos MCP] Bridging stdio to http://127.0.0.1:8765/\n[Funplay Cocos MCP] connect ECONNREFUSED 127.0.0.1:8765",
         "installMs": 1068,
@@ -44,6 +52,14 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.449Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Proxy transport error: connect ECONNREFUSED 127.0.0.1:8765\n--- stderr (tail) ---\n[Funplay Cocos MCP] Bridging stdio to http://127.0.0.1:8765/\n[Funplay Cocos MCP] connect ECONNREFUSED 127.0.0.1:8765",
+        "installMs": 691,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "handshake_failed"
+      },
+      {
         "date": "2026-12-07T12:49:39.300Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Proxy transport error: connect ECONNREFUSED 127.0.0.1:8765\n--- stderr (tail) ---\n[Funplay Cocos MCP] Bridging stdio to http://127.0.0.1:8765/\n[Funplay Cocos MCP] connect ECONNREFUSED 127.0.0.1:8765",
         "installMs": 729,
@@ -85,6 +101,14 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Proxy transport error: connect ECONNREFUSED 127.0.0.1:8765\n--- stderr (tail) ---\n[Funplay Cocos MCP] Bridging stdio to http://127.0.0.1:8765/\n[Funplay Cocos MCP] connect ECONNREFUSED 127.0.0.1:8765",
+        "installMs": 20531,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "handshake_failed"
+      },
       {
         "date": "2026-12-07T12:50:10.054Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Proxy transport error: connect ECONNREFUSED 127.0.0.1:8765\n--- stderr (tail) ---\n[Funplay Cocos MCP] Bridging stdio to http://127.0.0.1:8765/\n[Funplay Cocos MCP] connect ECONNREFUSED 127.0.0.1:8765",

@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "skipped"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32001: Request timed out\n--- stderr (tail) ---\n…age\": \"HTTP Request: GET https://pypi.org/pypi/fastmcp/json \\\"HTTP/1.1 200 OK\\\"\", \"module\": \"_client\", \"name\": \"httpx._client\", \"process\": {\"id\": 1, \"name\": \"MainProcess\"}, \"thread\": {\"id\": 123879437142912, \"name\": \"MainThread\"}, \"time\": {\"repr\": \"2026-12-14 18:39:47.322672+00:00\", \"timestamp\": 1797273587.322672}}}\n\n\n╭──────────────────────────────────────────────────────────────────────────────╮\n│                                                                              │\n│                                                                              │\n│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │\n│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │\n│                                                                              │\n│                                                                              │\n│                                                                              │\n│                                FastMCP 3.4.3                                 │\n│                            https://gofastmcp.com                             │\n│                                                                              │\n│                 🖥  Server:      CodeAlive MCP Server, 3.0.3                  │\n│                 🚀 Deploy free: https://horizon.prefect.io                   │\n│                                                                              │\n╰──────────────────────────────────────────────────────────────────────────────╯\n╭──────────────────────────────────────────────────────────────────────────────╮\n│                          🎉 Update available: 4.2.9                          │\n│                      Run: pip install --upgrade fastmcp                      │\n╰──────────────────────────────────────────────────────────────────────────────╯\n\n\n{\"text\": \"2026-12-14 18:39:47.359 | INFO     | core.client:codealive_lifespan:62 - CodeAlive MCP Server starting in HTTP mode\\n\", \"record\": {\"elapsed\": {\"repr\": \"0:00:00.580625\", \"seconds\": 0.580625}, \"exception\": null, \"extra\": {\"mode\": \"HTTP\", \"base_url\": \"https://app.codealive.ai\", \"ssl_verification\": true}, \"file\": {\"name\": \"client.py\", \"path\": \"/app/src/core/client.py\"}, \"function\": \"codealive_lifespan\", \"level\": {\"icon\": \"ℹ️\", \"name\": \"INFO\", \"no\": 20}, \"line\": 62, \"message\": \"CodeAlive MCP Server starting in HTTP mode\", \"module\": \"client\", \"name\": \"core.client\", \"process\": {\"id\": 1, \"name\": \"MainProcess\"}, \"thread\": {\"id\": 123879437142912, \"name\": \"MainThread\"}, \"time\": {\"repr\": \"2026-12-14 18:39:47.359183+00:00\", \"timestamp\": 1797273587.359183}}}\n[12/14/26 18:39:47] INFO     Starting MCP server 'CodeAlive MCP transport.py:330\n                             Server' with transport 'http'                      \n                             (stateless) on                                     \n                             http://0.0.0.0:8000/api                            \nINFO:     Started server process [1]\nINFO:     Waiting for application startup.\n{\"text\": \"2026-12-14 18:39:47.430 | INFO     | mcp.server.streamable_http_manager:run:131 - StreamableHTTP session manager started\\n\", \"record\": {\"elapsed\": {\"repr\": \"0:00:00.652290\", \"seconds\": 0.65229}, \"exception\": null, \"extra\": {}, \"file\": {\"name\": \"streamable_http_manager.py\", \"path\": \"/app/.venv/lib/python3.11/site-packages/mcp/server/streamable_http_manager.py\"}, \"function\": \"run\", \"level\": {\"icon\": \"ℹ️\", \"name\": \"INFO\", \"no\": 20}, \"line\": 131, \"message\": \"StreamableHTTP session manager started\", \"module\": \"streamable_http_manager\", \"name\": \"mcp.server.streamable_http_manager\", \"process\": {\"id\": 1, \"name\": \"MainProcess\"}, \"thread\": {\"id\": 123879437142912, \"name\": \"MainThread\"}, \"time\": {\"repr\": \"2026-12-14 18:39:47.430848+00:00\", \"timestamp\": 1797273587.430848}}}\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+        "installMs": 7925,
+        "method": "oci",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "timeout"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "docker not available on this runner, so container distributions are probed on Linux only",
+        "installMs": 0,
+        "method": "oci",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "skipped"
+      }
+    ]
+  },
+  "serverId": "io.github.CodeAlive-AI/codealive-mcp",
+  "slug": "io.github.codealive-ai__codealive-mcp"
+}

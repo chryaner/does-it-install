@@ -2,6 +2,17 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "check_license_history",
+          "recent_license_changes"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:47.313Z",
         "method": "remote-http",
         "runId": "2026-12-07T12-49-47Z-33acb1",
@@ -136,6 +147,17 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "check_license_history",
+          "recent_license_changes"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:44.668Z",
         "method": "remote-http",
         "runId": "2026-12-07T12-49-44Z-9c1355",
@@ -269,6 +291,17 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "check_license_history",
+          "recent_license_changes"
+        ]
+      },
       {
         "date": "2026-12-07T12:49:59.922Z",
         "method": "remote-http",

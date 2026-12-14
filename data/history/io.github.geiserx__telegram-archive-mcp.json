@@ -2,6 +2,28 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "installMs": 2261,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "get_chat_stats",
+          "get_media",
+          "get_message_context",
+          "get_messages",
+          "get_messages_by_date",
+          "get_pinned_messages",
+          "get_topics",
+          "list_chats",
+          "list_folders",
+          "refresh_stats",
+          "search_all_chats",
+          "search_messages"
+        ]
+      },
+      {
         "date": "2026-08-15T04:06:29.606Z",
         "method": "npm",
         "runId": "2026-08-15T04-06-29Z-57cf45",
@@ -20,6 +42,28 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "installMs": 844,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "get_chat_stats",
+          "get_media",
+          "get_message_context",
+          "get_messages",
+          "get_messages_by_date",
+          "get_pinned_messages",
+          "get_topics",
+          "list_chats",
+          "list_folders",
+          "refresh_stats",
+          "search_all_chats",
+          "search_messages"
+        ]
+      },
+      {
         "date": "2026-08-15T04:06:26.501Z",
         "method": "npm",
         "runId": "2026-08-15T04-06-26Z-0b778e",
@@ -37,6 +81,28 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "installMs": 2853,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "get_chat_stats",
+          "get_media",
+          "get_message_context",
+          "get_messages",
+          "get_messages_by_date",
+          "get_pinned_messages",
+          "get_topics",
+          "list_chats",
+          "list_folders",
+          "refresh_stats",
+          "search_all_chats",
+          "search_messages"
+        ]
+      },
       {
         "date": "2026-08-15T04:06:54.549Z",
         "method": "npm",

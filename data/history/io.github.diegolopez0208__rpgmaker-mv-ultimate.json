@@ -1,0 +1,96 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 5330,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 18,
+        "toolNames": [
+          "build_event_commands",
+          "insert_event_commands",
+          "query_database",
+          "create_database_entry",
+          "update_database_entry",
+          "delete_database_entry",
+          "query_map",
+          "generate_map",
+          "edit_map",
+          "manage_map_event",
+          "manage_system",
+          "take_screenshot",
+          "run_playtest",
+          "record_video",
+          "get_project_context",
+          "set_project_path",
+          "analyze_image",
+          "analyze_project"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 4258,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 18,
+        "toolNames": [
+          "build_event_commands",
+          "insert_event_commands",
+          "query_database",
+          "create_database_entry",
+          "update_database_entry",
+          "delete_database_entry",
+          "query_map",
+          "generate_map",
+          "edit_map",
+          "manage_map_event",
+          "manage_system",
+          "take_screenshot",
+          "run_playtest",
+          "record_video",
+          "get_project_context",
+          "set_project_path",
+          "analyze_image",
+          "analyze_project"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 122666,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 18,
+        "toolNames": [
+          "build_event_commands",
+          "insert_event_commands",
+          "query_database",
+          "create_database_entry",
+          "update_database_entry",
+          "delete_database_entry",
+          "query_map",
+          "generate_map",
+          "edit_map",
+          "manage_map_event",
+          "manage_system",
+          "take_screenshot",
+          "run_playtest",
+          "record_video",
+          "get_project_context",
+          "set_project_path",
+          "analyze_image",
+          "analyze_project"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.DiegoLopez0208/rpgmaker-mv-ultimate",
+  "slug": "io.github.diegolopez0208__rpgmaker-mv-ultimate"
+}

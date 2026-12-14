@@ -2,6 +2,14 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/does-it-install/dii-npm-DAsQIA is not a git repository. Use --force to index anyway.",
+        "installMs": 4774,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "needs_config"
+      },
+      {
         "date": "2026-08-15T04:06:28.791Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: /private/var/folders/df/djsxfhc17x95674wsm_g8s980000gn/T/does-it-install/dii-npm-oI05eh is not a git repository. Use --force to index anyway.",
         "method": "npm",
@@ -11,11 +19,29 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: /tmp/does-it-install/dii-npm-aclt8R is not a git repository. Use --force to index anyway.",
+        "installMs": 2430,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "needs_config"
+      },
+      {
         "date": "2026-08-15T04:06:31.639Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: /tmp/does-it-install/dii-npm-q0rC3g is not a git repository. Use --force to index anyway.",
         "method": "npm",
         "runId": "2026-08-15T04-06-31Z-5068b8",
         "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "npm install @ontomics/ontomics@0.3.1 exited with code 1\n--- stderr (tail) ---\nnpm error code 1\nnpm error path C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-7ZEPBt\\node_modules\\@ontomics\\ontomics\nnpm error command failed\nnpm error command C:\\Windows\\system32\\cmd.exe /d /s /c node ./install.js\nnpm error Platform with type \"Windows_NT\" and architecture \"x64\" is not supported by @ontomics/ontomics.\nnpm error Your system must be one of the following:\nnpm error\nnpm error aarch64-apple-darwin,x86_64-apple-darwin,x86_64-unknown-linux-gnu\nnpm error A complete log of this run can be found in: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\does-it-install\\dii-npm-7ZEPBt\\.npm-cache\\_logs\\2026-12-14T18_52_20_693Z-debug-0.log",
+        "installMs": 42589,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "install_failed"
       }
     ]
   },

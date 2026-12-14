@@ -2,6 +2,17 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "skill_search",
+          "skill_inspect"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:43.888Z",
         "method": "remote-http",
         "runId": "2026-10-19T08-32-43Z-80ae6c",
@@ -59,6 +70,17 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "skill_search",
+          "skill_inspect"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:36.383Z",
         "method": "remote-http",
         "runId": "2026-10-19T08-32-36Z-4a45af",
@@ -115,6 +137,17 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 2,
+        "toolNames": [
+          "skill_search",
+          "skill_inspect"
+        ]
+      },
       {
         "date": "2026-10-19T08:33:01.714Z",
         "method": "remote-http",

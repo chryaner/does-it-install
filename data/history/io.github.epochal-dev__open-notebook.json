@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 40 packages in 43ms\nTraceback (most recent call last):\n  File \"/Users/runner/.cache/uv/archive-v0/IBFSj7UvN_xg-tuF/bin/open-notebook-mcp\", line 6, in <module>\n    from open_notebook_mcp import main\n  File \"/Users/runner/.cache/uv/archive-v0/IBFSj7UvN_xg-tuF/lib/python3.15/site-packages/open_notebook_mcp/__init__.py\", line 1, in <module>\n    from .server import main\n  File \"/Users/runner/.cache/uv/archive-v0/IBFSj7UvN_xg-tuF/lib/python3.15/site-packages/open_notebook_mcp/server.py\", line 11, in <module>\n    from mcp.server.fastmcp import FastMCP\n  File \"/Users/runner/.cache/uv/archive-v0/IBFSj7UvN_xg-tuF/lib/python3.15/site-packages/mcp/server/fastmcp.py\", line 16, in <module>\n    raise ModuleNotFoundError(_MESSAGE, name=__name__)\nModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin 'mcp<2' to keep running v1 code.. Did you mean: 'mcp.server.auth'?",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-08-15T04:06:29.606Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 40 packages in 199ms\nTraceback (most recent call last):\n  File \"/Users/runner/.cache/uv/archive-v0/A7OadzZ64zenolF9/bin/open-notebook-mcp\", line 6, in <module>\n    from open_notebook_mcp import main\n  File \"/Users/runner/.cache/uv/archive-v0/A7OadzZ64zenolF9/lib/python3.14/site-packages/open_notebook_mcp/__init__.py\", line 1, in <module>\n    from .server import main\n  File \"/Users/runner/.cache/uv/archive-v0/A7OadzZ64zenolF9/lib/python3.14/site-packages/open_notebook_mcp/server.py\", line 11, in <module>\n    from mcp.server.fastmcp import FastMCP\nModuleNotFoundError: No module named 'mcp.server.fastmcp'",
         "method": "pypi",
@@ -11,6 +18,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 40 packages in 249ms\nTraceback (most recent call last):\n  File \"/home/runner/.cache/uv/archive-v0/66fjs-bc72tO1llf/bin/open-notebook-mcp\", line 6, in <module>\n    from open_notebook_mcp import main\n  File \"/home/runner/.cache/uv/archive-v0/66fjs-bc72tO1llf/lib/python3.14/site-packages/open_notebook_mcp/__init__.py\", line 1, in <module>\n    from .server import main\n  File \"/home/runner/.cache/uv/archive-v0/66fjs-bc72tO1llf/lib/python3.14/site-packages/open_notebook_mcp/server.py\", line 11, in <module>\n    from mcp.server.fastmcp import FastMCP\n  File \"/home/runner/.cache/uv/archive-v0/66fjs-bc72tO1llf/lib/python3.14/site-packages/mcp/server/fastmcp.py\", line 16, in <module>\n    raise ModuleNotFoundError(_MESSAGE, name=__name__)\nModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin 'mcp<2' to keep running v1 code.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "needs_auth"
+      },
+      {
         "date": "2026-08-15T04:06:26.501Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 40 packages in 22ms\nTraceback (most recent call last):\n  File \"/home/runner/.cache/uv/archive-v0/RuXxEuJRD2wXgTmy/bin/open-notebook-mcp\", line 6, in <module>\n    from open_notebook_mcp import main\n  File \"/home/runner/.cache/uv/archive-v0/RuXxEuJRD2wXgTmy/lib/python3.13/site-packages/open_notebook_mcp/__init__.py\", line 1, in <module>\n    from .server import main\n  File \"/home/runner/.cache/uv/archive-v0/RuXxEuJRD2wXgTmy/lib/python3.13/site-packages/open_notebook_mcp/server.py\", line 11, in <module>\n    from mcp.server.fastmcp import FastMCP\nModuleNotFoundError: No module named 'mcp.server.fastmcp'",
         "method": "pypi",
@@ -19,6 +33,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 42 packages in 720ms\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\y3JZiydfbaQS5VPQ\\Scripts\\open-notebook-mcp.exe\\__main__.py\", line 4, in <module>\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\y3JZiydfbaQS5VPQ\\Lib\\site-packages\\open_notebook_mcp\\__init__.py\", line 1, in <module>\r\n    from .server import main\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\y3JZiydfbaQS5VPQ\\Lib\\site-packages\\open_notebook_mcp\\server.py\", line 11, in <module>\r\n    from mcp.server.fastmcp import FastMCP\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\y3JZiydfbaQS5VPQ\\Lib\\site-packages\\mcp\\server\\fastmcp.py\", line 16, in <module>\r\n    raise ModuleNotFoundError(_MESSAGE, name=__name__)\r\nModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer) and other APIs changed; see the migration guide at https://py.sdk.modelcontextprotocol.io/v2/migration/#fastmcp-renamed-to-mcpserver or pin 'mcp<2' to keep running v1 code.",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "needs_auth"
+      },
       {
         "date": "2026-08-15T04:06:54.549Z",
         "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 42 packages in 6.87s\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\bSIiLG7QoBoCLrmz\\Scripts\\open-notebook-mcp.exe\\__main__.py\", line 4, in <module>\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\bSIiLG7QoBoCLrmz\\Lib\\site-packages\\open_notebook_mcp\\__init__.py\", line 1, in <module>\r\n    from .server import main\r\n  File \"C:\\Users\\runneradmin\\AppData\\Local\\uv\\cache\\archive-v0\\bSIiLG7QoBoCLrmz\\Lib\\site-packages\\open_notebook_mcp\\server.py\", line 11, in <module>\r\n    from mcp.server.fastmcp import FastMCP\r\nModuleNotFoundError: No module named 'mcp.server.fastmcp'",

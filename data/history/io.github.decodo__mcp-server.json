@@ -1,0 +1,36 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:03.511Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nenv DECODO_API_KEY missing: set your API key (SCRAPER_API_TOKEN, with an API key or basic auth token, is also accepted)",
+        "installMs": 7674,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.293Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nenv DECODO_API_KEY missing: set your API key (SCRAPER_API_TOKEN, with an API key or basic auth token, is also accepted)",
+        "installMs": 5275,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nenv DECODO_API_KEY missing: set your API key (SCRAPER_API_TOKEN, with an API key or basic auth token, is also accepted)",
+        "installMs": 132214,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.Decodo/mcp-server",
+  "slug": "io.github.decodo__mcp-server"
+}

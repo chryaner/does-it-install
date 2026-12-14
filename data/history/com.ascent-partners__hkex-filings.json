@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nusage: hkex-scraper [-h] [--version] [--full-history] [--from-date DD/MM/YYYY]\n                    [--to-date DD/MM/YYYY] [--limit N] [--metadata-only]\n                    [--backfill-docs] [--link-only] [--dry-run] [--verify]\n                    [--coverage-report] [--database-target SINKS]\n                    [--parity-report]\nhkex-scraper: error: unrecognized arguments: hkex-scraper-mcp",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nusage: hkex-scraper [-h] [--version] [--full-history] [--from-date DD/MM/YYYY]\n                    [--to-date DD/MM/YYYY] [--limit N] [--metadata-only]\n                    [--backfill-docs] [--link-only] [--dry-run] [--verify]\n                    [--coverage-report] [--database-target SINKS]\n                    [--parity-report]\nhkex-scraper: error: unrecognized arguments: hkex-scraper-mcp",
+        "method": "pypi",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nError: MCP support is not installed. Install with: pip install \"hkex-filing-scraper[mcp]\"",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "com.ascent-partners/hkex-filings",
+  "slug": "com.ascent-partners__hkex-filings"
+}

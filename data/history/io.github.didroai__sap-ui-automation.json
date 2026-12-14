@@ -1,0 +1,57 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "installMs": 9099,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "sap_sessions",
+          "sap_use",
+          "sap_look",
+          "sap_act",
+          "sap_screenshot"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "installMs": 5118,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "sap_sessions",
+          "sap_use",
+          "sap_look",
+          "sap_act",
+          "sap_screenshot"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "installMs": 136556,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 5,
+        "toolNames": [
+          "sap_sessions",
+          "sap_use",
+          "sap_look",
+          "sap_act",
+          "sap_screenshot"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.DidroAI/sap-ui-automation",
+  "slug": "io.github.didroai__sap-ui-automation"
+}

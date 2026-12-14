@@ -2,6 +2,13 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND api.dbtrail.com",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "connect_failed"
+      },
+      {
         "date": "2026-09-14T08:52:40.878Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND api.dbtrail.com",
         "method": "remote-http",
@@ -67,6 +74,13 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND api.dbtrail.com",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "connect_failed"
+      },
+      {
         "date": "2026-09-14T08:52:33.348Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND api.dbtrail.com",
         "method": "remote-http",
@@ -131,6 +145,13 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND api.dbtrail.com",
+        "method": "remote-http",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "connect_failed"
+      },
       {
         "date": "2026-09-14T08:53:01.857Z",
         "errorExcerpt": "connect failed: fetch failed caused by: getaddrinfo ENOTFOUND api.dbtrail.com",

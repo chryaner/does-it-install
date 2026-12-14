@@ -2,6 +2,32 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 12933,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 16,
+        "toolNames": [
+          "get_drawing_guide",
+          "get_shape_library",
+          "start_session",
+          "list_saved_diagrams",
+          "create_new_diagram",
+          "load_diagram",
+          "edit_diagram",
+          "get_diagram",
+          "get_selection",
+          "screenshot_diagram",
+          "export_diagram",
+          "list_pages",
+          "add_page",
+          "rename_page",
+          "delete_page",
+          "restore_version"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:49.560Z",
         "installMs": 19576,
         "method": "npm",
@@ -134,6 +160,32 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 8834,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 16,
+        "toolNames": [
+          "get_drawing_guide",
+          "get_shape_library",
+          "start_session",
+          "list_saved_diagrams",
+          "create_new_diagram",
+          "load_diagram",
+          "edit_diagram",
+          "get_diagram",
+          "get_selection",
+          "screenshot_diagram",
+          "export_diagram",
+          "list_pages",
+          "add_page",
+          "rename_page",
+          "delete_page",
+          "restore_version"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:40.984Z",
         "installMs": 6967,
         "method": "npm",
@@ -265,6 +317,32 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 258577,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 16,
+        "toolNames": [
+          "get_drawing_guide",
+          "get_shape_library",
+          "start_session",
+          "list_saved_diagrams",
+          "create_new_diagram",
+          "load_diagram",
+          "edit_diagram",
+          "get_diagram",
+          "get_selection",
+          "screenshot_diagram",
+          "export_diagram",
+          "list_pages",
+          "add_page",
+          "rename_page",
+          "delete_page",
+          "restore_version"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:03.293Z",
         "installMs": 506315,

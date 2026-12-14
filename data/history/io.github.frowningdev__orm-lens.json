@@ -1,0 +1,33 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 5ms\nusage: orm-lens [-h] [--version]\n                {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp} ...\norm-lens: error: argument command: invalid choice: 'orm-lens-mcp' (choose from 'scan', 'describe', 'hover', 'list', 'er', 'diff', 'nplusone', 'n-plus-one', 'migration-risk', 'suggest-indexes', 'indexes', 'signals', 'signal-graph', 'migration-deps', 'migration-dependencies', 'cascade', 'cascade-preview', 'impact', 'blast-radius', 'blast', 'drift', 'stats-sql', 'mcp')",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "handshake_failed"
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 3ms\nusage: orm-lens [-h] [--version]\n                {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp} ...\norm-lens: error: argument command: invalid choice: 'orm-lens-mcp' (choose from scan, describe, hover, list, er, diff, nplusone, n-plus-one, migration-risk, suggest-indexes, indexes, signals, signal-graph, migration-deps, migration-dependencies, cascade, cascade-preview, impact, blast-radius, blast, drift, stats-sql, mcp)",
+        "method": "pypi",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "handshake_failed"
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "errorExcerpt": "handshake failed: MCP error -32000: Connection closed\n--- stderr (tail) ---\nInstalled 1 package in 81ms\nusage: orm-lens [-h] [--version]\r\n                {scan,describe,hover,list,er,diff,nplusone,n-plus-one,migration-risk,suggest-indexes,indexes,signals,signal-graph,migration-deps,migration-dependencies,cascade,cascade-preview,impact,blast-radius,blast,drift,stats-sql,mcp}\r\n                ...\r\norm-lens: error: argument command: invalid choice: 'orm-lens-mcp' (choose from scan, describe, hover, list, er, diff, nplusone, n-plus-one, migration-risk, suggest-indexes, indexes, signals, signal-graph, migration-deps, migration-dependencies, cascade, cascade-preview, impact, blast-radius, blast, drift, stats-sql, mcp)",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "handshake_failed"
+      }
+    ]
+  },
+  "serverId": "io.github.FROWNINGdev/orm-lens",
+  "slug": "io.github.frowningdev__orm-lens"
+}

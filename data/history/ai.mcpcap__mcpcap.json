@@ -2,6 +2,24 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "analyze_dns_packets",
+          "analyze_dhcp_packets",
+          "analyze_icmp_packets",
+          "analyze_capinfos",
+          "analyze_tcp_connections",
+          "analyze_tcp_anomalies",
+          "analyze_tcp_retransmissions",
+          "analyze_traffic_flow",
+          "analyze_sip_packets"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:43.888Z",
         "method": "pypi",
         "runId": "2026-10-19T08-32-43Z-80ae6c",
@@ -274,6 +292,24 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "analyze_dns_packets",
+          "analyze_dhcp_packets",
+          "analyze_icmp_packets",
+          "analyze_capinfos",
+          "analyze_tcp_connections",
+          "analyze_tcp_anomalies",
+          "analyze_tcp_retransmissions",
+          "analyze_traffic_flow",
+          "analyze_sip_packets"
+        ]
+      },
+      {
         "date": "2026-10-19T08:32:36.383Z",
         "method": "pypi",
         "runId": "2026-10-19T08-32-36Z-4a45af",
@@ -545,6 +581,24 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "method": "pypi",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 9,
+        "toolNames": [
+          "analyze_dns_packets",
+          "analyze_dhcp_packets",
+          "analyze_icmp_packets",
+          "analyze_capinfos",
+          "analyze_tcp_connections",
+          "analyze_tcp_anomalies",
+          "analyze_tcp_retransmissions",
+          "analyze_traffic_flow",
+          "analyze_sip_packets"
+        ]
+      },
       {
         "date": "2026-10-19T08:33:01.714Z",
         "method": "pypi",

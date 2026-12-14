@@ -2,6 +2,20 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:05.668Z",
+        "installMs": 7625,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "request",
+          "get",
+          "post",
+          "head"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:49.560Z",
         "installMs": 11015,
         "method": "npm",
@@ -18,6 +32,20 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 6337,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "request",
+          "get",
+          "post",
+          "head"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:40.984Z",
         "installMs": 4470,
         "method": "npm",
@@ -33,6 +61,20 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "installMs": 134947,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 4,
+        "toolNames": [
+          "request",
+          "get",
+          "post",
+          "head"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:03.293Z",
         "installMs": 181215,

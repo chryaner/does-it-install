@@ -1,0 +1,87 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:05.668Z",
+        "installMs": 4728,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-05Z-1fd743",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "get_live_flights_positions_light",
+          "get_live_flights_positions_full",
+          "get_live_flights_count",
+          "get_historic_flights_positions_full",
+          "get_historic_flights_positions_light",
+          "get_historic_flights_count",
+          "get_flight_summary_full",
+          "get_flight_summary_light",
+          "get_flight_summary_count",
+          "get_flight_tracks",
+          "get_airline_info",
+          "get_airport_info_light",
+          "get_airport_info_full",
+          "get_historic_flight_events_full",
+          "get_historic_flight_events_light"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:39:00.449Z",
+        "installMs": 3356,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-690ffa",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "get_live_flights_positions_light",
+          "get_live_flights_positions_full",
+          "get_live_flights_count",
+          "get_historic_flights_positions_full",
+          "get_historic_flights_positions_light",
+          "get_historic_flights_count",
+          "get_flight_summary_full",
+          "get_flight_summary_light",
+          "get_flight_summary_count",
+          "get_flight_tracks",
+          "get_airline_info",
+          "get_airport_info_light",
+          "get_airport_info_full",
+          "get_historic_flight_events_full",
+          "get_historic_flight_events_light"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:18.354Z",
+        "installMs": 135659,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-18Z-b3feb7",
+        "status": "pass",
+        "toolCount": 15,
+        "toolNames": [
+          "get_live_flights_positions_light",
+          "get_live_flights_positions_full",
+          "get_live_flights_count",
+          "get_historic_flights_positions_full",
+          "get_historic_flights_positions_light",
+          "get_historic_flights_count",
+          "get_flight_summary_full",
+          "get_flight_summary_light",
+          "get_flight_summary_count",
+          "get_flight_tracks",
+          "get_airline_info",
+          "get_airport_info_light",
+          "get_airport_info_full",
+          "get_historic_flight_events_full",
+          "get_historic_flight_events_light"
+        ]
+      }
+    ]
+  },
+  "serverId": "io.github.Flightradar24/fr24api-mcp",
+  "slug": "io.github.flightradar24__fr24api-mcp"
+}

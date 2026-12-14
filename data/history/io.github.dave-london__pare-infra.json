@@ -2,6 +2,28 @@
   "platforms": {
     "darwin": [
       {
+        "date": "2026-12-14T18:39:03.511Z",
+        "installMs": 4974,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-03Z-15feee",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "init",
+          "plan",
+          "validate",
+          "fmt",
+          "output",
+          "state-list",
+          "workspace",
+          "show",
+          "vagrant",
+          "ansible-playbook",
+          "ansible-inventory",
+          "ansible-galaxy"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:46.320Z",
         "installMs": 6150,
         "method": "npm",
@@ -26,6 +48,28 @@
     ],
     "linux": [
       {
+        "date": "2026-12-14T18:39:00.293Z",
+        "installMs": 3870,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-00Z-d38682",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "init",
+          "plan",
+          "validate",
+          "fmt",
+          "output",
+          "state-list",
+          "workspace",
+          "show",
+          "vagrant",
+          "ansible-playbook",
+          "ansible-inventory",
+          "ansible-galaxy"
+        ]
+      },
+      {
         "date": "2026-12-07T12:49:39.300Z",
         "installMs": 3671,
         "method": "npm",
@@ -49,6 +93,28 @@
       }
     ],
     "win32": [
+      {
+        "date": "2026-12-14T18:39:20.157Z",
+        "installMs": 80701,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-20Z-e44c47",
+        "status": "pass",
+        "toolCount": 12,
+        "toolNames": [
+          "init",
+          "plan",
+          "validate",
+          "fmt",
+          "output",
+          "state-list",
+          "workspace",
+          "show",
+          "vagrant",
+          "ansible-playbook",
+          "ansible-inventory",
+          "ansible-galaxy"
+        ]
+      },
       {
         "date": "2026-12-07T12:50:10.054Z",
         "installMs": 225767,

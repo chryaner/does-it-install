@@ -1,0 +1,117 @@
+{
+  "platforms": {
+    "darwin": [
+      {
+        "date": "2026-12-14T18:39:13.387Z",
+        "installMs": 1276,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-13Z-b959a4",
+        "status": "pass",
+        "toolCount": 25,
+        "toolNames": [
+          "create_geometry",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_geometry",
+          "clear_all",
+          "list_geometries",
+          "add_block",
+          "add_blocks_batch",
+          "remove_block",
+          "set_block_properties",
+          "connect_blocks",
+          "connect_blocks_batch",
+          "disconnect_input",
+          "describe_geometry",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_geometry",
+          "export_geometry_json",
+          "import_geometry_json",
+          "import_from_snippet",
+          "get_snippet_url",
+          "save_snippet"
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "date": "2026-12-14T18:38:58.595Z",
+        "installMs": 981,
+        "method": "npm",
+        "runId": "2026-12-14T18-38-58Z-4a43d6",
+        "status": "pass",
+        "toolCount": 25,
+        "toolNames": [
+          "create_geometry",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_geometry",
+          "clear_all",
+          "list_geometries",
+          "add_block",
+          "add_blocks_batch",
+          "remove_block",
+          "set_block_properties",
+          "connect_blocks",
+          "connect_blocks_batch",
+          "disconnect_input",
+          "describe_geometry",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_geometry",
+          "export_geometry_json",
+          "import_geometry_json",
+          "import_from_snippet",
+          "get_snippet_url",
+          "save_snippet"
+        ]
+      }
+    ],
+    "win32": [
+      {
+        "date": "2026-12-14T18:39:24.268Z",
+        "installMs": 1595,
+        "method": "npm",
+        "runId": "2026-12-14T18-39-24Z-00b429",
+        "status": "pass",
+        "toolCount": 25,
+        "toolNames": [
+          "create_geometry",
+          "get_session_url",
+          "start_session",
+          "close_session",
+          "stop_session_server",
+          "delete_geometry",
+          "clear_all",
+          "list_geometries",
+          "add_block",
+          "add_blocks_batch",
+          "remove_block",
+          "set_block_properties",
+          "connect_blocks",
+          "connect_blocks_batch",
+          "disconnect_input",
+          "describe_geometry",
+          "describe_block",
+          "list_block_types",
+          "get_block_type_info",
+          "validate_geometry",
+          "export_geometry_json",
+          "import_geometry_json",
+          "import_from_snippet",
+          "get_snippet_url",
+          "save_snippet"
+        ]
+      }
+    ]
+  },
+  "serverId": "com.babylonjs/nge",
+  "slug": "com.babylonjs__nge"
+}
